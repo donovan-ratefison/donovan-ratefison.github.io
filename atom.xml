@@ -1,0 +1,1260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Donovan R.</title>
+  <icon>https://donovan-ratefison.mg/icon.png</icon>
+  <subtitle>Serenity is my compass</subtitle>
+  <link href="https://donovan-ratefison.mg/atom.xml" rel="self"/>
+  
+  <link href="https://donovan-ratefison.mg/"/>
+  <updated>2026-12-05T20:30:00.000Z</updated>
+  <id>https://donovan-ratefison.mg/</id>
+  
+  <author>
+    <name>Donovan Ratefison</name>
+    
+  </author>
+  
+  <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>🚀 What&#39;s behind the curtain of Toko?</title>
+    <link href="https://donovan-ratefison.mg/2026/12/05/Whats-behind-the-curtain-of-Toko/"/>
+    <id>https://donovan-ratefison.mg/2026/12/05/Whats-behind-the-curtain-of-Toko/</id>
+    <published>2026-12-05T20:30:00.000Z</published>
+    <updated>2026-12-05T20:30:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;This is going to be a very long article, but it will be worth your time.&lt;/p&gt;
+&lt;p&gt;I’ve been serving you some apps I was cooking over the past few weeks.&lt;br&gt;But I didn’t share with you how I built them, nor did I share my workflow.&lt;/p&gt;
+&lt;p&gt;Today, I’m pulling back the curtain to show you what’s behind all this.&lt;/p&gt;
+&lt;p&gt;The reason I introduced the Malagasy &lt;a href=&quot;/2026/10/25/Toko/&quot; title=&quot;Toko&quot;&gt;Toko&lt;/a&gt; was to prepare you for this moment.&lt;/p&gt;
+&lt;p&gt;Everything I’ve been building until now was built with… TOKO.&lt;br&gt;The hearthstone I’ve been using to cook everything was &lt;strong&gt;Toko&lt;/strong&gt;.&lt;br&gt;And &lt;strong&gt;Toko&lt;/strong&gt; is also built with… &lt;strong&gt;Toko&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Meet &lt;strong&gt;Toko&lt;/strong&gt;: the hearthstone of all my projects.&lt;/p&gt;
+&lt;img src=&quot;/2026/12/05/Whats-behind-the-curtain-of-Toko/toko-logo.svg&quot; class=&quot;&quot; width=&quot;420&quot; title=&quot;Toko&quot; alt=&quot;The Toko logo: three hearth stones with a fire&quot;&gt;
+
+&lt;p&gt;Source code: &lt;a href=&quot;https://github.com/donovan-ratefison/toko&quot;&gt;github.com&amp;#x2F;donovan-ratefison&amp;#x2F;toko&lt;/a&gt;&lt;/p&gt;
+&lt;img src=&quot;/2026/12/05/Whats-behind-the-curtain-of-Toko/toko-send-to-agent.gif&quot; class=&quot;&quot; width=&quot;900&quot; title=&quot;Toko&quot; alt=&quot;A card goes to a coding agent, its answer streams, then shows as a reply card linked to the card&quot;&gt;
+
+&lt;p&gt;What is &lt;strong&gt;Toko&lt;/strong&gt;? Let’s go back in time a bit, so I can give you more context about how it came into existence.&lt;/p&gt;
+&lt;h2 id=&quot;The-original-workflow&quot;&gt;&lt;a href=&quot;#The-original-workflow&quot; class=&quot;headerlink&quot; title=&quot;The original workflow&quot;&gt;&lt;/a&gt;The original workflow&lt;/h2&gt;&lt;p&gt;In March, I wrote &lt;a href=&quot;/2026/03/01/My-2026-Note-Taking-Workflow/&quot; title=&quot;My 2026 Note-Taking Workflow&quot;&gt;an article about my workflow&lt;/a&gt;. It is long and pretty terrible to read, so let me atone for my sin and re-explain it in a simpler way today:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;I use multiple &lt;strong&gt;square papers&lt;/strong&gt; on my desk to capture my thoughts as they arise.&lt;/li&gt;
+&lt;li&gt;I take a &lt;strong&gt;photo&lt;/strong&gt; when I need to digitize them.&lt;/li&gt;
+&lt;li&gt;When I’m done processing a note, I scrunch the paper up and drop it in a &lt;strong&gt;transparent jar&lt;/strong&gt; (a very good idea from &lt;a href=&quot;https://www.laurieherault.com/articles/a-thermal-receipt-printer-cured-my-procrastination&quot;&gt;Laurie Herault&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;The jar is emptied every week. On Monday, I start with an empty jar.&lt;/li&gt;
+&lt;li&gt;Time blocking, work tracking and everything timer-related was handled within &lt;strong&gt;Emacs&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Gemini&lt;/strong&gt; for digitizing the handwriting.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Logseq&lt;/strong&gt; for keeping the long-term notes and resurfacing them.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;As you can tell, it is very scattered. That’s why I said back then that I was building an app to bring that workflow together.&lt;/p&gt;
+&lt;p&gt;I’ve been thinking about it a lot, and I came to the conclusion that only a &lt;strong&gt;board-like app&lt;/strong&gt; can reproduce a feeling similar to that of my square papers. Something similar to &lt;strong&gt;Miro&lt;/strong&gt;, that integrates well with the rest.&lt;/p&gt;
+&lt;p&gt;I wish I could find different tools to choose from, but &lt;strong&gt;Excalidraw&lt;/strong&gt; was the closest one I found in the open source world. Making it fit my needs was not an obvious task, so I dropped the idea and built my own tool: the first version of &lt;strong&gt;Toko&lt;/strong&gt; was born.&lt;/p&gt;
+&lt;p&gt;It had the board, the cards, the links and an editor. It was OK, but not that useful. I rarely used it.&lt;br&gt;Instead, I built &lt;strong&gt;&lt;a href=&quot;https://vakana.mg/&quot;&gt;Vakana.mg&lt;/a&gt;&lt;/strong&gt;, which was solving part of the problem.&lt;/p&gt;
+&lt;h2 id=&quot;LLM-usage&quot;&gt;&lt;a href=&quot;#LLM-usage&quot; class=&quot;headerlink&quot; title=&quot;LLM usage&quot;&gt;&lt;/a&gt;LLM usage&lt;/h2&gt;&lt;p&gt;Over time, with heavy usage of LLMs in a professional context, I found myself heavily using the &lt;strong&gt;scratch buffer&lt;/strong&gt; of &lt;strong&gt;Emacs&lt;/strong&gt; to drop ideas, polish prompts and track task completions.&lt;/p&gt;
+&lt;p&gt;It was easier to use the scratch buffer because it has no structure. If I want to, I can just activate &lt;em&gt;org-mode&lt;/em&gt; or save it to an &lt;em&gt;Org&lt;/em&gt; file. I talked a bit about it in &lt;a href=&quot;/2026/08/29/My-way-of-handling-knowledge-Emacs-Carnival-The-Search-for-Knowledge/&quot; title=&quot;My way of handling knowledge (Emacs Carnival - The Search for Knowledge)&quot;&gt;this article&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The reason for this is that the chat approach takes a toll on my mental energy when you have multiple threads running at once. It’s the &lt;em&gt;fast and constant context switching&lt;/em&gt; between all those threads that burns out my mental energy.&lt;/p&gt;
+&lt;p&gt;Add to that the frustration I get with the prompt editors of the &lt;em&gt;agent CLI tools&lt;/em&gt;, which I find terrible.&lt;br&gt;How often did I hit &lt;code&gt;Enter&lt;/code&gt; instead of &lt;code&gt;C-j&lt;/code&gt; and send an unfinished prompt?&lt;br&gt;Or hit the up arrow to go back and edit, only to end up in the prompt history and lose my editing progress?&lt;/p&gt;
+&lt;p&gt;And when you work with different tools, searching for an interesting prompt you’ve used before across all of them is not obvious.&lt;/p&gt;
+&lt;p&gt;The scratch buffer was the simplest way I found to solve those issues. It served as a single buffer between me and the tools.&lt;/p&gt;
+&lt;p&gt;And it was good. But it wasn’t really scalable.&lt;/p&gt;
+&lt;p&gt;With different tasks in parallel, I still found myself lost in the buffer sometimes. And switching between them to search for a specific topic wasn’t that fun when you don’t remember a specific keyword to search for.&lt;/p&gt;
+&lt;p&gt;From those challenges, I revived &lt;strong&gt;Toko&lt;/strong&gt;. I added a single magical feature to it: &lt;em&gt;copy to clipboard&lt;/em&gt;. And it became my favorite tool to work with LLMs.&lt;/p&gt;
+&lt;p&gt;I feel so dumb for not noticing this earlier.&lt;/p&gt;
+&lt;p&gt;This little upgrade of &lt;strong&gt;Toko&lt;/strong&gt; was a game changer for my productivity. Now &lt;strong&gt;Toko&lt;/strong&gt; had everything I needed:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Project scoping&lt;/strong&gt; using boards&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tagging&lt;/strong&gt; of cards&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Prompt forging&lt;/strong&gt;, by jotting ideas into cards and editing them at will&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Reminder notifications&lt;/strong&gt; for the tasks or agents I need to check at a specific time&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Search&lt;/strong&gt; across all projects&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Rating&lt;/strong&gt; and reusing prompts&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Now I have all my data structured and searchable, independently of the tool I’m using, whether it’s a web chat, a desktop app or a CLI.&lt;/p&gt;
+&lt;h2 id=&quot;Herdr-integration&quot;&gt;&lt;a href=&quot;#Herdr-integration&quot; class=&quot;headerlink&quot; title=&quot;Herdr integration&quot;&gt;&lt;/a&gt;Herdr integration&lt;/h2&gt;&lt;p&gt;Another game changer for me was the integration of &lt;strong&gt;&lt;a href=&quot;https://herdr.dev/&quot;&gt;Herdr&lt;/a&gt;&lt;/strong&gt; inside &lt;strong&gt;Toko&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;With &lt;strong&gt;Herdr&lt;/strong&gt; integrated into &lt;strong&gt;Toko&lt;/strong&gt;, I no longer need to open a terminal to send prompts. I can send them directly to any agent tool I want, across the different machines I work on.&lt;/p&gt;
+&lt;p&gt;Better yet, with the &lt;strong&gt;scheduler&lt;/strong&gt; and the &lt;strong&gt;reminders&lt;/strong&gt; of &lt;strong&gt;Toko&lt;/strong&gt;, I can schedule any agent to run a prompt at any given moment, on any of my machines.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;It has helped me get the maximum out of my AI subscriptions.&lt;/li&gt;
+&lt;li&gt;It has also saved me from &lt;strong&gt;AI burnout&lt;/strong&gt;, because now I can have scheduled tasks running while I’m sleeping or doing other activities.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Instead of randomly checking and steering the AI tools, I can plan ahead and properly time-block my interactions with the agents (and yes, I’ve built a time blocker inside &lt;strong&gt;Toko&lt;/strong&gt; too).&lt;/p&gt;
+&lt;p&gt;When I send a card to an agent on the board, the agent responds in a card linked to the previous one. I can respond to that card directly to send another prompt to the agent, and so on.&lt;br&gt;We end up with a &lt;strong&gt;thread of cards&lt;/strong&gt; on the board that we can collapse or expand.&lt;/p&gt;
+&lt;p&gt;Later on, I can send the thread to a new agent and keep the context of the entire discussion.&lt;br&gt;It is very useful for me as a human, but it is also &lt;em&gt;token efficient&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;With the &lt;strong&gt;Herdr&lt;/strong&gt; integration, we now have a complete and highly usable version of &lt;strong&gt;Toko&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;The last piece I’ve added was a &lt;strong&gt;mod&lt;/strong&gt;. Sometimes, I’m just fed up with text and want to see something more pleasant and calming while the agents are working. So I built an &lt;strong&gt;aquarium mod&lt;/strong&gt; for my own pleasure:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Each &lt;strong&gt;fish&lt;/strong&gt; is an agent running in &lt;strong&gt;Herdr&lt;/strong&gt;. When it’s active, there is an aura around it.&lt;/li&gt;
+&lt;li&gt;I can click one to send a prompt, to steer the agent or to see what it is doing.&lt;/li&gt;
+&lt;li&gt;When an agent finishes its task, it drops a &lt;strong&gt;pearl&lt;/strong&gt; at the bottom of the tank. When it’s checked, the pearl goes inside a &lt;strong&gt;transparent jar&lt;/strong&gt; (the same idea I explained above).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;It is quite pleasant and requires less mental energy than a wall of text.&lt;/p&gt;
+&lt;p&gt;And it’s just a view, not another app: the board is one toggle away. One click and I’m back to my cards.&lt;/p&gt;
+&lt;img src=&quot;/2026/12/05/Whats-behind-the-curtain-of-Toko/aquarium.png&quot; class=&quot;&quot; width=&quot;900&quot; title=&quot;The aquarium mod&quot; alt=&quot;The aquarium mod of Toko: one fish per agent, pearls on the sand and the jar of read pearls at the bottom left&quot;&gt;
+
+&lt;h2 id=&quot;Toko-inside-Emacs&quot;&gt;&lt;a href=&quot;#Toko-inside-Emacs&quot; class=&quot;headerlink&quot; title=&quot;Toko inside Emacs&quot;&gt;&lt;/a&gt;Toko inside Emacs&lt;/h2&gt;&lt;p&gt;Having my workflow entirely in Emacs is a dream of mine. But for convenience, and out of professional necessity, I have to use other tools and other platforms.&lt;/p&gt;
+&lt;p&gt;The moment I learned about the &lt;strong&gt;Emacs canvas&lt;/strong&gt;, I knew this was the missing piece that could make my workflow within Emacs complete. But someone had yet to build the foundation that others can build upon.&lt;/p&gt;
+&lt;p&gt;I had been waiting for something like &lt;strong&gt;&lt;a href=&quot;https://github.com/yibie/excali-mode&quot;&gt;excali-mode&lt;/a&gt;&lt;/strong&gt; to happen within Emacs. But now that it is there, it isn’t really a good fit for what I was trying to have in my workflow. I felt like I needed something specific, not related to &lt;strong&gt;Excalidraw&lt;/strong&gt;.&lt;br&gt;And that’s why I ended up building &lt;strong&gt;&lt;a href=&quot;/2026/11/29/Meet-Rary/&quot; title=&quot;🚀 Meet Rary&quot;&gt;Rary&lt;/a&gt;&lt;/strong&gt;, which serves as the foundation for the rest.&lt;/p&gt;
+&lt;p&gt;Once a usable version of &lt;strong&gt;Rary&lt;/strong&gt; was done, I started building a few tools on top of it to test and enhance its capabilities. One such tool is &lt;strong&gt;&lt;a href=&quot;https://github.com/donovan-ratefison/tadidy&quot;&gt;Tadidy&lt;/a&gt;&lt;/strong&gt;: a gamification of &lt;em&gt;Org&lt;/em&gt; for agenda, tasks, habits, project management and memory palace.&lt;/p&gt;
+&lt;p&gt;And along with that, I built a &lt;strong&gt;port of Toko inside Emacs&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;The process of building it was pretty straightforward, as the features and the spec were already there. I knew exactly what needed to be done.&lt;/p&gt;
+&lt;p&gt;A functional and usable version of this &lt;strong&gt;Toko&lt;/strong&gt; port is already there. I’ve been using it to build and enhance itself, along with other experimental projects.&lt;/p&gt;
+&lt;p&gt;Meet &lt;strong&gt;Toko.el&lt;/strong&gt;, the port of &lt;strong&gt;Toko&lt;/strong&gt; inside Emacs 32.&lt;/p&gt;
+&lt;img src=&quot;/2026/12/05/Whats-behind-the-curtain-of-Toko/toko-el-logo.svg&quot; class=&quot;&quot; width=&quot;420&quot; title=&quot;Toko.el&quot; alt=&quot;The Toko.el logo: three hearth stones with a violet fire&quot;&gt;
+
+&lt;p&gt;Source code: &lt;a href=&quot;https://github.com/donovan-ratefison/toko.el&quot;&gt;github.com&amp;#x2F;donovan-ratefison&amp;#x2F;toko.el&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;It brings the essential features of &lt;strong&gt;Toko&lt;/strong&gt;, along with integration with some of the built-in Emacs packages like &lt;code&gt;project.el&lt;/code&gt;, &lt;em&gt;Org mode&lt;/em&gt;, etc. (the advantage of using Emacs).&lt;/p&gt;
+&lt;img src=&quot;/2026/12/05/Whats-behind-the-curtain-of-Toko/toko-el.gif&quot; class=&quot;&quot; width=&quot;720&quot; title=&quot;Toko.el&quot; alt=&quot;A card goes to claude, the answer comes as a card, then the thread view, a stack, the command palette and the tag panel&quot;&gt;
+
+&lt;hr&gt;
+&lt;p&gt;Today, I’m releasing both &lt;a href=&quot;https://github.com/donovan-ratefison/toko&quot;&gt;Toko&lt;/a&gt; and &lt;a href=&quot;https://github.com/donovan-ratefison/toko.el&quot;&gt;Toko.el&lt;/a&gt; publicly.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Toko&lt;/strong&gt;: the binaries are available for download on the &lt;a href=&quot;https://github.com/donovan-ratefison/toko/releases&quot;&gt;releases page&lt;/a&gt; (Linux, macOS and Windows). You can try it immediately.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Toko.el&lt;/strong&gt;: you have to build Emacs 32 first. But don’t worry, an &lt;a href=&quot;https://github.com/donovan-ratefison/toko.el#install&quot;&gt;easy guide&lt;/a&gt; is available in the repo, and one script does the job for you.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;If you like the tools, leave a star on their respective GitHub repositories.&lt;/p&gt;
+&lt;p&gt;And I would love to know what you think about &lt;strong&gt;Toko&lt;/strong&gt;. You can send me an email at &lt;a href=&quot;mailto:contact@donovan-ratefison.mg&quot;&gt;contact@donovan-ratefison.mg&lt;/a&gt; for feedback.&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Workshop" scheme="https://donovan-ratefison.mg/categories/Workshop/"/>
+    
+    
+    <category term="AI" scheme="https://donovan-ratefison.mg/tags/AI/"/>
+    
+    <category term="Workflow" scheme="https://donovan-ratefison.mg/tags/Workflow/"/>
+    
+    <category term="Emacs" scheme="https://donovan-ratefison.mg/tags/Emacs/"/>
+    
+    <category term="Open Source" scheme="https://donovan-ratefison.mg/tags/Open-Source/"/>
+    
+    <category term="announcement" scheme="https://donovan-ratefison.mg/tags/announcement/"/>
+    
+    <category term="productivity" scheme="https://donovan-ratefison.mg/tags/productivity/"/>
+    
+    <category term="Toko" scheme="https://donovan-ratefison.mg/tags/Toko/"/>
+    
+    <category term="Herdr" scheme="https://donovan-ratefison.mg/tags/Herdr/"/>
+    
+    <category term="AI Agents" scheme="https://donovan-ratefison.mg/tags/AI-Agents/"/>
+    
+    <category term="Agentic AI" scheme="https://donovan-ratefison.mg/tags/Agentic-AI/"/>
+    
+    <category term="Coding Agents" scheme="https://donovan-ratefison.mg/tags/Coding-Agents/"/>
+    
+    <category term="Claude Code" scheme="https://donovan-ratefison.mg/tags/Claude-Code/"/>
+    
+    <category term="LLM" scheme="https://donovan-ratefison.mg/tags/LLM/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>🚀 Meet Rary</title>
+    <link href="https://donovan-ratefison.mg/2026/11/29/Meet-Rary/"/>
+    <id>https://donovan-ratefison.mg/2026/11/29/Meet-Rary/</id>
+    <published>2026-11-29T18:12:01.000Z</published>
+    <updated>2026-11-29T18:12:01.000Z</updated>
+    
+    
+    <summary type="html">&lt;img src=&quot;/2026/11/29/Meet-Rary/rary-tsihy-round-mark.svg&quot; class=&quot;&quot; width=&quot;200&quot; title=&quot;Rary&quot; alt=&quot;The Rary mark: a round piece of woven tsihy&quot;&gt;
+
+&lt;p&gt;Since the &lt;a href=&quot;/2026/08/29/My-way-of-handling-knowledge-Emacs-Carnival-The-Search-for-Knowledge/&quot; title=&quot;My way of handling knowledge (Emacs Carnival - The Search for Knowledge)&quot;&gt;Emacs Carnival of August&lt;/a&gt;, I keep saying how great it would be to have something like Excalidraw inside Emacs.&lt;/p&gt;
+&lt;p&gt;And people are cooking interesting stuff with the canvas: &lt;a href=&quot;https://github.com/yibie/excali-mode&quot;&gt;excali-mode&lt;/a&gt; (Excalidraw inside Emacs 32), &lt;a href=&quot;https://codeberg.org/MonadicSheep/pale&quot;&gt;Pale&lt;/a&gt; and &lt;a href=&quot;https://codeberg.org/MonadicSheep/emacs-reader&quot;&gt;emacs-reader&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;It makes me want more. I crave visual novelty in Emacs, and I said so on Reddit, in &lt;a href=&quot;https://www.reddit.com/r/emacs/comments/1y5yigs/for_heavy_llm_users_whats_your_emacs_use_cases/&quot;&gt;a thread about what is left of Emacs for heavy LLM users&lt;/a&gt;. I explained that &lt;a href=&quot;https://www.reddit.com/r/emacs/comments/1y5yigs/for_heavy_llm_users_whats_your_emacs_use_cases/19t854hkn462t/&quot;&gt;I went down the path of building a custom control room&lt;/a&gt;, because I need something visual that I can grasp at a glance. And I &lt;a href=&quot;https://www.reddit.com/r/emacs/comments/1y5yigs/for_heavy_llm_users_whats_your_emacs_use_cases/19t912wkesczl/&quot;&gt;wondered if we could just tell the agent to draw&lt;/a&gt; dashboards, cockpits and control rooms on the canvas.&lt;/p&gt;
+&lt;p&gt;One of the reasons I built &lt;a href=&quot;https://vakana.mg/&quot;&gt;Vakana&lt;/a&gt; was my need for a visual tool. And with the rapid surge of LLMs, my brain wants something other than text all day long.&lt;br&gt;I went far away from Emacs, my preferred tool, and built a custom tool that is more visual and close to my workflow (more on that in a future article).&lt;/p&gt;
+&lt;p&gt;I was planning to let things happen naturally, and to wait for someone to build a framework around the Emacs canvas first. But I couldn’t take it anymore. So I started to build something that I (and maybe others) can build different things on.&lt;/p&gt;
+&lt;p&gt;Meet Rary:&lt;/p&gt;
+&lt;img src=&quot;/2026/11/29/Meet-Rary/rary-capture-2.png&quot; class=&quot;&quot; width=&quot;900&quot; title=&quot;Rary on Emacs 32&quot; alt=&quot;A Rary board on Emacs 32: a new node opened in its editor, a hint card and the minimap&quot;&gt;
+
+&lt;p&gt;Rary is a node canvas for Emacs, similar to React Flow: boards of cards and edges that you move, link and zoom. The scene, the interactions and the undo are in Emacs Lisp. A Rust module draws the board, with Cairo and Pango, into the canvas image type of Emacs 32.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Source code: &lt;a href=&quot;https://github.com/donovan-ratefison/rary&quot;&gt;github.com&amp;#x2F;donovan-ratefison&amp;#x2F;rary&lt;/a&gt;, under the GPL-3.0-or-later license&lt;/li&gt;
+&lt;li&gt;Status: experimental. Only GNU&amp;#x2F;Linux was tested.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;video controls preload=&quot;metadata&quot; style=&quot;max-width: 100%;&quot; src=&quot;/2026/11/29/Meet-Rary/rary.mp4&quot;&gt;&lt;/video&gt;&lt;/p&gt;
+&lt;h2 id=&quot;What-can-you-do-with-it&quot;&gt;&lt;a href=&quot;#What-can-you-do-with-it&quot; class=&quot;headerlink&quot; title=&quot;What can you do with it?&quot;&gt;&lt;/a&gt;What can you do with it?&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Boards&lt;/strong&gt;: cards with Org or Markdown text, labeled edges, a minimap and undo. A board is a &lt;code&gt;.rary&lt;/code&gt; file that diffs well.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Live nodes&lt;/strong&gt;: a shell, a log file, an Org Babel result or any buffer, inside a node. Double click it to type.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Org note graph&lt;/strong&gt;: &lt;code&gt;M-x rary-org-graph&lt;/code&gt; shows your Org notes and their links.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Agenda kanban&lt;/strong&gt;: &lt;code&gt;M-x rary-org-agenda&lt;/code&gt; puts your TODOs in columns. Drag a card to change its state.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Your own tools&lt;/strong&gt;: a public Lisp API. The repo has three examples: a mind map, a require graph and a flow editor.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;I built Rary for the last one: a base for your own tools. A dashboard, a cockpit, a control room, whatever your brain needs to see at a glance.&lt;/p&gt;
+&lt;h2 id=&quot;Try-it&quot;&gt;&lt;a href=&quot;#Try-it&quot; class=&quot;headerlink&quot; title=&quot;Try it&quot;&gt;&lt;/a&gt;Try it&lt;/h2&gt;&lt;p&gt;You’ll have to build your own Emacs 32, but a script does it for you. You only need Rust 1.92 or later with cargo (install it with &lt;a href=&quot;https://rustup.rs/&quot;&gt;rustup&lt;/a&gt;). Then:&lt;/p&gt;
+&lt;figure class=&quot;highlight sh&quot;&gt;&lt;table&gt;&lt;tr&gt;&lt;td class=&quot;gutter&quot;&gt;&lt;pre&gt;&lt;span class=&quot;line&quot;&gt;1&lt;/span&gt;&lt;br&gt;&lt;span class=&quot;line&quot;&gt;2&lt;/span&gt;&lt;br&gt;&lt;span class=&quot;line&quot;&gt;3&lt;/span&gt;&lt;br&gt;&lt;span class=&quot;line&quot;&gt;4&lt;/span&gt;&lt;br&gt;&lt;/pre&gt;&lt;/td&gt;&lt;td class=&quot;code&quot;&gt;&lt;pre&gt;&lt;span class=&quot;line&quot;&gt;git &lt;span class=&quot;built_in&quot;&gt;clone&lt;/span&gt; https://github.com/donovan-ratefison/rary&lt;/span&gt;&lt;br&gt;&lt;span class=&quot;line&quot;&gt;&lt;span class=&quot;built_in&quot;&gt;cd&lt;/span&gt; rary&lt;/span&gt;&lt;br&gt;&lt;span class=&quot;line&quot;&gt;scripts/install.sh --deps&lt;/span&gt;&lt;br&gt;&lt;span class=&quot;line&quot;&gt;make showcase&lt;/span&gt;&lt;br&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/figure&gt;
+
+&lt;p&gt;On Debian 12 or Ubuntu 22.04 and later, the script builds a pinned Emacs 32 with the canvas image type into &lt;code&gt;~/.local/opt/emacs-canvas&lt;/code&gt;, then the Rary module. The Emacs of your system stays as it is. It takes 10 to 13 minutes on a machine with 8 cores.&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;make showcase&lt;/code&gt; plays a film of about 50 seconds: Rary draws the call graph of its own source code. Press any key to stop it and get a normal board.&lt;/p&gt;
+&lt;h2 id=&quot;Why-“Rary”&quot;&gt;&lt;a href=&quot;#Why-“Rary”&quot; class=&quot;headerlink&quot; title=&quot;Why “Rary”?&quot;&gt;&lt;/a&gt;Why “Rary”?&lt;/h2&gt;&lt;p&gt;Time for another little Malagasy lesson (the last one was &lt;a href=&quot;/2026/11/22/Meet-Alamino/&quot; title=&quot;🚀 Meet Alamino&quot;&gt;Alamino&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Rary&lt;/strong&gt; means “plait”, “weave” or “lay out neatly”. It is the plaiting that is everywhere in Malagasy life: a pattern held in the fingers, built up unit by unit into a whole. For example:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Mandrary&lt;/strong&gt;: the act of weaving straw.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Rarivato&lt;/strong&gt;: a pavement (&lt;em&gt;vato&lt;/em&gt; means stone).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;I &lt;a href=&quot;/2026/07/12/The-Long-Way-Back-To-The-Vakana/&quot; title=&quot;💭 The Long Way Back to the Vakana&quot;&gt;told the story&lt;/a&gt; of my grandmother’s hands moving through woven straw. That was &lt;em&gt;mandrary&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;A board grows the same way: a card here, a link there, another card. So the name was obvious.&lt;/p&gt;
+&lt;h2 id=&quot;Thanks&quot;&gt;&lt;a href=&quot;#Thanks&quot; class=&quot;headerlink&quot; title=&quot;Thanks&quot;&gt;&lt;/a&gt;Thanks&lt;/h2&gt;&lt;p&gt;A big thanks to Daniel Mendler for &lt;a href=&quot;https://github.com/minad/emacs-canvas-patch&quot;&gt;the canvas patch&lt;/a&gt;, and to the people who brought the canvas image type into Emacs master. Without it, Rary would not exist.&lt;/p&gt;
+&lt;p&gt;A shout-out to the people cooking interesting visual stuff on the canvas: yibie with &lt;a href=&quot;https://github.com/yibie/excali-mode&quot;&gt;excali-mode&lt;/a&gt;, MonadicSheep with &lt;a href=&quot;https://codeberg.org/MonadicSheep/pale&quot;&gt;Pale&lt;/a&gt; and &lt;a href=&quot;https://codeberg.org/MonadicSheep/emacs-reader&quot;&gt;emacs-reader&lt;/a&gt;, and all the others. I read excali-mode as a reference for the canvas techniques. I used no code from it.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Rary is not perfect, but it goes in the direction I want for Emacs, the one that keeps me sane. It’s already good enough for me.&lt;/p&gt;
+&lt;p&gt;By sharing it, I hope to unlock the creativity of other people, and to see even more visual tools that work well with everything else in Emacs. Let’s build more awesome stuff.&lt;/p&gt;
+&lt;p&gt;Feel free to try it out. You can read the code, build it, fork it, and send issues or pull requests.&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Emacs" scheme="https://donovan-ratefison.mg/categories/Emacs/"/>
+    
+    
+    <category term="Emacs" scheme="https://donovan-ratefison.mg/tags/Emacs/"/>
+    
+    <category term="Open Source" scheme="https://donovan-ratefison.mg/tags/Open-Source/"/>
+    
+    <category term="announcement" scheme="https://donovan-ratefison.mg/tags/announcement/"/>
+    
+    <category term="Rary" scheme="https://donovan-ratefison.mg/tags/Rary/"/>
+    
+    <category term="Canvas" scheme="https://donovan-ratefison.mg/tags/Canvas/"/>
+    
+    <category term="Lisp" scheme="https://donovan-ratefison.mg/tags/Lisp/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>🚀 Meet Alamino</title>
+    <link href="https://donovan-ratefison.mg/2026/11/22/Meet-Alamino/"/>
+    <id>https://donovan-ratefison.mg/2026/11/22/Meet-Alamino/</id>
+    <published>2026-11-22T09:26:37.000Z</published>
+    <updated>2026-11-22T09:26:37.000Z</updated>
+    
+    
+    <summary type="html">&lt;img src=&quot;/2026/11/22/Meet-Alamino/alamino-logo.png&quot; class=&quot;&quot; width=&quot;400&quot; title=&quot;Alamino&quot; alt=&quot;Alamino, clearing for market traders&quot;&gt;
+
+&lt;p&gt;During the &lt;a href=&quot;https://cerebralvalley.ai/e/meta-ai-developer-hackathon&quot;&gt;Meta Global AI Developer Hackathon&lt;/a&gt;, where I built &lt;a href=&quot;/2026/11/01/Meet-Zotra/&quot; title=&quot;🚀 Meet Zotra&quot;&gt;Zotra&lt;/a&gt;, I met some really creative people from Madagascar. With &lt;a href=&quot;https://github.com/TsilavinaZh&quot;&gt;Tendry&lt;/a&gt; and &lt;a href=&quot;https://github.com/Tokiarivelo&quot;&gt;Tokiarivelo&lt;/a&gt;, we formed a team to take on another challenge: the &lt;a href=&quot;https://paypalaihackathon.devpost.com/&quot;&gt;PayPal AI Hackathon 2026&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Meet Alamino: a clearing house for market traders. The AI reads the debts. Plain code clears them. PayPal settles what is left.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Video: &lt;a href=&quot;https://www.youtube.com/watch?v=rAg1Ifd0Wcs&quot;&gt;the demo on YouTube&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Live demo: &lt;a href=&quot;https://alamino.live-preprod.site/&quot;&gt;alamino.live-preprod.site&lt;/a&gt; (no install, no account)&lt;/li&gt;
+&lt;li&gt;Source code: &lt;a href=&quot;https://github.com/donovan-ratefison/alamino&quot;&gt;github.com&amp;#x2F;donovan-ratefison&amp;#x2F;alamino&lt;/a&gt;, under the Apache 2.0 license&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;It was a tough one. We had two days to deliver the code, the tests, the environments and the demo video. All that next to our daily work, our tasks and our meetings. We worked in parallel, often asynchronously, and far from each other.&lt;/p&gt;
+&lt;p&gt;Despite all that, we managed to cook something interesting.&lt;/p&gt;
+&lt;h2 id=&quot;What-problem-do-we-solve&quot;&gt;&lt;a href=&quot;#What-problem-do-we-solve&quot; class=&quot;headerlink&quot; title=&quot;What problem do we solve?&quot;&gt;&lt;/a&gt;What problem do we solve?&lt;/h2&gt;&lt;p&gt;In a market, traders owe each other all day. The butcher owes the rice seller. The rice seller owes the restaurant. The restaurant owes the butcher. They write these debts in notebooks, and they settle each one by hand, in cash or by transfer.&lt;/p&gt;
+&lt;p&gt;No bank nets these debts for them. So far more money moves than necessary.&lt;/p&gt;
+&lt;p&gt;Alamino finds the debts that form circles and cancels them. No money moves for those. Then it settles only what is left: each trader pays once, or is paid once.&lt;/p&gt;
+&lt;p&gt;In the demo market, &lt;strong&gt;$990 of debt is settled by moving $320&lt;/strong&gt;. That is 67.7% less cash.&lt;/p&gt;
+&lt;img src=&quot;/2026/11/22/Meet-Alamino/alamino-hero.webp&quot; class=&quot;&quot; width=&quot;700&quot; title=&quot;Alamino&quot; alt=&quot;The clearing round on a laptop and a phone&quot;&gt;
+
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Add&lt;/strong&gt;: a trader types a sentence (“I owe Hery 50 for rice”) or takes a photo of a notebook page. The AI turns it into a draft debt.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Confirm&lt;/strong&gt;: the debtor and the creditor both approve. If their amounts differ, the AI proposes a fix, and both sides still approve it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Clear&lt;/strong&gt;: the engine cancels the debts that form circles. No money moves.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Settle&lt;/strong&gt;: traders who still owe pay in once through PayPal Checkout. One PayPal Payouts batch then pays the traders who are owed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Explain&lt;/strong&gt;: each trader gets a plain-language statement: what cancelled, what is left, and why.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;The same path works on a phone. The camera comes first, because a trader usually starts from a notebook. The ledger and the finance dashboard use &lt;a href=&quot;https://www.ag-grid.com/&quot;&gt;AG Grid&lt;/a&gt; and AG Studio.&lt;/p&gt;
+&lt;h2 id=&quot;What-is-the-AI-allowed-to-do&quot;&gt;&lt;a href=&quot;#What-is-the-AI-allowed-to-do&quot; class=&quot;headerlink&quot; title=&quot;What is the AI allowed to do?&quot;&gt;&lt;/a&gt;What is the AI allowed to do?&lt;/h2&gt;&lt;p&gt;For us, this was critical. Debts are money, so we set strict rules on the AI, and we enforce them in plain code.&lt;/p&gt;
+&lt;p&gt;The AI can:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;read a sentence or a notebook photo and draft the debts;&lt;/li&gt;
+&lt;li&gt;ask a question when a name or an amount is unclear;&lt;/li&gt;
+&lt;li&gt;suggest a fix when two traders claim different amounts;&lt;/li&gt;
+&lt;li&gt;write the sentences of each statement.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The AI cannot:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;compute or change an amount. Money math is plain, tested code.&lt;/li&gt;
+&lt;li&gt;build a debt by itself. It returns only the other trader and the direction. The code builds the debtor and the creditor.&lt;/li&gt;
+&lt;li&gt;save anything. Nothing is saved until a person clicks, and every AI answer is validated before use.&lt;/li&gt;
+&lt;li&gt;confirm a debt. Both traders must approve it.&lt;/li&gt;
+&lt;li&gt;put an amount in a statement. The amounts come from the engine.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;On the payment side:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;The server never trusts an amount from the browser.&lt;/li&gt;
+&lt;li&gt;A retry cannot pay twice: the round id is the payout batch id.&lt;/li&gt;
+&lt;li&gt;No payout runs before every pay-in is captured.&lt;/li&gt;
+&lt;li&gt;Without an AI key, a plain-code fallback takes over. Without PayPal keys, payments are simulated. The screen says so in both cases. The hosted demo runs this way.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;In &lt;a href=&quot;/2026/11/01/Meet-Zotra/&quot; title=&quot;🚀 Meet Zotra&quot;&gt;Zotra&lt;/a&gt;, the rule was: “The AI drafts. People decide.” We kept it here and added one more: the AI never touches the numbers.&lt;/p&gt;
+&lt;h2 id=&quot;Why-“Alamino”&quot;&gt;&lt;a href=&quot;#Why-“Alamino”&quot; class=&quot;headerlink&quot; title=&quot;Why “Alamino”?&quot;&gt;&lt;/a&gt;Why “Alamino”?&lt;/h2&gt;&lt;p&gt;Another little Malagasy lesson.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Alamino&lt;/strong&gt; means “organize”, “sort out”, “arrange”, “put in order” or “settle”. For example:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Alamino ny saina&lt;/strong&gt;: “calm your mind”.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Alamino ny efitranonao&lt;/strong&gt;: “tidy up your room”.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The app settles the debts between traders. Hence the name.&lt;/p&gt;
+&lt;p&gt;This is the second dish from my cooking pot (see &lt;a href=&quot;/2026/10/25/Toko/&quot; title=&quot;Toko&quot;&gt;Toko&lt;/a&gt;), and this time I did not cook alone. &lt;em&gt;Toko telo nahamasa-nahandro&lt;/em&gt;: it took three stones to cook this meal.&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Workshop" scheme="https://donovan-ratefison.mg/categories/Workshop/"/>
+    
+    
+    <category term="AI" scheme="https://donovan-ratefison.mg/tags/AI/"/>
+    
+    <category term="Alamino" scheme="https://donovan-ratefison.mg/tags/Alamino/"/>
+    
+    <category term="Malagasy" scheme="https://donovan-ratefison.mg/tags/Malagasy/"/>
+    
+    <category term="PayPal" scheme="https://donovan-ratefison.mg/tags/PayPal/"/>
+    
+    <category term="PayPal Developer" scheme="https://donovan-ratefison.mg/tags/PayPal-Developer/"/>
+    
+    <category term="AG Grid" scheme="https://donovan-ratefison.mg/tags/AG-Grid/"/>
+    
+    <category term="Fintech" scheme="https://donovan-ratefison.mg/tags/Fintech/"/>
+    
+    <category term="Hackathon" scheme="https://donovan-ratefison.mg/tags/Hackathon/"/>
+    
+    <category term="Open Source" scheme="https://donovan-ratefison.mg/tags/Open-Source/"/>
+    
+    <category term="announcement" scheme="https://donovan-ratefison.mg/tags/announcement/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>🚀 Meet Zotra</title>
+    <link href="https://donovan-ratefison.mg/2026/11/01/Meet-Zotra/"/>
+    <id>https://donovan-ratefison.mg/2026/11/01/Meet-Zotra/</id>
+    <published>2026-11-01T17:26:18.000Z</published>
+    <updated>2026-11-01T17:26:18.000Z</updated>
+    
+    
+    <summary type="html">&lt;img src=&quot;/2026/11/01/Meet-Zotra/zotra-logo.png&quot; class=&quot;&quot; width=&quot;400&quot; title=&quot;Zotra&quot; alt=&quot;Zotra, workflow studio for banks&quot;&gt;
+
+&lt;p&gt;I took part in the &lt;a href=&quot;https://cerebralvalley.ai/e/meta-ai-developer-hackathon&quot;&gt;Meta Global AI Developer Hackathon 2026&lt;/a&gt; as an indie dev, and I built Zotra: an AI workflow studio that turns a bank’s credit policy (a PDF) into a tested approval app.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Video: &lt;a href=&quot;https://www.youtube.com/watch?v=FBQbIOHB1C8&quot;&gt;the demo on YouTube&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Live demo: &lt;a href=&quot;https://zotra-demo.donovan-ratefison.mg/&quot;&gt;zotra-demo.donovan-ratefison.mg&lt;/a&gt; (no install, no account)&lt;/li&gt;
+&lt;li&gt;Source code: &lt;a href=&quot;https://github.com/donovan-ratefison/Zotra&quot;&gt;github.com&amp;#x2F;donovan-ratefison&amp;#x2F;Zotra&lt;/a&gt;, under the Apache 2.0 license&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;Why-“Zotra”&quot;&gt;&lt;a href=&quot;#Why-“Zotra”&quot; class=&quot;headerlink&quot; title=&quot;Why “Zotra”?&quot;&gt;&lt;/a&gt;Why “Zotra”?&lt;/h2&gt;&lt;p&gt;Time for another little Malagasy lesson (the last one was &lt;a href=&quot;/2026/10/25/Toko/&quot; title=&quot;Toko&quot;&gt;Toko&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Zotra&lt;/strong&gt; means “path”, “route” or “direction”. We use it in many contexts. For example:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Tambajotra&lt;/strong&gt;: a group of paths, so a network.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Zotra Nasionaly&lt;/strong&gt;: a national road.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Miara-mizotra&lt;/strong&gt;: walking together.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;A workflow is a route toward an end, a path to a destination. Just like a zotra. So the name was obvious.&lt;/p&gt;
+&lt;p&gt;I like to name the tools I build in Malagasy, because I find the language rich in meaning. I’m Malagasy, but it still surprises me how little I know about my own language. Some words feel elegant, even poetic, once you understand them.&lt;/p&gt;
+&lt;h2 id=&quot;Why-did-I-build-Zotra&quot;&gt;&lt;a href=&quot;#Why-did-I-build-Zotra&quot; class=&quot;headerlink&quot; title=&quot;Why did I build Zotra?&quot;&gt;&lt;/a&gt;Why did I build Zotra?&lt;/h2&gt;&lt;p&gt;A bank writes its credit procedures in PDF policies. To turn one policy into a workflow, business and IT teams meet for weeks. And at the end, nobody can easily say which step comes from which rule of the text.&lt;/p&gt;
+&lt;p&gt;I saw this first-hand, first as a developer, then as a PMO in a bank. We did the same exercise over and over again. The pattern is well known. But even with layers of abstraction, the process stays demanding for the developers, the testers and everyone else involved. Tweaking takes time. The back-and-forth takes time. In a bank, people are rarely available. By the end, days and weeks have passed.&lt;/p&gt;
+&lt;p&gt;Zotra is my attempt to fix this for those who still struggle with it. In my head, it’s almost a help sent to my past self. I made it open source so that anyone can use it, to update old policies or to create new ones. It can save a lot of time, especially for new banks that try to ship fast to keep up with the competition.&lt;/p&gt;
+&lt;h2 id=&quot;What-it-does&quot;&gt;&lt;a href=&quot;#What-it-does&quot; class=&quot;headerlink&quot; title=&quot;What it does&quot;&gt;&lt;/a&gt;What it does&lt;/h2&gt;&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Read the policy&lt;/strong&gt;: drop a PDF. The AI drafts the steps, roles, deadlines, documents and rules. Each step cites its paragraph in the PDF.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Shape the process&lt;/strong&gt;: edit the diagram by hand, or ask the AI assistant in plain words.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Test it&lt;/strong&gt;: play a case as any role. The AI can explain a failed check and write the test cases you missed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ship it&lt;/strong&gt;: freeze and publish. Each role gets its own app, in the bank’s colors.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Keep the policy up to date&lt;/strong&gt;: after a change, the AI rewrites the affected paragraphs for the bank to review.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;The-AI-drafts-People-decide&quot;&gt;&lt;a href=&quot;#The-AI-drafts-People-decide&quot; class=&quot;headerlink&quot; title=&quot;The AI drafts. People decide.&quot;&gt;&lt;/a&gt;The AI drafts. People decide.&lt;/h2&gt;&lt;p&gt;On a live case, the AI never decides. Only the rules and the people do. Nothing from the AI is saved until a person accepts it.&lt;/p&gt;
+&lt;p&gt;This matters to me. A tool does not think for itself: what it does is decided by the one who holds it. I wrote that about the &lt;a href=&quot;https://donovan-ratefison.mg/2026/07/12/The-Long-Way-Back-To-The-Vakana/&quot;&gt;vakana&lt;/a&gt;, and it is still true for AI. In &lt;a href=&quot;https://donovan-ratefison.mg/2025/12/07/The-Manual-Work-Authenticity-In-The-Age-Of-AI/&quot;&gt;an older post&lt;/a&gt;, I said that AI is like a car. Zotra is the road. The bank still chooses where to go.&lt;/p&gt;
+&lt;p&gt;In &lt;a href=&quot;/2026/10/25/Toko/&quot; title=&quot;Toko&quot;&gt;Toko&lt;/a&gt;, I promised to open the cooking pot. Here is the first dish. More will come, so keep your seat at the Avara-patana and stay warm near the hearth.&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Workshop" scheme="https://donovan-ratefison.mg/categories/Workshop/"/>
+    
+    
+    <category term="AI" scheme="https://donovan-ratefison.mg/tags/AI/"/>
+    
+    <category term="Workflow" scheme="https://donovan-ratefison.mg/tags/Workflow/"/>
+    
+    <category term="Malagasy" scheme="https://donovan-ratefison.mg/tags/Malagasy/"/>
+    
+    <category term="Open Source" scheme="https://donovan-ratefison.mg/tags/Open-Source/"/>
+    
+    <category term="announcement" scheme="https://donovan-ratefison.mg/tags/announcement/"/>
+    
+    <category term="Zotra" scheme="https://donovan-ratefison.mg/tags/Zotra/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Toko</title>
+    <link href="https://donovan-ratefison.mg/2026/10/25/Toko/"/>
+    <id>https://donovan-ratefison.mg/2026/10/25/Toko/</id>
+    <published>2026-10-25T11:09:26.000Z</published>
+    <updated>2026-10-25T11:09:26.000Z</updated>
+    
+    
+    <summary type="html">&lt;img src=&quot;/2026/10/25/Toko/toko.jpg&quot; class=&quot;&quot; width=&quot;600&quot; title=&quot;Toko&quot; alt=&quot;The three hearth stones of a fatana&quot;&gt;
+
+&lt;p&gt;This is what we call “Toko” in the Malagasy language: the hearth stones, a trivet that supports a cooking pot. I took this photo very recently. “Toko” sounds almost like the English word “took”. And the pieces of wood that did not burn completely are called “forohana”.&lt;/p&gt;
+&lt;p&gt;The hearth has its own expressions:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Toko telo nahamasa-nahandro&lt;/strong&gt;: the three stones that cooked the meal.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tsy toko tsy forohana&lt;/strong&gt;: no hearth stones, no unburned wood. Strangely, it can mean two opposite things, depending on the context. Either “there is plenty”, like plenty of money, or “there is nothing”, like when you have nothing left.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Most Malagasy words have multiple meanings, depending on the context in which we use them. Toko is one of them.&lt;/p&gt;
+&lt;p&gt;Other playful expressions illustrate this diversity of meaning. Take the following examples:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Manoko resaka&lt;/strong&gt;: starting a conversation (usually a very long one).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Manoko sikidy&lt;/strong&gt;: piling up the sikidy (the traditional Malagasy geomancy).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Antoko mpihira&lt;/strong&gt;: a choral group.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Toko voalohany&lt;/strong&gt;: chapter 1, or the first chapter.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Most meanings of Toko revolve around grouping things. But there are some exceptions. For example, “Manokom-bary” means cooking rice.&lt;/p&gt;
+&lt;p&gt;Why am I talking about all this?&lt;br&gt;Right now, I’m cooking a few interesting things that I will release publicly very soon. And I invite you to take the &lt;strong&gt;Avara-patana&lt;/strong&gt; (*) for this one, as tradition demands for honored guests.&lt;/p&gt;
+&lt;p&gt;So first, find a comfortable place. Soon, I’ll open the cooking pot and share some of what’s inside 😁.&lt;/p&gt;
+&lt;p&gt;(*) &lt;em&gt;In a traditional Malagasy house, the fatana (the hearth) is the central reference point. The Avara-patana, or the &lt;strong&gt;north side of the hearth&lt;/strong&gt;, is the place for honored guests.&lt;/em&gt;&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Workshop" scheme="https://donovan-ratefison.mg/categories/Workshop/"/>
+    
+    
+    <category term="Malagasy" scheme="https://donovan-ratefison.mg/tags/Malagasy/"/>
+    
+    <category term="announcement" scheme="https://donovan-ratefison.mg/tags/announcement/"/>
+    
+    <category term="culture" scheme="https://donovan-ratefison.mg/tags/culture/"/>
+    
+    <category term="language" scheme="https://donovan-ratefison.mg/tags/language/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>🚀 Vakana.mg is now open source</title>
+    <link href="https://donovan-ratefison.mg/2026/10/11/Vakana-mg-is-now-open-source/"/>
+    <id>https://donovan-ratefison.mg/2026/10/11/Vakana-mg-is-now-open-source/</id>
+    <published>2026-10-11T20:19:52.000Z</published>
+    <updated>2026-10-11T20:19:52.000Z</updated>
+    
+    
+    <summary type="html">&lt;img src=&quot;/2026/10/11/Vakana-mg-is-now-open-source/wordmark.png&quot; class=&quot;&quot; width=&quot;400&quot; title=&quot;Vakana.mg&quot; alt=&quot;The Vakana.mg wordmark&quot;&gt;
+
+&lt;p&gt;&lt;a href=&quot;https://vakana.mg/support/&quot;&gt;As promised&lt;/a&gt;, Vakana.mg is now open source. The app is stable enough, so I published the code under the Apache 2.0 license.&lt;/p&gt;
+&lt;p&gt;&lt;video controls preload=&quot;metadata&quot; style=&quot;max-width: 100%;&quot; src=&quot;/2026/10/11/Vakana-mg-is-now-open-source/vakana.mg-intro.mp4&quot;&gt;&lt;/video&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Source code: &lt;a href=&quot;https://github.com/donovan-ratefison/vakana.mg&quot;&gt;github.com&amp;#x2F;donovan-ratefison&amp;#x2F;vakana.mg&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;APK download: &lt;a href=&quot;https://github.com/donovan-ratefison/vakana.mg/releases&quot;&gt;GitHub Releases&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;You can read the code, build it, fork it, and send issues or pull requests.&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Roots" scheme="https://donovan-ratefison.mg/categories/Roots/"/>
+    
+    
+    <category term="Malagasy" scheme="https://donovan-ratefison.mg/tags/Malagasy/"/>
+    
+    <category term="Open Source" scheme="https://donovan-ratefison.mg/tags/Open-Source/"/>
+    
+    <category term="announcement" scheme="https://donovan-ratefison.mg/tags/announcement/"/>
+    
+    <category term="Note-taking" scheme="https://donovan-ratefison.mg/tags/Note-taking/"/>
+    
+    <category term="Vakana" scheme="https://donovan-ratefison.mg/tags/Vakana/"/>
+    
+    <category term="Tools for Thought" scheme="https://donovan-ratefison.mg/tags/Tools-for-Thought/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>My way of handling knowledge (Emacs Carnival - The Search for Knowledge)</title>
+    <link href="https://donovan-ratefison.mg/2026/08/29/My-way-of-handling-knowledge-Emacs-Carnival-The-Search-for-Knowledge/"/>
+    <id>https://donovan-ratefison.mg/2026/08/29/My-way-of-handling-knowledge-Emacs-Carnival-The-Search-for-Knowledge/</id>
+    <published>2026-08-29T12:00:00.000Z</published>
+    <updated>2026-08-29T12:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;img src=&quot;/2026/08/29/My-way-of-handling-knowledge-Emacs-Carnival-The-Search-for-Knowledge/search-for-knowledge.png&quot; class=&quot;asset-image&quot; width=&quot;600&quot; title=&quot;Search for knowledge&quot; alt=&quot;The Search for Knowledge&quot;&gt;
+
+&lt;p&gt;&lt;em&gt;This post is my participation in this month’s &lt;a href=&quot;https://www.chiply.dev/post-august-emacs-carnival&quot;&gt;Emacs Carnival&lt;/a&gt;, on the theme of The Search for Knowledge.&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id=&quot;About-my-current-workflow&quot;&gt;&lt;a href=&quot;#About-my-current-workflow&quot; class=&quot;headerlink&quot; title=&quot;About my current workflow&quot;&gt;&lt;/a&gt;About my current workflow&lt;/h2&gt;&lt;p&gt;My way of handling notes and knowledge has evolved a lot over time. I’ve written about my note-taking journey in &lt;a href=&quot;https://donovan-ratefison.mg/2024/07/20/My-note-taking-journey/&quot;&gt;this blog post&lt;/a&gt;.&lt;br&gt;As of today, my knowledge management sauce is composed of Emacs and &lt;a href=&quot;https://vakana.mg/&quot;&gt;Vakana.mg&lt;/a&gt;. I’ve been using Logseq less and less over the past few months.&lt;/p&gt;
+&lt;h3 id=&quot;Indoor&quot;&gt;&lt;a href=&quot;#Indoor&quot; class=&quot;headerlink&quot; title=&quot;Indoor&quot;&gt;&lt;/a&gt;Indoor&lt;/h3&gt;&lt;p&gt;In my day-to-day computer usage, I have the Emacs client open all day long with a scratch buffer ready for anything. I dump everything into the scratch buffer, remove or add paragraphs as needed and use &lt;a href=&quot;https://elpa.gnu.org/packages/vundo.html&quot;&gt;vundo&lt;/a&gt; for time traveling. I use no structure except some dashes as separation between topics.&lt;br&gt;Whether it’s to capture fleeting insights or mold prompts for LLMs, the scratch buffer acts as a buffer between my mind and the computer (notes, prompts, etc.).&lt;br&gt;If something interesting is worth saving, then I save it. I use &lt;a href=&quot;https://protesilaos.com/emacs/denote&quot;&gt;Denote&lt;/a&gt; for that.&lt;br&gt;If I’m not using my computer, I use pen and paper to capture thoughts and ideas, which I extract later on using a VLM if it’s worth saving. I talk about the process in &lt;a href=&quot;https://donovan-ratefison.mg/2026/03/01/My-2026-Note-Taking-Workflow/&quot;&gt;this post&lt;/a&gt;.&lt;/p&gt;
+&lt;h3 id=&quot;Outdoor&quot;&gt;&lt;a href=&quot;#Outdoor&quot; class=&quot;headerlink&quot; title=&quot;Outdoor&quot;&gt;&lt;/a&gt;Outdoor&lt;/h3&gt;&lt;p&gt;For external capture I use &lt;a href=&quot;https://vakana.mg/&quot;&gt;Vakana.mg&lt;/a&gt;, my own offline mobile app. It solves the problem of taking photos, writing notes and commenting on them at the same time.&lt;br&gt;Very practical when I’m in the wild documenting plants. When I’m back home, I can export to an Org file from my phone and send it to my computer using &lt;a href=&quot;https://localsend.org/&quot;&gt;LocalSend&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&quot;The-Search-for-Knowledge&quot;&gt;&lt;a href=&quot;#The-Search-for-Knowledge&quot; class=&quot;headerlink&quot; title=&quot;The Search for Knowledge&quot;&gt;&lt;/a&gt;The Search for Knowledge&lt;/h2&gt;&lt;h3 id=&quot;Retrieving&quot;&gt;&lt;a href=&quot;#Retrieving&quot; class=&quot;headerlink&quot; title=&quot;Retrieving&quot;&gt;&lt;/a&gt;Retrieving&lt;/h3&gt;&lt;p&gt;I don’t bother too much about retrieving. In Emacs, I either just open &lt;a href=&quot;https://protesilaos.com/emacs/denote&quot;&gt;Denote&lt;/a&gt; or use &lt;code&gt;project-find-regexp&lt;/code&gt; to reach whatever I want. Vakana.mg’s search also does fuzzy finding inside note contents.&lt;/p&gt;
+&lt;h3 id=&quot;On-knowledge-graphs&quot;&gt;&lt;a href=&quot;#On-knowledge-graphs&quot; class=&quot;headerlink&quot; title=&quot;On knowledge graphs&quot;&gt;&lt;/a&gt;On knowledge graphs&lt;/h3&gt;&lt;p&gt;From what I’ve learned and in my own experience, retention of knowledge works better when the owner defines the visual representation of the information to retain, so it matches the way their mind works, and not the other way around (by letting the patterns emerge).&lt;br&gt;Putting direct intent into the graph’s shape makes the retention of the knowledge stronger. It’s the same mechanism as “charging an image” for better retention in the &lt;a href=&quot;https://artofmemory.com/blog/mind-palace/&quot;&gt;Memory Palace&lt;/a&gt; technique.&lt;br&gt;Vakana.mg’s visual design works better for me because it’s easier to traverse nodes in a linear way. And custom threads representing specific topics make for clean reading and understanding.&lt;/p&gt;
+&lt;h3 id=&quot;Emacs-Packages-for-Knowledge-Management&quot;&gt;&lt;a href=&quot;#Emacs-Packages-for-Knowledge-Management&quot; class=&quot;headerlink&quot; title=&quot;Emacs Packages for Knowledge Management&quot;&gt;&lt;/a&gt;Emacs Packages for Knowledge Management&lt;/h3&gt;&lt;p&gt;I like &lt;a href=&quot;https://www.gnu.org/software/hyperbole/&quot;&gt;Hyperbole&lt;/a&gt; and &lt;a href=&quot;https://www.orgroam.com/&quot;&gt;org-roam&lt;/a&gt; but I don’t use them at all. I use &lt;a href=&quot;https://protesilaos.com/emacs/denote&quot;&gt;Denote&lt;/a&gt; and plain org files. The simpler, the better for me. Even the information structure is very simple: one file &amp;#x3D; one topic. The length may vary.&lt;/p&gt;
+&lt;h3 id=&quot;Where-do-all-my-notes-come-from&quot;&gt;&lt;a href=&quot;#Where-do-all-my-notes-come-from&quot; class=&quot;headerlink&quot; title=&quot;Where do all my notes come from?&quot;&gt;&lt;/a&gt;Where do all my notes come from?&lt;/h3&gt;&lt;p&gt;I don’t copy-paste much from other sources. Most of what I write comes from my brain. Either by digesting some books or through insights and observations.&lt;br&gt;The exceptions are pictures I take with my phone.&lt;/p&gt;
+&lt;h3 id=&quot;What’s-next-What-I-wish-to-have&quot;&gt;&lt;a href=&quot;#What’s-next-What-I-wish-to-have&quot; class=&quot;headerlink&quot; title=&quot;What’s next? What I wish to have&quot;&gt;&lt;/a&gt;What’s next? What I wish to have&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;Resurfacing random notes.&lt;br&gt;I write more notes than I can review. A lot of notes are buried forever. In my spare time, I want to be able to go through my old collected notes. I added the feature in Vakana.mg. I don’t have the system in place yet in Emacs.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Whiteboard inside Emacs.&lt;br&gt;&lt;a href=&quot;https://www.emacswiki.org/emacs/ArtistMode&quot;&gt;Artist mode&lt;/a&gt; is really good but it’s not that great for sharing because not everyone is a fan of ASCII art. Especially in a professional context. For that, I rely heavily on &lt;a href=&quot;https://excalidraw.com/&quot;&gt;Excalidraw&lt;/a&gt; for diagrams. Now that we have the &lt;a href=&quot;https://github.com/minad/emacs-canvas-patch&quot;&gt;Emacs canvas&lt;/a&gt;, I really hope someone will soon build something similar to Excalidraw within Emacs.&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Emacs" scheme="https://donovan-ratefison.mg/categories/Emacs/"/>
+    
+    
+    <category term="Workflow" scheme="https://donovan-ratefison.mg/tags/Workflow/"/>
+    
+    <category term="Emacs" scheme="https://donovan-ratefison.mg/tags/Emacs/"/>
+    
+    <category term="Note-taking" scheme="https://donovan-ratefison.mg/tags/Note-taking/"/>
+    
+    <category term="Vakana" scheme="https://donovan-ratefison.mg/tags/Vakana/"/>
+    
+    <category term="Memory Palace" scheme="https://donovan-ratefison.mg/tags/Memory-Palace/"/>
+    
+    <category term="PKM" scheme="https://donovan-ratefison.mg/tags/PKM/"/>
+    
+    <category term="Denote" scheme="https://donovan-ratefison.mg/tags/Denote/"/>
+    
+    <category term="LocalSend" scheme="https://donovan-ratefison.mg/tags/LocalSend/"/>
+    
+    <category term="EmacsCarnival" scheme="https://donovan-ratefison.mg/tags/EmacsCarnival/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>💭 My thought on Omarchy</title>
+    <link href="https://donovan-ratefison.mg/2026/08/27/My-thought-on-Omarchy/"/>
+    <id>https://donovan-ratefison.mg/2026/08/27/My-thought-on-Omarchy/</id>
+    <published>2026-08-27T19:18:43.000Z</published>
+    <updated>2026-08-27T19:18:43.000Z</updated>
+    
+    
+    <summary type="html">&lt;img src=&quot;/2026/08/27/My-thought-on-Omarchy/omarchy.png&quot; class=&quot;&quot; width=&quot;400&quot; title=&quot;Omarchy&quot; alt=&quot;Omarchy&quot;&gt;
+&lt;p&gt;Omarchy is a beautiful OS. DHH has done wonderful work on this. Extremely customizable with low effort and sane defaults.&lt;br&gt;If it were a few years ago, I can easily see how it could be my daily driver. I’ve always wanted an OS with a UI I can customize to my taste, but the cost in time and brainpower was heavy. LLMs solved that, and Omarchy is leveraging exactly that.&lt;/p&gt;
+&lt;p&gt;Omarchy is a chef’s kiss for those who love “ricing” their OS.&lt;/p&gt;
+&lt;p&gt;What I like about it:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Default tiling window manager&lt;/li&gt;
+&lt;li&gt;Comfortable to use&lt;/li&gt;
+&lt;li&gt;Malleable to the extreme&lt;/li&gt;
+&lt;li&gt;Easy to fix if anything breaks&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Things worth considering:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;LLM &amp;amp; AI Agent: The extreme malleability of Omarchy is not free of cost. You still have to pay for the LLM.&lt;/li&gt;
+&lt;li&gt;Distractions: Because it’s easy to customize, you’ll probably spend a lot of time exploring the possibilities, which is theoretically infinite.&lt;/li&gt;
+&lt;li&gt;Privacy: Unless you use a local LLM, be aware that your personal data might be sent to the LLM providers.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;I love seeing Linux distros with beautiful default UI like Omarchy. It makes Linux really appealing. But I know I won’t be using them as my daily drivers. I’ve long settled for the simplicity of Debian: pretty boring I admit, but it works so well and gets the job done.&lt;/p&gt;
+&lt;p&gt;Useful links:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Omarchy: &lt;a href=&quot;https://omarchy.org/&quot;&gt;https://omarchy.org/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;DHH: &lt;a href=&quot;https://dhh.dk/&quot;&gt;https://dhh.dk/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Debian: &lt;a href=&quot;https://www.debian.org/&quot;&gt;https://www.debian.org/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</summary>
+    
+    
+    
+    <category term="Tools" scheme="https://donovan-ratefison.mg/categories/Tools/"/>
+    
+    
+    <category term="AI" scheme="https://donovan-ratefison.mg/tags/AI/"/>
+    
+    <category term="Linux" scheme="https://donovan-ratefison.mg/tags/Linux/"/>
+    
+    <category term="omarchy" scheme="https://donovan-ratefison.mg/tags/omarchy/"/>
+    
+    <category term="DHH" scheme="https://donovan-ratefison.mg/tags/DHH/"/>
+    
+    <category term="debian" scheme="https://donovan-ratefison.mg/tags/debian/"/>
+    
+    <category term="llm" scheme="https://donovan-ratefison.mg/tags/llm/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>💭 I Smell Emacs and Smalltalk on DSH (DeepSeek Harness)</title>
+    <link href="https://donovan-ratefison.mg/2026/08/20/I-smell-Emacs-and-Smalltalk-on-DeepSeek-Harness/"/>
+    <id>https://donovan-ratefison.mg/2026/08/20/I-smell-Emacs-and-Smalltalk-on-DeepSeek-Harness/</id>
+    <published>2026-08-20T17:37:36.000Z</published>
+    <updated>2026-08-20T17:37:36.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Last week, Deepseek released &lt;strong&gt;DSH&lt;/strong&gt;, an agent harness with very interesting approach.&lt;br&gt;The same pitch used by VS Code and Eclipse RPC (2024): &lt;em&gt;“everything is a plugin”&lt;/em&gt; but this time it’s a bit different. Even the agent loop itself is a plugin.&lt;/p&gt;
+&lt;p&gt;In practice, you extend the tool by just prompting. (Reminds me of an &lt;a href=&quot;https://donovan-ratefison.mg/2025/08/17/Weird-Yet-Amazing-Modes-In-Emacs/&quot;&gt;old post of mine&lt;/a&gt; where I said that Emacs is like a modern “Magic Lamp”)&lt;br&gt;It allows maximum customizability and also opens many possibilities.&lt;br&gt;In the official article, they showcased adding snake game to the main interface. Pretty cool!&lt;/p&gt;
+&lt;p&gt;Around the same time, I spent a little time playing with the &lt;strong&gt;pi-coding-agent&lt;/strong&gt; on Emacs and was thinking that now if I want, I probably could extend Emacs indefinitely by just prompting.  &lt;/p&gt;
+&lt;p&gt;Weird synchronicity.&lt;/p&gt;
+&lt;p&gt;Anyway, here are some useful links if you want to know more:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://deepseek.com/harness/en/&quot;&gt;DSH announcement&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/deepseek-ai/deepseek-harness&quot;&gt;deepseek-harness repo&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/cordiverse/paper&quot;&gt;Cordis paper: A Programming Paradigm for Spatiotemporal Composability&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/dnouri/pi-coding-agent&quot;&gt;pi-coding-agent.el&lt;/a&gt;: the Emacs frontend I was playing with</summary>
+    
+    
+    
+    <category term="Emacs" scheme="https://donovan-ratefison.mg/categories/Emacs/"/>
+    
+    
+    <category term="Workflow" scheme="https://donovan-ratefison.mg/tags/Workflow/"/>
+    
+    <category term="Emacs" scheme="https://donovan-ratefison.mg/tags/Emacs/"/>
+    
+    <category term="ai-agent" scheme="https://donovan-ratefison.mg/tags/ai-agent/"/>
+    
+    <category term="deepseek" scheme="https://donovan-ratefison.mg/tags/deepseek/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>🚀 Vakana.mg mobile app is now available</title>
+    <link href="https://donovan-ratefison.mg/2026/08/09/Vakana-mg-mobile-app-is-now-available/"/>
+    <id>https://donovan-ratefison.mg/2026/08/09/Vakana-mg-mobile-app-is-now-available/</id>
+    <published>2026-08-09T12:37:59.000Z</published>
+    <updated>2026-08-09T12:37:59.000Z</updated>
+    
+    
+    <summary type="html">&lt;img src=&quot;/2026/08/09/Vakana-mg-mobile-app-is-now-available/wordmark.png&quot; class=&quot;&quot; width=&quot;400&quot; title=&quot;Vakana.mg&quot; alt=&quot;The Vakana.mg wordmark&quot;&gt;
+
+&lt;p&gt;After months of cooking, I am happy to announce that the mobile app is now&lt;br&gt;available for download at &lt;a href=&quot;https://vakana.mg/&quot;&gt;https://vakana.mg&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&quot;Some-highlights&quot;&gt;&lt;a href=&quot;#Some-highlights&quot; class=&quot;headerlink&quot; title=&quot;Some highlights&quot;&gt;&lt;/a&gt;Some highlights&lt;/h2&gt;&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Fully offline&lt;/strong&gt;. No ads, no data held hostage. Your data, your rules.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Flexible exports&lt;/strong&gt;: Export your threads and beads to HTML (from&lt;br&gt;templates), Markdown format (e.g., Obsidian), or rich Org files for Emacs&lt;br&gt;users.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Built-in inspiration&lt;/strong&gt;: Includes a list of use cases and possibilities.&lt;br&gt;Find one that fits you.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Feel free to explore and share with friends.&lt;/p&gt;
+&lt;img src=&quot;/2026/08/09/Vakana-mg-mobile-app-is-now-available/unlock.jpg&quot; class=&quot;&quot; width=&quot;300&quot; title=&quot;Vakana.mg lock screen&quot; alt=&quot;The Vakana.mg app lock screen with the mala logo&quot;&gt;
+
+&lt;img src=&quot;/2026/08/09/Vakana-mg-mobile-app-is-now-available/beads.jpg&quot; class=&quot;&quot; width=&quot;300&quot; title=&quot;Beads list&quot; alt=&quot;Your beads of life, laid out as a journal timeline&quot;&gt;
+
+&lt;img src=&quot;/2026/08/09/Vakana-mg-mobile-app-is-now-available/calendar.jpg&quot; class=&quot;&quot; width=&quot;300&quot; title=&quot;Book of days&quot; alt=&quot;The calendar view, a book of days&quot;&gt;
+
+&lt;img src=&quot;/2026/08/09/Vakana-mg-mobile-app-is-now-available/threads.jpg&quot; class=&quot;&quot; width=&quot;300&quot; title=&quot;Threads&quot; alt=&quot;Threads of life, grouped into collections&quot;&gt;
+
+&lt;img src=&quot;/2026/08/09/Vakana-mg-mobile-app-is-now-available/timeline.jpg&quot; class=&quot;&quot; width=&quot;300&quot; title=&quot;Timeline loop&quot; alt=&quot;A thread rendered as a looping bead chain&quot;&gt;
+
+&lt;img src=&quot;/2026/08/09/Vakana-mg-mobile-app-is-now-available/export.jpg&quot; class=&quot;&quot; width=&quot;300&quot; title=&quot;Export a thread&quot; alt=&quot;Export a thread to Org, Markdown, HTML, PDF, or Slides&quot;&gt;</summary>
+    
+    
+    
+    <category term="Roots" scheme="https://donovan-ratefison.mg/categories/Roots/"/>
+    
+    
+    <category term="Workflow" scheme="https://donovan-ratefison.mg/tags/Workflow/"/>
+    
+    <category term="Emacs" scheme="https://donovan-ratefison.mg/tags/Emacs/"/>
+    
+    <category term="Malagasy" scheme="https://donovan-ratefison.mg/tags/Malagasy/"/>
+    
+    <category term="announcement" scheme="https://donovan-ratefison.mg/tags/announcement/"/>
+    
+    <category term="Note-taking" scheme="https://donovan-ratefison.mg/tags/Note-taking/"/>
+    
+    <category term="Vakana" scheme="https://donovan-ratefison.mg/tags/Vakana/"/>
+    
+    <category term="Memory Palace" scheme="https://donovan-ratefison.mg/tags/Memory-Palace/"/>
+    
+    <category term="Tools for Thought" scheme="https://donovan-ratefison.mg/tags/Tools-for-Thought/"/>
+    
+    <category term="Org-mode" scheme="https://donovan-ratefison.mg/tags/Org-mode/"/>
+    
+    <category term="PKM" scheme="https://donovan-ratefison.mg/tags/PKM/"/>
+    
+    <category term="Obsidin" scheme="https://donovan-ratefison.mg/tags/Obsidin/"/>
+    
+    <category term="Markdown" scheme="https://donovan-ratefison.mg/tags/Markdown/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>💭 The Long Way Back to the Vakana</title>
+    <link href="https://donovan-ratefison.mg/2026/07/12/The-Long-Way-Back-To-The-Vakana/"/>
+    <id>https://donovan-ratefison.mg/2026/07/12/The-Long-Way-Back-To-The-Vakana/</id>
+    <published>2026-07-12T00:00:00.000Z</published>
+    <updated>2026-07-12T00:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Back in May, I told you the idea: that my ancestors’ beads and a Lisp program are &lt;a href=&quot;https://donovan-ratefison.mg/2026/05/31/My-Ancestors-Were-Writing-Lisp/&quot;&gt;the same shape&lt;/a&gt;. I made it sound like it arrived in a single evening. The idea did. Getting to the point where an evening like that was even &lt;em&gt;possible&lt;/em&gt; took most of my life, and it went the long way around: through woven straw, a programmable calculator, a private alphabet, and a pen I’ll tell you about in a minute.&lt;/p&gt;
+&lt;p&gt;This is that story. It’s more personal than the last one, and a good deal less tidy.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;When I was a child, the &lt;em&gt;vakana&lt;/em&gt;, our Malagasy beads, frightened me a little. Some of it was religion. But even as a boy, without the words for it, I understood that these were not ornaments. They were &lt;em&gt;loaded&lt;/em&gt;. They carried things: information, the way a label does, but also intentions, and qualities, and something heavier than either. The way a painting carries more than its paint.&lt;/p&gt;
+&lt;p&gt;The old beads take their names from plants, mostly (no accident, in a people as watchful of plants as mine), and the names are not tags. Each one is a compressed charge. So the beads made me uneasy, as if a curse might find me through my fingers if I touched one.&lt;/p&gt;
+&lt;p&gt;What is faintly ridiculous, and what took me years to see, is that the &lt;em&gt;imported&lt;/em&gt; beads never did this to me. The mass-produced ones felt like nothing at all. Empty, weightless, silent. There was a presence in the handmade thing the factory thing simply did not have. Hold that thought; I had it almost exactly backwards.&lt;/p&gt;
+&lt;p&gt;And underneath the fear, the fascination never left. People who wore the old beads (monks counting theirs, singers draped in &lt;em&gt;vakana&lt;/em&gt;) held my eye completely, even when it tipped into theatre. They carried an aura, mysterious and a little intimidating, because they had something the rest of us did not: a whole psychological arsenal, hung around the neck.&lt;/p&gt;
+&lt;p&gt;I think differently now about the man who burns his beads and calls them the devil’s tools. A tool does not think for itself. What it does is decided by the one who holds it. If you stab someone, &lt;em&gt;you&lt;/em&gt; are the devil, not the knife, and the same knife peels fruit. The Bible has been carried into war and into mercy both. A man is defined by his actions, not by what hangs at his neck. The object is innocent. I wish someone had told me that when I was small and afraid of a string of beads.&lt;/p&gt;
+&lt;p&gt;But I understood none of this for a long time. To come back and see what the &lt;em&gt;vakana&lt;/em&gt; was, I first had to leave it completely.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Two loves were planted in me early, before I could name either: a love of pattern, and a love of structure. They turned out to be the same love.&lt;/p&gt;
+&lt;p&gt;The first thing I remember as both art &lt;em&gt;and&lt;/em&gt; data was my grandmother’s hands moving through woven straw: &lt;em&gt;rary&lt;/em&gt;, the plaiting that is everywhere in Malagasy life. A pattern held in the fingers, built up unit by unit into a whole. I did not know I was watching a data structure being assembled by hand. I just thought it was beautiful.&lt;/p&gt;
+&lt;p&gt;Then a book, &lt;em&gt;Vorona Malagasy&lt;/em&gt;, somehow set me chasing Japanese, and I fell for &lt;em&gt;katakana&lt;/em&gt;, those clean little signs. They are a &lt;em&gt;kana&lt;/em&gt;: a syllabary, marks that stand for sounds, the way &lt;em&gt;hiragana&lt;/em&gt; and the roman letters I am writing in now do. They spell; they do not mean. I got so taken with signs that, as a little boy, I invented my own, a private set of characters I wrote with my left hand that only I could read. But what truly caught me was &lt;em&gt;kanji&lt;/em&gt;: a sign that is not a spelling at all, but carries its meaning on its own, whole, however you say it aloud. I see now I was already circling the one thing this whole story is about, and that a bead, though it took me decades to see it, is a &lt;em&gt;kanji&lt;/em&gt;, not a &lt;em&gt;kana&lt;/em&gt;: not a spelling of a sound, but a sign that carries its own meaning. I thought I was only playing.&lt;/p&gt;
+&lt;p&gt;Then my cousin built a game on a programmable calculator, and that was that: I had to know how the machine was made to obey. I became a computer scientist. I kept learning kanji, because the signs never let me go. I wrote software for a living. I kept my journal on my phone, in OneNote. I had built a whole life inside the digital, the modern, the imported, about as far from a string of beads as a person can get.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;And then I got stuck. Nothing you could point to, just a plateau, a sense of being lodged in my own life. I changed jobs, and the new work pushed me to find a better way to take notes. That led me to the Zettelkasten, and the Zettelkasten led me down a long, happy rabbit hole of note-taking systems.&lt;/p&gt;
+&lt;p&gt;The hinge of the whole story is a pen.&lt;/p&gt;
+&lt;p&gt;I was doing an observation exercise, just attending closely to an ordinary object in my hand. Afterward I could recall the pen in absurd detail: its weight, its seams, the wear on the clip, the exact way the light sat on it. All of it. Except one thing: the serial number.&lt;/p&gt;
+&lt;p&gt;That blank told me two things, and they rearranged me.&lt;/p&gt;
+&lt;p&gt;One: I do not have a memory problem. Almost no one does. What we call a bad memory is, nearly always, a focus problem wearing a disguise.&lt;/p&gt;
+&lt;p&gt;Two, and this became the seed of everything since: the serial number would not stick &lt;em&gt;because it meant nothing to me.&lt;/em&gt; It did not harmonize with the rest of the pen. A string of marks with no charge, no relation, no reason to hold, exactly like the empty factory bead that had never frightened me. Meaning is what makes a thing stay. The unmeant thing slides off.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;I already held the whole pen (the weight, the seams, the way the light sat on it), so I went back for the one thing that had refused me: the serial number. I tried to brute-force it, plain repetition, and it would not stick. Of course it wouldn’t; numbers slip because their spoken names are long and mean nothing. So I got stubborn: I tried using just the first Malagasy syllable of each digit and stitching those into little words. It worked astonishingly well. I had to tweak the 4 and the 6 because they resemble each other, but it worked.&lt;/p&gt;
+&lt;p&gt;I was amazed I had reached my age without seeing something so simple, and, of course, others had been there long before me. That is how I found the Major System, centuries old and far more mature: it assigns each digit a consonant sound and builds words from those, where my trick only borrowed the first syllables of our number-words. Not the same idea, but unmistakably the same family, and proof I had stumbled onto something real. That sent me down a second rabbit hole, the memory arts, until I reached the Memory Palace and started walking my number-words through remembered rooms. I found Anthony Metivier and read everything of his I could; the way he thinks about it finally explained &lt;em&gt;why&lt;/em&gt; the pen had stuck so well that day.&lt;/p&gt;
+&lt;p&gt;And somewhere in the trial and error I learned the one thing I, of all people, did not want to be true. For memory, the physical always beats the digital. I love the digital; I have spent my life in it. I tried virtual rooms, every strange combination I could invent; I even built myself a little tool to design imaginary places, a level-editor for the mind. None of it held. A digital place I have to &lt;em&gt;work&lt;/em&gt; to remember. A real place I walk through once is mine forever. My own memory kept voting, against my wishes, for the physical.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Finally understanding how memory actually works turned me around to face my own ancestors, and answered a question I had been carrying without noticing. The &lt;em&gt;Ntaolo&lt;/em&gt;, our old ones, left behind a whole ethics of living: thousands of proverbs that still do their work, and &lt;em&gt;fihavanana&lt;/em&gt;, the bond of kinship and harmony we still measure ourselves against. How did they build and carry all of that with almost no writing, and none of our machines? It had embarrassed me, faintly, the way colonized people are taught to be faintly embarrassed about their own. Now it was obvious. To encode, and to store: that is what the Major System and the Memory Palace are, and it is exactly what we do in computer science. They simply did it in the mind, with the tools every human being is issued at birth. And it is not ours alone; the same thing surfaces, in different dress, across indigenous cultures the world over.&lt;/p&gt;
+&lt;p&gt;Once I could see that, the &lt;em&gt;vakana&lt;/em&gt; clicked into place, and I could not unsee it. I have &lt;a href=&quot;https://donovan-ratefison.mg/2026/05/31/My-Ancestors-Were-Writing-Lisp/&quot;&gt;written about what I saw&lt;/a&gt;: the bead as a data structure, the shape of Lisp, &lt;em&gt;code is data, data is code&lt;/em&gt;, the serpent that eats its tail. I won’t repeat it here. What matters for &lt;em&gt;this&lt;/em&gt; story is smaller and more personal: the question that had quietly shamed me turned out to have been answered all along by the very thing I had been taught to fear.&lt;/p&gt;
+&lt;p&gt;The &lt;em&gt;vakana&lt;/em&gt; were everywhere in public life once, and nowhere more than in the hands of the &lt;em&gt;ombiasy&lt;/em&gt;, our healer-sages, the keepers of what a community needed to remember. Ask the obvious question: how did they hold it all, without a computer and without much in the way of scripture? Picture an &lt;em&gt;ombiasy&lt;/em&gt; who works out a new plant-medicine today. How does he keep it? How does he hand it to the one who comes after him? The bead. We have computers and keyboards; our parents had pen and paper; they had &lt;em&gt;vakana&lt;/em&gt; and &lt;em&gt;rary&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;And here the childhood fear came back to me, turned the right way round at last. The factory bead had never frightened me because it was &lt;em&gt;empty&lt;/em&gt;: no one had ever encoded anything into it. The presence I had felt in the handmade &lt;em&gt;vakana&lt;/em&gt; was never in the glass or the seed. It was the encoding, the intention, the meaning a person had pressed into it. An unchosen, unmeant bead is inert, the way the serial number was inert. What I felt as a boy was not superstition, exactly. It was a crude, correct respect for a &lt;em&gt;loaded&lt;/em&gt; thing. I had been right about the weight. I had only been wrong about where it lived.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;So I came back. Not to a string of beads in my pocket, not yet, but to the recognition, which is its own kind of homecoming.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://vakana.mg/&quot;&gt;Vakana.mg&lt;/a&gt;, the thing I am building, is simply what my own century has put in my hands. The way they had &lt;em&gt;vakana&lt;/em&gt; and &lt;em&gt;rary&lt;/em&gt;, I have a database and a screen. I have been honest &lt;a href=&quot;https://donovan-ratefison.mg/2026/05/31/My-Ancestors-Were-Writing-Lisp/&quot;&gt;elsewhere&lt;/a&gt; about what isn’t mine in any of this, and about how small a portion of the real thing an app can hold. The physical always wins; my own memory taught me that against my will, and I mean to keep being honest about it.&lt;/p&gt;
+&lt;p&gt;But what I had was never brilliance. It was the accident of one biography (the woven straw, the calculator, the kanji, the pen, the palace) setting me, without my ever arranging it, in the one place from which the straw and the sign and the remembered room and the bead could be seen as a single idea wearing four sets of clothes, the oldest of them ours. That is the whole of what I did. I stood where the doors between those rooms happened to be open, and I was stubborn enough not to look away.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The system existed before the app and will outlast it.&lt;/strong&gt; The serpent had its tail in its mouth long before I noticed. My grandmother’s hands were assembling a data structure out of straw while I watched, and it took me a degree in computer science and a long detour through the art of memory to come home and see what she was doing.&lt;/p&gt;
+&lt;p&gt;The long way back was the only way I knew.&lt;/p&gt;
+&lt;p&gt;We have a proverb for the shape of it: &lt;em&gt;Miriorio foana ny angidina, fa any an-kady ihany ny iafarana&lt;/em&gt;: the dragonfly wanders and wanders, but in the end it always comes back to the ditch it came from. I wandered a long way. It was always going to end here, at the bead.&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Roots" scheme="https://donovan-ratefison.mg/categories/Roots/"/>
+    
+    
+    <category term="insight" scheme="https://donovan-ratefison.mg/tags/insight/"/>
+    
+    <category term="Malagasy" scheme="https://donovan-ratefison.mg/tags/Malagasy/"/>
+    
+    <category term="Rary" scheme="https://donovan-ratefison.mg/tags/Rary/"/>
+    
+    <category term="Lisp" scheme="https://donovan-ratefison.mg/tags/Lisp/"/>
+    
+    <category term="Note-taking" scheme="https://donovan-ratefison.mg/tags/Note-taking/"/>
+    
+    <category term="Vakana" scheme="https://donovan-ratefison.mg/tags/Vakana/"/>
+    
+    <category term="Memory Palace" scheme="https://donovan-ratefison.mg/tags/Memory-Palace/"/>
+    
+    <category term="Tools for Thought" scheme="https://donovan-ratefison.mg/tags/Tools-for-Thought/"/>
+    
+    <category term="Kanji" scheme="https://donovan-ratefison.mg/tags/Kanji/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>💭 Vakana Thinking</title>
+    <link href="https://donovan-ratefison.mg/2026/06/07/Vakana-Thinking/"/>
+    <id>https://donovan-ratefison.mg/2026/06/07/Vakana-Thinking/</id>
+    <published>2026-06-07T20:46:38.000Z</published>
+    <updated>2026-06-07T20:46:38.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;As I am using the &lt;em&gt;Vakana.mg&lt;/em&gt; app heavily in recent days, my mind can’t stop thinking about vakana and beads in general; there’s so much to uncover.&lt;/p&gt;
+&lt;p&gt;When someone commented on my &lt;a href=&quot;https://www.reddit.com/r/lisp/comments/1tttcm3/im_a_malagasy_dev_and_im_fairly_sure_my_ancestors/&quot;&gt;Reddit post&lt;/a&gt; that he wondered if beads came before language or not, it triggered a lot of crazy theories and questions within me. So let me take you on a special tour inside my mind today.&lt;/p&gt;
+&lt;p&gt;Beads are powerful in a way I’ve never imagined before. I recognize now that I might’ve never thought that way if not for learning computer science and putting my feet deep enough into the Memory Palace technique.&lt;/p&gt;
+&lt;p&gt;I’ve always thought great memorization is only for the elite or the chosen few. That an average guy like myself could never go beyond a certain memory limit and could never memorize a book from cover to cover in my entire life. It seems I was completely wrong. It is possible, and within reach of anybody. The only questions are just “what do I want to remember?” and “why would I do it?”. The questions shifted from the ability to memorize to the motivation to commit to it.&lt;/p&gt;
+&lt;p&gt;Memory Palace did a great job breaking two of my biases about humans in general:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;That our mind can’t intentionally store huge amounts of information, so some external storage is always needed.&lt;/li&gt;
+&lt;li&gt;That writing is the only way to store and transmit huge amounts of data with high fidelity. Oral transmission seemed weaker and always ended up being like the Chinese Whispers game.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;With Memory Palace in any of its many forms, both high-fidelity retention and storage of very large data can be done.&lt;/p&gt;
+&lt;p&gt;The link between computer science and beads was a revelation to me. It opened my mind to a broader perspective on the beads, and on the entire Malagasy culture and heritage. I started to see patterns emerging one by one, connecting seemingly unrelated dots.&lt;/p&gt;
+&lt;p&gt;In computer science, a program is a sequence of well-chosen instructions executed one by one in a defined order. A vakana chain is strangely similar.&lt;/p&gt;
+&lt;p&gt;It’s a sequence of information, intention or instructions, put in a specific order.&lt;/p&gt;
+&lt;img src=&quot;/2026/06/07/Vakana-Thinking/Loci-vakana.png&quot; class=&quot;&quot; width=&quot;600&quot; title=&quot;A vakana chain encoding LOCI&quot; alt=&quot;a vakana chain encoding LOCI&quot;&gt;
+
+&lt;p&gt;If traveled one by one, a well-charged sequence of vakana acts like a program. A program executed not by an external machine but by the mind.&lt;/p&gt;
+&lt;p&gt;By &lt;em&gt;charged&lt;/em&gt;, I mean it the Memory Palace way: the bead’s meaning or name is made vivid and striking, even emotional or a little absurd, so it sticks instead of sliding off.&lt;/p&gt;
+&lt;p&gt;A program can be anything, from a game to a calendar to a calculator to more complex ones interacting with each other. It can also be a useless one or a harmful one.&lt;/p&gt;
+&lt;p&gt;It is the same for vakana chains. The difference lies not in how they’re executed, but in what they process, and in what runs the program.&lt;/p&gt;
+&lt;p&gt;In that regard, the vakana system’s input isn’t limited to tangible data and physical objects. It can also be qualities, or other non-material forms.&lt;/p&gt;
+&lt;p&gt;In other words, it could be used as a metacognitive or psychological tool too. I don’t pretend to know much about the mechanism behind prayer and meditation beads, but if I had to guess, this is a similar pattern. If someone wants to do some kind of programming into their own psyche, I suppose this is one obvious way. As long as the person knows (or has learned) the language of the beads, or is smart enough to invent their own, they can become very powerful.&lt;/p&gt;
+&lt;p&gt;And this might be part of why the Ombiasy, our great sages and shamans, were highly respected back then. They are the teachers, the masters and keepers of the system, the crafts and the languages. They are the equivalent of what the Software Engineers, Psychologists and Doctors could be in an era where computers, modern medicine, and modern psychology didn’t exist.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;(And witches could be the &lt;strong&gt;black hat&lt;/strong&gt; hackers of that time 😄.)&lt;/em&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;To answer the initial question, if ancient people used beads instead of language, I believe they could’ve built extremely complex things, wonders that we would never even think of. After all, beads can be made from organic materials like bones, wood, seeds etc. They don’t have to be gems or plastics. Which means they can degrade over time and leave nothing for archeology to find.&lt;/p&gt;
+&lt;p&gt;Vakana chains are highly versatile and practical if you think about it. They can be attached to almost anything. They can be worn on the body or fastened to various objects.&lt;/p&gt;
+&lt;p&gt;They can be woven through clothes, braided into the hair, hung on the wall, looped or clipped to some tools etc. Multiple physical programs, ready for execution.&lt;/p&gt;
+&lt;p&gt;When I think about how rich the Malagasy vakana vocabulary truly is (the way their names are encoded etc), I wonder what the heck our ancestors built back then, and how much of our heritage we lost over time because of ignorance, fear, and most of all prejudice.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;em&gt;P.S. Vakana.mg, the app, isn’t public yet; it’s still being built. If you’d like a heads-up when it opens, there’s a sign-up at &lt;a href=&quot;https://vakana.mg/&quot;&gt;vakana.mg&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Roots" scheme="https://donovan-ratefison.mg/categories/Roots/"/>
+    
+    
+    <category term="insight" scheme="https://donovan-ratefison.mg/tags/insight/"/>
+    
+    <category term="Malagasy" scheme="https://donovan-ratefison.mg/tags/Malagasy/"/>
+    
+    <category term="Vakana" scheme="https://donovan-ratefison.mg/tags/Vakana/"/>
+    
+    <category term="Memory Palace" scheme="https://donovan-ratefison.mg/tags/Memory-Palace/"/>
+    
+    <category term="Tools for Thought" scheme="https://donovan-ratefison.mg/tags/Tools-for-Thought/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>💭 My Ancestors Were Writing Lisp</title>
+    <link href="https://donovan-ratefison.mg/2026/05/31/My-Ancestors-Were-Writing-Lisp/"/>
+    <id>https://donovan-ratefison.mg/2026/05/31/My-Ancestors-Were-Writing-Lisp/</id>
+    <published>2026-05-31T00:00:00.000Z</published>
+    <updated>2026-05-31T00:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;I’ve been hard on Lisp lately.&lt;/p&gt;
+&lt;p&gt;Last time I wrote here, I called it a curse: a language so powerful that everyone who touches it ends up building their own private dialect, until no one can quite understand anyone else. A small Tower of Babel, assembled out of parentheses. I still think that’s true.&lt;/p&gt;
+&lt;p&gt;But I left something out of that post, because it didn’t fit the argument I was making. The same Lisp idea that scatters programmers did the opposite thing to me, once. It didn’t scatter anything. It pulled something very old back together.&lt;/p&gt;
+&lt;p&gt;It gave me back my ancestors.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Let me explain, because it sounds like more than it is.&lt;/p&gt;
+&lt;p&gt;I’m not a Lisp programmer by trade. I just love the elegance of the thing: I’ve lived inside Emacs for years, written my own Elisp, poked at Clojure enough to feel what makes the family different. And the difference, the one everyone eventually trips over, is this: in Lisp, code and data are the same kind of thing. A list of symbols is information, or it’s a program, depending only on how you choose to read it. &lt;em&gt;Data is code, and code is data.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Most people find that strange. Some find it beautiful. I was sitting with the strangeness of it one evening when something turned over in my head.&lt;/p&gt;
+&lt;p&gt;The &lt;em&gt;vakana&lt;/em&gt;, I realized, were the same shape.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Vakana&lt;/em&gt; is our Malagasy word for beads, and there is no other word for them in my language, which tells you something about how old they are. I grew up knowing two things about them. That they were beautiful. And that they were a little frightening: in Madagascar, beads are tangled up with sorcery, and you learn young to keep a respectful distance.&lt;/p&gt;
+&lt;p&gt;What nobody told me, what I had to go the long way around to see, is that they were also a tool for thinking.&lt;/p&gt;
+&lt;p&gt;A bead has a form, a surface, a feeling it carries, a mark. Thread a few together and you have a sentence. Wear them in an order and you have a record. Pass them to someone and you have a message. The bead isn’t only &lt;em&gt;worn&lt;/em&gt;; it is &lt;em&gt;read&lt;/em&gt;. And it doesn’t only get read; it &lt;em&gt;does&lt;/em&gt;: it anchors a memory, marks an intention, names a person, declares a state. A unit that is at once what you say and what you mean. The exact shape a Lisp programmer knows in his fingers.&lt;/p&gt;
+&lt;p&gt;Structurally, it was a small thing to notice. What it implied was not.&lt;/p&gt;
+&lt;img src=&quot;/2026/05/31/My-Ancestors-Were-Writing-Lisp/the-vakana-system-vertical.png&quot; class=&quot;&quot; width=&quot;600&quot; title=&quot;The vakana as a system&quot; alt=&quot;the vakana as a system&quot;&gt;
+
+&lt;p&gt;&lt;em&gt;(Added after a reader asked for a concrete example.)&lt;/em&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;For most of my education I’d absorbed, without anyone ever saying it out loud, that the practices of my ancestors were &lt;em&gt;aesthetic&lt;/em&gt;. Or &lt;em&gt;spiritual&lt;/em&gt;. Or &lt;em&gt;symbolic&lt;/em&gt;, and sometimes those words were just a polite way of saying &lt;em&gt;not quite serious&lt;/em&gt;. The real thinking tools belonged to modernity: the journal, the calendar, the database.&lt;/p&gt;
+&lt;p&gt;But the &lt;em&gt;vakana&lt;/em&gt; are exactly that. My ancestors used them the way I use a journal, to hold what happened, what to remember, what to commit to. The way I use a calendar, to pin meaning to a time and a place. The way an engineer uses a schema, to compose meaning out of a few fixed parts. They wore the whole system on the body, where it could be touched and counted without looking.&lt;/p&gt;
+&lt;p&gt;What I had been taught to see as ornament was the operating system.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;There’s a second half to this, and it’s the half that turned the realization from &lt;em&gt;clever&lt;/em&gt; into &lt;em&gt;important&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;Malagasy is a language made of pictures, and you hear it most clearly in the way we keep time. We don’t say &lt;em&gt;one-thirty in the morning&lt;/em&gt;; we say &lt;em&gt;mitrena ombilahy&lt;/em&gt;, the bellowing of the bull. Two in the morning is &lt;em&gt;maneno sahona&lt;/em&gt;, when the frogs call. Six in the evening is &lt;em&gt;maty masoandro&lt;/em&gt;, the death of the sun. (&lt;a href=&quot;https://donovan-ratefison.mg/2025/11/16/On-The-Malagasy-Sense-Of-Time&quot;&gt;I wrote about this once&lt;/a&gt;: in Malagasy, time is told by what the world is &lt;em&gt;doing&lt;/em&gt;, not by a number.) Even the turning of the year was read this way once. The month-names we use today are borrowed Arab zodiac, but the older Malagasy ones were small descriptions of the world: &lt;em&gt;Papangolahy lava elatra&lt;/em&gt;, the long winged male &lt;a href=&quot;https://mg.wikipedia.org/wiki/Papango&quot;&gt;Papango&lt;/a&gt;, for the season the zodiac calls Aries.&lt;/p&gt;
+&lt;p&gt;And it isn’t only time. The names themselves are descriptions. A tree can be called &lt;em&gt;Mpanjakaben’ny tany&lt;/em&gt;, the great king of the earth; the pomegranate is &lt;em&gt;Apongaben-danitra&lt;/em&gt;, heaven’s great drum. A person’s name can be a whole sentence: &lt;em&gt;Andriantsimitoviaminandriandehibe&lt;/em&gt;, the noble without equal among the great nobles. To name a thing, in Malagasy, is already to draw it. To think in the language is to think in pictures.&lt;/p&gt;
+&lt;p&gt;I knew, before I made the connection, how much that matters, because I’d wandered into the Art of Memory. The Memory Palace: the old trick that lets a person hold a whole shuffled deck, or a thousand names, by placing vivid images in remembered rooms. It works because memory is built for image and place far more than for word and order. The Greeks thought they’d discovered it. They were late too.&lt;/p&gt;
+&lt;p&gt;The classical memory artists knew one more thing: that the &lt;em&gt;kind&lt;/em&gt; of image matters. An image that frightens or shocks or moves you sticks; a neutral one slides off. And here is the part that stopped me: the &lt;em&gt;vakana&lt;/em&gt; names are already charged that way. &lt;em&gt;Tsileondoza&lt;/em&gt;, roughly &lt;em&gt;disaster cannot undo it&lt;/em&gt;, is a bead worn against ruin. The whole intention compressed into one frightening word, carried on the body.&lt;/p&gt;
+&lt;p&gt;So the fear that follows the beads in Malagasy life, the sorcery, the thing I was taught to keep away from, was never a superstition wrapped around a harmless object. It &lt;em&gt;was&lt;/em&gt; the technology working. An emotionally inert bead is a worse memory tool than a charged one. My ancestors built their system out of images that stick, and one of the surest ways to make an image stick is to make it a little dangerous.&lt;/p&gt;
+&lt;p&gt;It was a cognitive technology. It was also magic. I’ve stopped thinking those two sentences argue with each other.&lt;/p&gt;
+&lt;p&gt;This was not another technique. It was one of the most sophisticated tools for thought any culture has ever produced, and most of us who inherited it have forgotten that this is what it ever was.&lt;/p&gt;
+&lt;p&gt;Let me not overstate it, though. The art is not dead. The &lt;em&gt;ombiasy&lt;/em&gt;, our sages and healers, the keepers of the old knowledge, still hold the &lt;em&gt;vakana&lt;/em&gt;, and hold it far more deeply than I do; there are things in it I probably can’t yet fathom. What’s been lost is not the tradition itself but the everyday relation most of us had to it: the way it was once common knowledge and is now a specialist’s, kept by a few while the rest of us learned only to be a little afraid of it.&lt;/p&gt;
+&lt;p&gt;I’d like that to be known again, by the rest of us. That, honestly, is most of why I’m doing any of this.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Here is what is mine, and what is not.&lt;/p&gt;
+&lt;p&gt;I didn’t invent the &lt;em&gt;vakana&lt;/em&gt;; they’re older than my whole line. I didn’t discover that they form a language, either. That reading came from inside the tradition itself, and it had been set down in serious, scientific study years before I had any interest in note-taking or productivity, before I had even started to learn computer science. It was never mine to claim. And the bead itself was never the genius: the genius was the grammar that could take any object, even a foreign one, and make it carry meaning.&lt;/p&gt;
+&lt;p&gt;So what’s mine is small, and I want to keep it small. Only this: I happened to be standing in an unlikely spot (Malagasy, in love with Lisp, curious about memory) from which you could see that the bead and the list and the remembered room are the same idea wearing different clothes. That’s the whole of it. I noticed a rhyme. And I’m holding it lightly, the way you should hold any reading that hasn’t yet been proven wrong.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;The app came after all of this. Not before.&lt;/p&gt;
+&lt;p&gt;A few posts ago I told you I was building something, and that I’d write about the journey. This is me, finally writing about it, except I owe you an honest correction. The tool isn’t the one I set out to make.&lt;/p&gt;
+&lt;p&gt;What I wanted was modest. Last year we planted trees, and I started watching the seasons turn: the jacaranda in flower, the odd little weeds that appear in winter and vanish before you’ve learned their names. I wanted to keep a journal of the plants in my garden: how they grew, what they were called in Malagasy, how my people once used them. Nothing on my phone fit the shape of it, so I started building something that would.&lt;/p&gt;
+&lt;p&gt;And the moment I did, the &lt;em&gt;vakana&lt;/em&gt; insight walked in and asked to be tried. I reached for the bead-grammar almost as an experiment: could it hold a plant, a season, a cycle of growth? It could. And it held nearly everything else I had ever wanted to write down. I came back holding my ancestors’ beads. The journey took a turn I didn’t choose, and I followed it.&lt;/p&gt;
+&lt;p&gt;It’s called Vakana.mg, and I want to say plainly what it is and isn’t. It is not the &lt;em&gt;vakana&lt;/em&gt;. The system is older than any of us and will outlast the app by a long way. What I’ve built is a working surface for it: a way to practise the grammar every day, on the phone most of us actually live inside, without a string of beads in the pocket. It’s an imperfect translation, because anything digital trying to carry something physical is imperfect. My own memory taught me that years ago, against my preferences: for remembering, the physical always wins.&lt;/p&gt;
+&lt;p&gt;But even imperfect work bears its fruits. The app lets the practice be kept, and re-read, and handed to someone else. And it lets the &lt;em&gt;vakana&lt;/em&gt; be met, for the first time, by people who’d otherwise never hear the word.&lt;/p&gt;
+&lt;p&gt;If I do this honestly, the app won’t be the destination. It’ll be a door. Some who walk through it will be happy with the digital version. Some will want a real bead in the hand. Some will go and study what the ancestors actually did and bring back more than I ever could. All of that is good, and none of it belongs to me.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Lisp and the &lt;em&gt;vakana&lt;/em&gt; turn out to be the same shape, a tiny grammar that composes without end, separated only by centuries and by what they’re made of. And neither of them hands you meaning. Lisp gives you a handful of parentheses and lets you build whatever you want; the bead gives you a handful of forms and lets you mean whatever you need. You can no more read the meaning off a stranger’s beads than off a stranger’s code, and I built the app that way on purpose.&lt;/p&gt;
+&lt;p&gt;I’ve written here before that you have to &lt;a href=&quot;https://donovan-ratefison.mg/2025/07/20/The-best-players-in-the-game-of-reality&quot;&gt;seek your own understanding&lt;/a&gt;: no one can do that part for you, however much you’d like them to. The &lt;em&gt;vakana&lt;/em&gt; is the same conviction, made into a tool.&lt;/p&gt;
+&lt;p&gt;Because no one can hand you your meaning, either: not a guru, not even a true elder, and not me. Not because the keepers are frauds; they hold real depth, more than I ever will. But a meaning you were handed, and did not make yourself, won’t hold, and an image you &lt;em&gt;choose&lt;/em&gt; is the only kind that does. What an elder can give you, what I can give you, is the grammar: small, and old, and ours, and far stronger than I was taught. The meaning, you write yourself.&lt;/p&gt;
+&lt;p&gt;I’m building it for the few people who, reading this, will feel a small click of recognition.&lt;/p&gt;
+&lt;p&gt;It isn’t out yet; &lt;a href=&quot;https://vakana.mg/&quot;&gt;vakana.mg&lt;/a&gt; just says &lt;em&gt;coming soon&lt;/em&gt;, which is honest. If you’d like to know when it’s ready, you can leave your email there.&lt;/p&gt;
+&lt;p&gt;If that’s you, stick around. I’ll be writing about the journey.&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Roots" scheme="https://donovan-ratefison.mg/categories/Roots/"/>
+    
+    
+    <category term="insight" scheme="https://donovan-ratefison.mg/tags/insight/"/>
+    
+    <category term="Emacs" scheme="https://donovan-ratefison.mg/tags/Emacs/"/>
+    
+    <category term="Malagasy" scheme="https://donovan-ratefison.mg/tags/Malagasy/"/>
+    
+    <category term="Lisp" scheme="https://donovan-ratefison.mg/tags/Lisp/"/>
+    
+    <category term="Vakana" scheme="https://donovan-ratefison.mg/tags/Vakana/"/>
+    
+    <category term="Memory Palace" scheme="https://donovan-ratefison.mg/tags/Memory-Palace/"/>
+    
+    <category term="Tools for Thought" scheme="https://donovan-ratefison.mg/tags/Tools-for-Thought/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>💭The curse of LISP, Again</title>
+    <link href="https://donovan-ratefison.mg/2026/03/15/The-curse-of-LISP-Again/"/>
+    <id>https://donovan-ratefison.mg/2026/03/15/The-curse-of-LISP-Again/</id>
+    <published>2026-03-15T17:34:21.000Z</published>
+    <updated>2026-03-15T17:34:21.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Long ago, while hiking far from the big cities, we passed through a small village.&lt;/p&gt;
+&lt;p&gt;Something happened that caught me completely off guard.&lt;/p&gt;
+&lt;p&gt;People we had never met before invited us into their home to eat with them. Just like that. No suspicion, no hesitation, no awkwardness. It felt so natural to them that they didn’t even think twice about it.&lt;/p&gt;
+&lt;p&gt;And I was… in awe.&lt;/p&gt;
+&lt;p&gt;Which is honestly a bit embarrassing. Being surprised by your own culture says more about how much city life reshapes your expectations than anything else.&lt;/p&gt;
+&lt;p&gt;But in those villages, it’s not strange. It’s simply how things used to work.&lt;/p&gt;
+&lt;p&gt;When places are difficult to access and transportation isn’t fast or reliable, people develop a very different mindset. Survival, comfort, and safety depend on cooperation. If someone is traveling and runs out of food, what happens if nobody helps them?&lt;/p&gt;
+&lt;p&gt;You help because someday you might be the one who needs help.&lt;/p&gt;
+&lt;p&gt;For a long time, humans had to live this way. As groups. As communities.&lt;/p&gt;
+&lt;p&gt;In big cities today, things work differently. You can behave like a complete jackass and still get away with it. If things go wrong, you just hop on the next bus and disappear somewhere else.&lt;/p&gt;
+&lt;p&gt;The environment shapes the mindset.&lt;/p&gt;
+&lt;p&gt;And lately, I’ve been feeling a strange sense of déjà vu when looking at the AI ecosystem.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3 id=&quot;The-Curse-of-LISP-Again&quot;&gt;&lt;a href=&quot;#The-Curse-of-LISP-Again&quot; class=&quot;headerlink&quot; title=&quot;The Curse of LISP, Again&quot;&gt;&lt;/a&gt;The Curse of LISP, Again&lt;/h3&gt;&lt;p&gt;There is an old joke among programmers: God created the universe using LISP.&lt;/p&gt;
+&lt;p&gt;LISP is one of the most powerful programming languages ever created. Once it clicks, it gives you an incredible level of freedom. You can reshape the language itself. You can build almost anything.&lt;/p&gt;
+&lt;p&gt;But that power carries a strange side effect.&lt;/p&gt;
+&lt;p&gt;Everyone ends up building their own thing.&lt;/p&gt;
+&lt;p&gt;Their own frameworks. Their own dialects. Their own tools.&lt;/p&gt;
+&lt;p&gt;The ecosystem fragments.&lt;/p&gt;
+&lt;p&gt;Sometimes I like to imagine a different version of the Tower of Babel story.&lt;/p&gt;
+&lt;p&gt;Maybe God gave people LISP.&lt;/p&gt;
+&lt;p&gt;Everyone became powerful enough to build their own system, their own language, their own tools… until none of them could understand each other anymore. Without a shared framework, the tower stopped growing.&lt;/p&gt;
+&lt;p&gt;And now, looking at AI assistants, I can’t help but see the same pattern emerging.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3 id=&quot;The-Claw-Explosion&quot;&gt;&lt;a href=&quot;#The-Claw-Explosion&quot; class=&quot;headerlink&quot; title=&quot;The Claw Explosion&quot;&gt;&lt;/a&gt;The Claw Explosion&lt;/h3&gt;&lt;p&gt;Since the birth of OpenClaw, new AI assistants have been spawning everywhere.&lt;/p&gt;
+&lt;p&gt;NanoClaw.&lt;br&gt;PicoClaw.&lt;br&gt;ZeroClaw.&lt;br&gt;NullClaw.&lt;/p&gt;
+&lt;p&gt;And it doesn’t seem to slow down.&lt;/p&gt;
+&lt;p&gt;Even big companies are joining the party. Alibaba recently released their own version called CoPaw.&lt;/p&gt;
+&lt;p&gt;It’s both fascinating and a little unsettling.&lt;/p&gt;
+&lt;p&gt;If you’re from Madagascar, this phenomenon sounds oddly familiar.&lt;/p&gt;
+&lt;p&gt;We have a term for things that suddenly appear and multiply uncontrollably: &lt;strong&gt;“Foza orana.”&lt;/strong&gt; It literally means crayfish. When crayfish appeared en masse in Madagascar, they didn’t just spread fast; they started destroying rice fields, disrupting the ecological balance.&lt;/p&gt;
+&lt;p&gt;That’s the image I can’t shake when I see hundreds of AI assistants being born at once.&lt;/p&gt;
+&lt;p&gt;It’s not that they’re evil, just that their number, speed, and independence could quietly reshape the ecosystem they’re meant to improve.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3 id=&quot;When-Individuals-Get-Godlike-Tools&quot;&gt;&lt;a href=&quot;#When-Individuals-Get-Godlike-Tools&quot; class=&quot;headerlink&quot; title=&quot;When Individuals Get Godlike Tools&quot;&gt;&lt;/a&gt;When Individuals Get Godlike Tools&lt;/h3&gt;&lt;p&gt;AI has dramatically lowered the barrier to building tools.&lt;/p&gt;
+&lt;p&gt;A single individual can now create things that previously required entire teams.&lt;/p&gt;
+&lt;p&gt;That power is incredible.&lt;/p&gt;
+&lt;p&gt;But it also brings back the same pattern we saw with LISP… and later with the Node.js ecosystem. Thousands upon thousands of tiny packages, dependencies stacked on dependencies, each solving a slightly different problem.&lt;/p&gt;
+&lt;p&gt;Now imagine that phenomenon multiplied by hundreds.&lt;/p&gt;
+&lt;p&gt;Or thousands.&lt;/p&gt;
+&lt;p&gt;I’m not saying this is a bad thing. And I’m definitely not saying we’re doomed.&lt;/p&gt;
+&lt;p&gt;We’re still at the beginning, and it’s impossible to predict how things will stabilize.&lt;/p&gt;
+&lt;p&gt;But one question keeps coming back to me:&lt;/p&gt;
+&lt;p&gt;What happens when you give individuals the power to build worlds?&lt;/p&gt;
+&lt;p&gt;They start acting like gods.&lt;/p&gt;
+&lt;p&gt;And when many gods start appearing in the same universe…&lt;/p&gt;
+&lt;p&gt;Conflict usually follows.  &lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Maybe it’s just human nature, repeating itself in code.&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Emacs" scheme="https://donovan-ratefison.mg/categories/Emacs/"/>
+    
+    
+    <category term="insight" scheme="https://donovan-ratefison.mg/tags/insight/"/>
+    
+    <category term="personal" scheme="https://donovan-ratefison.mg/tags/personal/"/>
+    
+    <category term="AI" scheme="https://donovan-ratefison.mg/tags/AI/"/>
+    
+    <category term="Malagasy" scheme="https://donovan-ratefison.mg/tags/Malagasy/"/>
+    
+    <category term="reflection" scheme="https://donovan-ratefison.mg/tags/reflection/"/>
+    
+    <category term="LISP curse" scheme="https://donovan-ratefison.mg/tags/LISP-curse/"/>
+    
+    <category term="Babel tower" scheme="https://donovan-ratefison.mg/tags/Babel-tower/"/>
+    
+    <category term="OpenClaw" scheme="https://donovan-ratefison.mg/tags/OpenClaw/"/>
+    
+    <category term="NanoClaw" scheme="https://donovan-ratefison.mg/tags/NanoClaw/"/>
+    
+    <category term="PicoClaw" scheme="https://donovan-ratefison.mg/tags/PicoClaw/"/>
+    
+    <category term="ZeroClaw" scheme="https://donovan-ratefison.mg/tags/ZeroClaw/"/>
+    
+    <category term="NullClaw" scheme="https://donovan-ratefison.mg/tags/NullClaw/"/>
+    
+    <category term="human patterns" scheme="https://donovan-ratefison.mg/tags/human-patterns/"/>
+    
+    <category term="meta-understanding" scheme="https://donovan-ratefison.mg/tags/meta-understanding/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Plain Text to Vision Models: Evolving My Expense Workflow</title>
+    <link href="https://donovan-ratefison.mg/2026/03/08/Plain-Text-to-Vision-Models-Evolving-My-Expense-Workflow/"/>
+    <id>https://donovan-ratefison.mg/2026/03/08/Plain-Text-to-Vision-Models-Evolving-My-Expense-Workflow/</id>
+    <published>2026-03-08T19:47:53.000Z</published>
+    <updated>2026-03-08T19:47:53.000Z</updated>
+    
+    
+    <summary type="html">&lt;img src=&quot;/2026/03/08/Plain-Text-to-Vision-Models-Evolving-My-Expense-Workflow/2026-expense-workflow.png&quot; class=&quot;asset-image&quot; width=&quot;600&quot; title=&quot;Expense workflow 2026&quot; alt=&quot;expense workflow&quot;&gt;
+&lt;p&gt;A few years ago, I went looking for a good app for budgeting and tracking expenses. I wanted something simple enough that I would actually use it.&lt;/p&gt;
+&lt;p&gt;Then I discovered the &lt;a href=&quot;https://plaintextaccounting.org/&quot;&gt;&lt;strong&gt;Plain Text Accounting&lt;/strong&gt;&lt;/a&gt; approach and eventually &lt;a href=&quot;https://hledger.org/&quot;&gt;&lt;strong&gt;hledger&lt;/strong&gt;&lt;/a&gt;, and it immediately clicked for me. If you are a terminal lover or you like your data in plain text, hledger is a great fit. Your records live in ordinary text files: no proprietary format, no locked‑in database, and best of all, &lt;em&gt;everything is Git‑friendly&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;Using hledger quickly becomes natural once you grasp the basics of double‑entry accounting. You run &lt;code&gt;hledger add&lt;/code&gt;, type in accounts and amounts with tab completion, and hledger appends the transaction to your journal file:&lt;/p&gt;
+&lt;figure class=&quot;highlight plaintext&quot;&gt;&lt;table&gt;&lt;tr&gt;&lt;td class=&quot;gutter&quot;&gt;&lt;pre&gt;&lt;span class=&quot;line&quot;&gt;1&lt;/span&gt;&lt;br&gt;&lt;span class=&quot;line&quot;&gt;2&lt;/span&gt;&lt;br&gt;&lt;span class=&quot;line&quot;&gt;3&lt;/span&gt;&lt;br&gt;&lt;/pre&gt;&lt;/td&gt;&lt;td class=&quot;code&quot;&gt;&lt;pre&gt;&lt;span class=&quot;line&quot;&gt;2026-03-02 Supermarket&lt;/span&gt;&lt;br&gt;&lt;span class=&quot;line&quot;&gt;    expenses:food          2500 Ar  ; sandwich&lt;/span&gt;&lt;br&gt;&lt;span class=&quot;line&quot;&gt;    assets:cash&lt;/span&gt;&lt;br&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/figure&gt;
+
+&lt;p&gt;I type each item as a comment next to the price, so if I ever need to find something, a quick text search pulls it right up. In practice, this feels smoother than any graphical budgeting app I have tried, and it costs nothing except a bit of time. This simple workflow has worked reliably for years.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;During my workflow review session in December 2025, I wanted to try a new approach that could save me time on the manual work. Hledger is great, but not without its own limitations:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Flexibility:&lt;/strong&gt; I had to be at my desk to actually use hledger. It probably works fine with Termux, but I was never tempted to set it up.  &lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Chores:&lt;/strong&gt; I would buy something during the day, stuff the receipt in my bag, and by evening I had zero interest in sitting down to type entries. The receipts piled up. Saturday mornings became catch‑up sessions: me and a stack of crumpled paper, working through the backlog.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The second issue was partially solved: use a VLM to digitize and structure the data from receipts directly, just the way I was &lt;a href=&quot;https://donovan-ratefison.mg/2026/03/01/My-2026-Note-Taking-Workflow/&quot;&gt;digitizing my notes with Google Gemini&lt;/a&gt;. I wanted to build a personal app with my own database, which would also be flexible enough to swap models in case I had a problem with whatever I was using.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;The idea was not novel. In fact, I had played with OCR before (&lt;a href=&quot;https://ocr.space/&quot;&gt;ocr.space&lt;/a&gt; generously gives some free OCR API access, by the way). But it was always finicky: the photo had to be straight, the lighting had to be good, the text had to be clear, and even then it often stumbled. Using a VLM is different. It does more than read characters; it understands context. It knows what a receipt looks like, which number is the total, which one is the tax. With proper prompting, you can get cleaned‑up data with proper formatting.&lt;/p&gt;
+&lt;p&gt;So I wrote a small Python script at first: send the image to the model and get back structured data.&lt;/p&gt;
+&lt;p&gt;It worked, so I turned it into a proper backend with an API, then built a Vue frontend to use my phone camera. It was pretty cool: point the camera, send, and the extracted data is directly saved in the app’s database. The rest of the features came up organically. I added:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;categories, tags, and search features  &lt;/li&gt;
+&lt;li&gt;a dashboard  &lt;/li&gt;
+&lt;li&gt;budgeting features with spending progress and alerts  &lt;/li&gt;
+&lt;li&gt;a calendar with an expense heatmap, scheduling, and recurring expenses  &lt;/li&gt;
+&lt;li&gt;a natural language extraction feature  &lt;/li&gt;
+&lt;li&gt;…&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;By the end of January 2026, after some polishing and a security checkup, I had a full‑featured, production‑ready, AI‑powered expense management web app deployed on my VPS.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Now, when I have a receipt, I take a photo from the app… and it is done. I can do that whenever and wherever I am. No need to wait until I am in front of my computer anymore, and no need to manually put the items in hledger. The app handles everything automatically for me.&lt;/p&gt;
+&lt;p&gt;The receipt on my desk does not wait for Saturday anymore.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;I built a hledger export feature, just in case. If for some reason I no longer have access to a VLM, I can still export my data and fall back to hledger. But so far, I have not needed it.&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Tools" scheme="https://donovan-ratefison.mg/categories/Tools/"/>
+    
+    
+    <category term="Plain Text Accounting" scheme="https://donovan-ratefison.mg/tags/Plain-Text-Accounting/"/>
+    
+    <category term="hledger" scheme="https://donovan-ratefison.mg/tags/hledger/"/>
+    
+    <category term="Expense Tracking" scheme="https://donovan-ratefison.mg/tags/Expense-Tracking/"/>
+    
+    <category term="Personal Finance" scheme="https://donovan-ratefison.mg/tags/Personal-Finance/"/>
+    
+    <category term="Vision Language Models" scheme="https://donovan-ratefison.mg/tags/Vision-Language-Models/"/>
+    
+    <category term="VLM" scheme="https://donovan-ratefison.mg/tags/VLM/"/>
+    
+    <category term="AI Automation" scheme="https://donovan-ratefison.mg/tags/AI-Automation/"/>
+    
+    <category term="Agentic Tool" scheme="https://donovan-ratefison.mg/tags/Agentic-Tool/"/>
+    
+    <category term="Budgeting" scheme="https://donovan-ratefison.mg/tags/Budgeting/"/>
+    
+    <category term="OCR" scheme="https://donovan-ratefison.mg/tags/OCR/"/>
+    
+    <category term="Developer Workflow" scheme="https://donovan-ratefison.mg/tags/Developer-Workflow/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>My 2026 Note-Taking Workflow</title>
+    <link href="https://donovan-ratefison.mg/2026/03/01/My-2026-Note-Taking-Workflow/"/>
+    <id>https://donovan-ratefison.mg/2026/03/01/My-2026-Note-Taking-Workflow/</id>
+    <published>2026-03-01T16:31:26.000Z</published>
+    <updated>2026-03-01T16:31:26.000Z</updated>
+    
+    
+    <summary type="html">&lt;img src=&quot;/2026/03/01/My-2026-Note-Taking-Workflow/2026-note-taking.png&quot; class=&quot;asset-image&quot; width=&quot;600&quot; title=&quot;Note-taking 2026&quot; alt=&quot;note taking workflow&quot;&gt;
+&lt;p&gt;I think about note-taking more than I probably should. I’m thinking about it right now, actually. 😅&lt;/p&gt;
+&lt;p&gt;It started as a way to understand myself better: to track how my mind worked, what I cared about, where I was going. Somewhere along the way, it became a time machine. I can look back six months, a year, and see myself thinking. Sometimes I cringe at what I wrote. Sometimes I surprise myself with wisdom I’ve since forgotten.&lt;/p&gt;
+&lt;p&gt;I didn’t expect any of this. I didn’t sit down and design a workflow. It just… happened.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;In January, I bought a pack of blank little square papers. Non-sticky, white, nothing fancy. I thought I’d use them for doodling. Like during meetings while half-listening 😁 .&lt;/p&gt;
+&lt;p&gt;But then a grocery list ended up on one. And some todo items on another. And before long, I was sketching diagrams, mapping out project architectures, jotting down random thoughts across these small white pages.&lt;/p&gt;
+&lt;p&gt;They kind of took over.&lt;/p&gt;
+&lt;p&gt;Now I keep three or four squares spread across my desk, each holding a different topic. When something comes to mind, I jump to the right one, write it down, move on. One square for project ideas. Another for a blog draft. A third for whatever’s rattling around.&lt;/p&gt;
+&lt;p&gt;The square format forces me to be concise: there’s only so much space. And having multiple squares open means I can switch contexts without losing the thread.&lt;/p&gt;
+&lt;p&gt;It’s simple. It shouldn’t work this well. But it does.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;At the end of each day, I go through my squares one by one. It feels like viewing old photographs, each one a small window into what I was thinking earlier.&lt;/p&gt;
+&lt;p&gt;I regroup similar topics. If something needs more, I flip the square over and keep writing on the back. Tasks get marked done. And when a square is fully processed (completed, digitized, no longer needed), I scrunch it up and drop it in a transparent jar.&lt;/p&gt;
+&lt;p&gt;The jar idea came from &lt;a href=&quot;https://www.laurieherault.com/articles/a-thermal-receipt-printer-cured-my-procrastination&quot;&gt;Laurie Herault’s article&lt;/a&gt; about sticky notes and feedback loops. There’s something satisfying about watching thoughts become artifacts. The jar fills up. I see how much I’ve processed. It’s a small thing, but it matters.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Google Gemini digitizes my handwritten notes. It’s free, it’s capable, and the process is simple:&lt;/p&gt;
+&lt;p&gt;Photo. Send. Get text.&lt;/p&gt;
+&lt;p&gt;Analog becomes digital. Messy becomes searchable. Most of the time, that digitized text ends up in Logseq, where it connects to everything else.&lt;/p&gt;
+&lt;p&gt;I’m also testing other models on OpenRouter, experimenting for something I’m building. But Gemini handles the job for now.&lt;/p&gt;
+&lt;p&gt;Here’s what I’ve learned: handwriting is thinking. The pen slows me down, and in that slowness, understanding emerges. AI just ensures I don’t lose what I write. The notes live twice: once on paper where hand meets thought, once digital where search and connection happen.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;My current stack is nothing special:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Square papers&lt;/strong&gt;: for raw capture. One topic per square, spread across my desk.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Logseq&lt;/strong&gt;: for networked thinking, daily journaling, tracking people. My old banner plugin resurfaces quotes randomly, which keeps old insights alive.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Emacs (Org Mode)&lt;/strong&gt;: just &lt;code&gt;org-clock-in&lt;/code&gt; and &lt;code&gt;org-clock-out&lt;/code&gt;. My pomodoro timer, time-blocker, work tracker.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Google Gemini&lt;/strong&gt;: for digitizing handwriting.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;So naturally, I’m building something to bring it all together.&lt;/p&gt;
+&lt;p&gt;Yes, I know.&lt;/p&gt;
+&lt;p&gt;Yet another PKM app.&lt;/p&gt;
+&lt;p&gt;The squares work. The ritual gives closure. The tools hold what matters. But I can’t help wanting something that brings it all together: notes, schedule, time. A tool that resurfaces old notes and, more importantly, the connections between them.&lt;/p&gt;
+&lt;p&gt;Proactive insights. Notes that talk back. Patterns I’m too close to see.&lt;/p&gt;
+&lt;p&gt;The technology exists. I know how to build it.&lt;/p&gt;
+&lt;p&gt;I just need the time.&lt;/p&gt;
+&lt;p&gt;If this sounds interesting, stick around. I’ll be writing about the journey.&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Emacs" scheme="https://donovan-ratefison.mg/categories/Emacs/"/>
+    
+    
+    <category term="AI" scheme="https://donovan-ratefison.mg/tags/AI/"/>
+    
+    <category term="Workflow" scheme="https://donovan-ratefison.mg/tags/Workflow/"/>
+    
+    <category term="Emacs" scheme="https://donovan-ratefison.mg/tags/Emacs/"/>
+    
+    <category term="Logseq" scheme="https://donovan-ratefison.mg/tags/Logseq/"/>
+    
+    <category term="Note-taking" scheme="https://donovan-ratefison.mg/tags/Note-taking/"/>
+    
+    <category term="Tools" scheme="https://donovan-ratefison.mg/tags/Tools/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>💭 What Happens When the Apprentice Magician Plays with God’s Wands?</title>
+    <link href="https://donovan-ratefison.mg/2026/01/18/What-Happens-When-the-Apprentice-Magician-Plays-with-God%E2%80%99s-Wands/"/>
+    <id>https://donovan-ratefison.mg/2026/01/18/What-Happens-When-the-Apprentice-Magician-Plays-with-God%E2%80%99s-Wands/</id>
+    <published>2026-01-18T18:47:49.000Z</published>
+    <updated>2026-01-18T18:47:49.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Building on my previous posts about &lt;em&gt;meta-understanding&lt;/em&gt; and on my relationship with AI tools, today I’m sharing a bit of a conflicting interest.&lt;/p&gt;
+&lt;p&gt;In recent months, every noise you hear seems to carry AI with it. It is everywhere, and it won’t stop or go away anytime soon. We can’t really deny what’s in front of us. The capabilities of AI tools in the last few months are completely insane. I’m not talking only about content creation tools, but also deeply technical ones.&lt;/p&gt;
+&lt;p&gt;As much as I’m concerned with privacy and all that, it’s impossible to ignore that AI is here and changing everything right now, for better or for worse. I often remind myself of the movie &lt;em&gt;Don’t Look Up&lt;/em&gt; when I’m too stubborn to see what’s going on.&lt;/p&gt;
+&lt;h2 id=&quot;The-Grail-for-Developers&quot;&gt;&lt;a href=&quot;#The-Grail-for-Developers&quot; class=&quot;headerlink&quot; title=&quot;The Grail for Developers&quot;&gt;&lt;/a&gt;The Grail for Developers&lt;/h2&gt;&lt;p&gt;One particular tool that piqued my interest is Google’s &lt;a href=&quot;https://codewiki.google/&quot;&gt;code wiki&lt;/a&gt; (an AI-powered codebase explorer), where you can dive into repositories and learn whatever you want using an AI assistant. As a software developer, this feels like a grail. You cherry-pick what you want, and it’s delivered exactly as you need it.&lt;/p&gt;
+&lt;p&gt;I cannot imagine the amount of knowledge you can pour from that. Agentic AI systems (autonomous agents) can do even more, but hey, this is already here and free to use. What I want to say is that possibilities are opening everywhere for almost anyone with the right interest. Intent is no longer constrained by time or resources the way it used to be. With tools that can narrate a codebase or explain a complex paradigm in seconds, the floor of the ocean feels closer than ever. We are no longer limited by the speed of our reading, but by the clarity of our desire.&lt;/p&gt;
+&lt;p&gt;This power excites me as a developer, yet it’s exactly why my dilemma starts to grow.&lt;/p&gt;
+&lt;h2 id=&quot;Lisp-AI-and-Meta-Understanding&quot;&gt;&lt;a href=&quot;#Lisp-AI-and-Meta-Understanding&quot; class=&quot;headerlink&quot; title=&quot;Lisp, AI, and Meta-Understanding&quot;&gt;&lt;/a&gt;Lisp, AI, and Meta-Understanding&lt;/h2&gt;&lt;p&gt;Lisp and AI share a kind of DNA: they are both declarative. They allow us to bypass the “how” and focus on the “intent.” But Lisp is a declarative sun: it illuminates the logic. AI is a declarative shadow: it gives you the result, but swallows the entire process.&lt;/p&gt;
+&lt;p&gt;While AI helps me grasp the &lt;em&gt;latest details&lt;/em&gt; of almost anything, the AI itself remains a black box, a closed room where the lights are off. We know little about how it truly works, and we can’t accurately predict what it will do. We are using an opaque mind to create a transparent world: an apprentice magician playing with God’s tools.&lt;/p&gt;
+&lt;p&gt;If I use a tool I do not understand to explain a tool I want to master, where does the &lt;em&gt;meta-understanding&lt;/em&gt; actually live?&lt;/p&gt;
+&lt;h2 id=&quot;Closing-Thought&quot;&gt;&lt;a href=&quot;#Closing-Thought&quot; class=&quot;headerlink&quot; title=&quot;Closing Thought&quot;&gt;&lt;/a&gt;Closing Thought&lt;/h2&gt;&lt;p&gt;“The one who invented the boat also invented the shipwreck,” as the saying goes, but the unease persists for me. There is a new light, a very strong one. It is the future, but I can’t shake the uncomfortable feeling I have about this “new light.”&lt;/p&gt;
+&lt;p&gt;I’m interested to know what people think about this. Do you share similar feelings? What’s your take on all this?&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Reflections" scheme="https://donovan-ratefison.mg/categories/Reflections/"/>
+    
+    
+    <category term="AI" scheme="https://donovan-ratefison.mg/tags/AI/"/>
+    
+    <category term="philosophy" scheme="https://donovan-ratefison.mg/tags/philosophy/"/>
+    
+    <category term="Emacs" scheme="https://donovan-ratefison.mg/tags/Emacs/"/>
+    
+    <category term="Lisp" scheme="https://donovan-ratefison.mg/tags/Lisp/"/>
+    
+    <category term="meta-programming" scheme="https://donovan-ratefison.mg/tags/meta-programming/"/>
+    
+    <category term="understanding" scheme="https://donovan-ratefison.mg/tags/understanding/"/>
+    
+    <category term="artificial-intelligence" scheme="https://donovan-ratefison.mg/tags/artificial-intelligence/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>💭 The Seed Beneath The Tree</title>
+    <link href="https://donovan-ratefison.mg/2025/12/28/The-Seed-Beneath-The-Tree/"/>
+    <id>https://donovan-ratefison.mg/2025/12/28/The-Seed-Beneath-The-Tree/</id>
+    <published>2025-12-28T13:49:55.000Z</published>
+    <updated>2025-12-28T13:49:55.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;“I cannot understand every leaf of a tree. There is just too much. But if I understand the essence of the tree, I will intuitively know what will come out and when.”&lt;/p&gt;
+&lt;p&gt;By understanding the root, the understanding of the branches arises naturally. And understanding the rest follows.&lt;/p&gt;
+&lt;p&gt;What is the root but the planted seed? The one source of truth where everything else came from.&lt;/p&gt;
+&lt;p&gt;Studying all the patterns within all leaves of a tree is a tremendous task. But one might understand more about the tree just from its seed.&lt;/p&gt;
+&lt;h2 id=&quot;Everything-is-connected&quot;&gt;&lt;a href=&quot;#Everything-is-connected&quot; class=&quot;headerlink&quot; title=&quot;Everything is connected&quot;&gt;&lt;/a&gt;Everything is connected&lt;/h2&gt;&lt;p&gt;Often, what appears to be unrelated is but the prolongation of the same thing.&lt;/p&gt;
+&lt;p&gt;Everything seems separated, not because they objectively are, but because we are unable to see the interconnection yet.&lt;/p&gt;
+&lt;p&gt;Every aha moment is the finding of that one dot connecting two seemingly isolated points.&lt;/p&gt;
+&lt;p&gt;I keep noticing this. A real-life situation that can be resolved using a paradigm from programming. A problem in one area that mirrors a pattern from somewhere else entirely. It happens so often that I have started to expect it.&lt;/p&gt;
+&lt;p&gt;Most innovation in the world is not novelty. It is borrowed concepts from other domains. A combination of what appeared to be unrelated.&lt;/p&gt;
+&lt;p&gt;I was watching a video recently (&lt;a href=&quot;https://www.youtube.com/watch?v=5MQq4n2QrNw&quot;&gt;Michael Levin on Lex Fridman’s channel&lt;/a&gt;) talking about how different domains seem to point to the same direction about the manifestation of “emergence.” It struck me. Isn’t that what mystic figures were talking about thousands of years ago? Scriptures from different religions already pointing to the same thing?&lt;/p&gt;
+&lt;p&gt;Different waters, same fountain.&lt;/p&gt;
+&lt;p&gt;Finding the fountain is what understanding means to me.&lt;/p&gt;
+&lt;h2 id=&quot;What-is-timeless-must-be-true&quot;&gt;&lt;a href=&quot;#What-is-timeless-must-be-true&quot; class=&quot;headerlink&quot; title=&quot;What is timeless must be true&quot;&gt;&lt;/a&gt;What is timeless must be true&lt;/h2&gt;&lt;p&gt;What is true in one place must be true in another. What is timeless must be true. And what is fundamentally true must remain true across different domains.&lt;/p&gt;
+&lt;p&gt;This is why I am drawn to philosophy, psychology, spirituality. This interest in the meta, in understanding itself.&lt;/p&gt;
+&lt;p&gt;And somehow it led me to Clojure, LISP, Emacs, Smalltalk. To the philosophy behind FOSS. I was drawn to how they work, yes, but more to what they represent: meta-programming, self-modification, the freedom to understand all the way down.&lt;/p&gt;
+&lt;p&gt;What is even greater is that these tools attract like-minded people.&lt;/p&gt;
+&lt;p&gt;When I read articles from the LISP or Emacs community, I see it. They are not tinkering with tools. They are building deep understanding, a meta-understanding beyond their craft.&lt;/p&gt;
+&lt;p&gt;Consciously or not, we are pursuing the same Dao, if I might say it differently. Seeking essential patterns of life.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;I wonder how many fountains there are. Or if it has always been just one.&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Reflections" scheme="https://donovan-ratefison.mg/categories/Reflections/"/>
+    
+    
+    <category term="Spirituality" scheme="https://donovan-ratefison.mg/tags/Spirituality/"/>
+    
+    <category term="insight" scheme="https://donovan-ratefison.mg/tags/insight/"/>
+    
+    <category term="philosophy" scheme="https://donovan-ratefison.mg/tags/philosophy/"/>
+    
+    <category term="Emacs" scheme="https://donovan-ratefison.mg/tags/Emacs/"/>
+    
+    <category term="Lisp" scheme="https://donovan-ratefison.mg/tags/Lisp/"/>
+    
+    <category term="meta-programming" scheme="https://donovan-ratefison.mg/tags/meta-programming/"/>
+    
+    <category term="understanding" scheme="https://donovan-ratefison.mg/tags/understanding/"/>
+    
+    <category term="emergence" scheme="https://donovan-ratefison.mg/tags/emergence/"/>
+    
+    <category term="clojure" scheme="https://donovan-ratefison.mg/tags/clojure/"/>
+    
+    <category term="smalltalk" scheme="https://donovan-ratefison.mg/tags/smalltalk/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>My Emacs Journey (5) - Gnus</title>
+    <link href="https://donovan-ratefison.mg/2025/12/15/My-Emacs-Journey-Gnus/"/>
+    <id>https://donovan-ratefison.mg/2025/12/15/My-Emacs-Journey-Gnus/</id>
+    <published>2025-12-15T19:53:22.000Z</published>
+    <updated>2025-12-15T19:53:22.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;I had a little time to actually set up a mail server during the weekend. Something I wanted to do for long already but I keep postponing because I knew it will be a little challenging.&lt;/p&gt;
+&lt;p&gt;But now that it’s done, I can finally update my info page to add a mail &lt;a href=&quot;mailto:&amp;#99;&amp;#111;&amp;#x6e;&amp;#116;&amp;#x61;&amp;#x63;&amp;#x74;&amp;#x40;&amp;#100;&amp;#111;&amp;#110;&amp;#x6f;&amp;#x76;&amp;#97;&amp;#x6e;&amp;#45;&amp;#114;&amp;#97;&amp;#x74;&amp;#x65;&amp;#x66;&amp;#105;&amp;#115;&amp;#111;&amp;#x6e;&amp;#46;&amp;#x6d;&amp;#103;&quot;&gt;&amp;#99;&amp;#111;&amp;#x6e;&amp;#116;&amp;#x61;&amp;#x63;&amp;#x74;&amp;#x40;&amp;#100;&amp;#111;&amp;#110;&amp;#x6f;&amp;#x76;&amp;#97;&amp;#x6e;&amp;#45;&amp;#114;&amp;#97;&amp;#x74;&amp;#x65;&amp;#x66;&amp;#105;&amp;#115;&amp;#111;&amp;#x6e;&amp;#46;&amp;#x6d;&amp;#103;&lt;/a&gt;. If you’ve got thoughts on anything here, I’d genuinely love to hear them; I’m always keen to hear what people think.&lt;/p&gt;
+&lt;p&gt;And since I had my own server, it was also a good time to dive down the rabbit hole of Emacs and include mail workflow.&lt;/p&gt;
+&lt;p&gt;I’ve explored a bit Gnus before when I was searching for RSS tools, but ended up using Elfeed because I felt a bit overwhelmed by its capabilities. It was too much for my little brain.&lt;/p&gt;
+&lt;p&gt;During his presentation on &lt;a href=&quot;https://emacsconf.org/2025/talks/gnus/&quot;&gt;EmacsConf2025&lt;/a&gt;, &lt;em&gt;&lt;a href=&quot;https://kelar.org/~bandali/&quot;&gt;Amin Bandali&lt;/a&gt;&lt;/em&gt; gave me the inspiration to give it a honest try. And I did!&lt;/p&gt;
+&lt;p&gt;And … it wasn’t that hard to get it working.&lt;/p&gt;
+&lt;p&gt;Everything about Gnus is … a bit weird but I won’t complain. I know I will get used to it over time. Plus, like Emacs itself, its weirdness makes its charm.&lt;/p&gt;
+&lt;p&gt;I can read, reply and send mails, follow RSS feeds and that’s enough for now. I intend to go full Gnus with my mail and RSS feeds from now on and we’ll see later how it goes.&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Emacs" scheme="https://donovan-ratefison.mg/categories/Emacs/"/>
+    
+    
+    <category term="Workflow" scheme="https://donovan-ratefison.mg/tags/Workflow/"/>
+    
+    <category term="Emacs" scheme="https://donovan-ratefison.mg/tags/Emacs/"/>
+    
+    <category term="Journey" scheme="https://donovan-ratefison.mg/tags/Journey/"/>
+    
+    <category term="Gnus" scheme="https://donovan-ratefison.mg/tags/Gnus/"/>
+    
+    <category term="RSS" scheme="https://donovan-ratefison.mg/tags/RSS/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>The Manual Work: Authenticity In The Age Of AI</title>
+    <link href="https://donovan-ratefison.mg/2025/12/07/The-Manual-Work-Authenticity-In-The-Age-Of-AI/"/>
+    <id>https://donovan-ratefison.mg/2025/12/07/The-Manual-Work-Authenticity-In-The-Age-Of-AI/</id>
+    <published>2025-12-07T06:41:39.000Z</published>
+    <updated>2025-12-07T06:41:39.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;It’s been a while since my last post about AI and writing. Back then, I was worried about how AI would dissolve the real person behind the words. I wasn’t entirely wrong to worry about that. But I think it’s fair to explore different perspectives and update my understanding more often.&lt;/p&gt;
+&lt;p&gt;Things have changed fast. The AI tools are evolving at a pace that’s honestly a bit frightening. It’s Decembre 2025, and I believe it’s a good time to make retrospection, challenge my assumptions, and adjust my knowledge. After all, humans have always survived by adapting depending on the circumstances. And I’m but a human in this era of AI.&lt;br&gt;I’ve reconsidered my perspective and gave AI a honest try with new perspectives, new lense and here are my updated thoughts regarding writing.&lt;/p&gt;
+&lt;p&gt;There are things that don’t feel quite right to outsource:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Emotional depth doesn’t come from a language model. It comes from feeling, from struggling, from living through moments that shape us. &lt;/li&gt;
+&lt;li&gt;Relational understanding requires showing up for people, being vulnerable, learning through connection what no training data can teach. &lt;/li&gt;
+&lt;li&gt;Intellectual development demands grappling with hard problems ourselves. If we skip the struggle, we skip the understanding. &lt;/li&gt;
+&lt;li&gt;Intention, our sense of direction, what we actually want, that’s ours to cultivate.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;These four things are where our humanity lives, at least as far as I can tell.&lt;/p&gt;
+&lt;p&gt;I keep thinking about walking as a metaphor. We don’t walk just to get somewhere. Walking builds us.&lt;br&gt;It strengthens our body, clears our mind, teaches us about the world at a human scale. It is necessary for our wellbeing.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;&lt;strong&gt;AI is like a car.&lt;/strong&gt;&lt;/em&gt;&lt;br&gt;Once you’ve walked long enough to build real strength, taking a vehicle for long distances makes sense.&lt;br&gt;You still walk to the corner store. You still use your legs. You understand what they can do because you’ve used them. But for vast distances, taking a vehicle just make sense.&lt;/p&gt;
+&lt;p&gt;Some people have walked long enough to develop strong foundations. Years of intentional effort, struggle, showing up. They are way ahead of anybody who’ve just started the walk. They’ve built strength for years, and still continue to do so that any new challenger can’t ever hope to catch up.&lt;br&gt;AI won’t build that strength for us. That part is completely up to the individual. But it gives us an opportunity, a chance to close the gap in distance.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;&lt;strong&gt;AI can be the amplifier&lt;/strong&gt;&lt;/em&gt;:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;After you’ve felt something deeply, AI can help you convey it. &lt;/li&gt;
+&lt;li&gt;After you’ve built relational wisdom through genuine connection, AI can help you articulate it. &lt;/li&gt;
+&lt;li&gt;After you’ve struggled with an idea and wrestled with it, AI can help you refine your thinking. &lt;/li&gt;
+&lt;li&gt;After you’ve decided where you want to go and why, AI can help you execute it.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;em&gt;&lt;strong&gt;But the struggle has to happen first&lt;/strong&gt;&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;AI often will mislead us into the convenience of skipping steps. It’s easy to be tempted. The tool is seductive precisely because it works, because it’s fast, because it removes friction. And it’s up to each of us to resist the temptations, to adjust our relationship with it, to notice when we’re letting convenience become the decision-maker.&lt;br&gt;AI has the power to carry us further, and at the same time, the power to dissolve us to nothingness and strip away our will. We have to retain the ability to decide where to go.&lt;br&gt;&lt;em&gt;&lt;strong&gt;The way we are should remain. Our authenticity should not be dissolved.&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;We are the idea bringer and the decision maker. The AI should assist us in conveying the idea, not replace us in our decision-making. That boundary matters.&lt;br&gt;&lt;em&gt;&lt;strong&gt;We need to engage AI after we are clear on what we want&lt;/strong&gt;&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;So maybe it’s worth giving AI a chance for the long distances, for the mechanical work, for amplification. But the work that shapes who we are (the emotional work, the relationships that require our presence, the ideas we need to struggle with to understand them), these feel worth protecting.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Fun fact&lt;/strong&gt;: &lt;em&gt;This article was originally written using AI assistant. It took me so much back and forth, so much editing to get it to reflect what I’m trying to convey and the way I want to convey the idea. It makes me wonder whether I could have saved a great deal of time by doing it myself.&lt;/em&gt;&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Reflections" scheme="https://donovan-ratefison.mg/categories/Reflections/"/>
+    
+    
+    <category term="personal" scheme="https://donovan-ratefison.mg/tags/personal/"/>
+    
+    <category term="AI" scheme="https://donovan-ratefison.mg/tags/AI/"/>
+    
+    <category term="writing" scheme="https://donovan-ratefison.mg/tags/writing/"/>
+    
+    <category term="authenticity" scheme="https://donovan-ratefison.mg/tags/authenticity/"/>
+    
+  </entry>
+  
+</feed>

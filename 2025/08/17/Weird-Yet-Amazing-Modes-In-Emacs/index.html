@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Emacs journey (4) - Weird Yet Amazing Modes | Donovan R.</title>
+  <meta name="description" content="I try to keep my Emacs setup as minimal as possible so I don’t repeat the mistakes I made when I first started.That means avoiding unnecessary packages and complex workflows that are easy to forget.S">
+<meta property="og:type" content="article">
+<meta property="og:title" content="My Emacs journey (4) - Weird Yet Amazing Modes | Donovan R.">
+<meta property="og:url" content="https://donovan-ratefison.mg/2025/08/17/Weird-Yet-Amazing-Modes-In-Emacs/index.html">
+<meta property="og:site_name" content="Donovan R.">
+<meta property="og:description" content="I try to keep my Emacs setup as minimal as possible so I don’t repeat the mistakes I made when I first started.That means avoiding unnecessary packages and complex workflows that are easy to forget.S">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://donovan-ratefison.mg/2025/08/17/Weird-Yet-Amazing-Modes-In-Emacs/m-x-your-wish.png">
+<meta property="og:image" content="https://donovan-ratefison.mg/2025/08/17/Weird-Yet-Amazing-Modes-In-Emacs/emacs-svg-clock.png">
+<meta property="article:published_time" content="2025-08-17T10:34:04.000Z">
+<meta property="article:modified_time" content="2025-08-17T10:34:04.000Z">
+<meta property="article:author" content="Donovan Ratefison">
+<meta property="article:tag" content="Workflow">
+<meta property="article:tag" content="Emacs">
+<meta property="article:tag" content="Journey">
+<meta property="article:tag" content="svg-mode">
+<meta property="article:tag" content="artist-mode">
+<meta property="article:tag" content="follow-mode">
+<meta property="article:tag" content="ascii-art">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://donovan-ratefison.mg/2025/08/17/Weird-Yet-Amazing-Modes-In-Emacs/m-x-your-wish.png">
+  <link rel="canonical" href="https://donovan-ratefison.mg/2025/08/17/Weird-Yet-Amazing-Modes-In-Emacs/" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-donovan.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-donovan.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-donovan.png" />
+  <link rel="alternate" type="application/atom+xml" title="Donovan R." href="/atom.xml" />
+  <script>
+    (function () {
+      var root = document.documentElement, theme = null;
+      root.classList.add('js');
+      try { theme = localStorage.getItem('dr-theme'); } catch (e) {}
+      if (!theme) theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      if (theme === 'dark') root.classList.add('dark');
+    })();
+  </script>
+  
+  <script src="/js/tint.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Source+Serif+4:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/shelf.css" />
+  <link rel="stylesheet" href="/css/post.css" />
+  <script defer src="https://umami.donovan-ratefison.mg/script.js" data-website-id="17a77bde-6678-4651-8712-69a6cd4e56b9"></script>
+  
+<meta name="generator" content="Hexo 7.3.0"></head>
+
+<body>
+  <header class="bar" id="head">
+  <a class="who" href="/blog/">Donovan R.<i>Serenity is my compass</i></a>
+  <nav aria-label="Main menu">
+    
+    <a href="/blog/">Blog</a>
+    <span class="dot" aria-hidden="true">·</span>
+    
+    <a href="/archives/">Archives</a>
+    <span class="dot" aria-hidden="true">·</span>
+    
+    <a href="/quotes/">Quotes</a>
+    <span class="dot" aria-hidden="true">·</span>
+    
+    <a href="/about/">About</a>
+    <span class="dot" aria-hidden="true">·</span>
+    
+    <button class="find" id="find" type="button" aria-label="Search" aria-keyshortcuts="Control+K Meta+K" aria-haspopup="dialog" aria-controls="finder">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+    </button>
+    <button class="theme" id="theme" type="button" aria-label="Toggle theme">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.3 11.3 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </nav>
+</header>
+
+  
+
+
+<script type="application/json" id="shelf-books">[{"url":"/2024/07/20/My-note-taking-journey/","series":"Note-taking workflow","date":"2024-07-20T16:04:35.000Z"},{"url":"/2025/06/14/My-Emacs-journey-Dired/","series":"My Emacs Journey","date":"2025-06-14T16:21:56.000Z"},{"url":"/2025/06/22/My-Emacs-journey-Vanilla/","series":"My Emacs Journey","date":"2025-06-22T12:54:36.000Z"},{"url":"/2025/06/29/My-2025-Note-taking-workflow/","series":"Note-taking workflow","date":"2025-06-29T19:40:48.000Z"},{"url":"/2025/07/13/My-Emacs-Journey-Agenda/","series":"My Emacs Journey","date":"2025-07-13T08:07:44.000Z"},{"url":"/2025/08/17/Weird-Yet-Amazing-Modes-In-Emacs/","series":"My Emacs Journey","date":"2025-08-17T10:34:04.000Z"},{"url":"/2025/12/15/My-Emacs-Journey-Gnus/","series":"My Emacs Journey","date":"2025-12-15T19:53:22.000Z"},{"url":"/2026/03/01/My-2026-Note-Taking-Workflow/","series":"Note-taking workflow","date":"2026-03-01T16:31:26.000Z"},{"url":"/2026/03/15/The-curse-of-LISP-Again/","series":null,"date":"2026-03-15T17:34:21.000Z"},{"url":"/2026/08/20/I-smell-Emacs-and-Smalltalk-on-DeepSeek-Harness/","series":null,"date":"2026-08-20T17:37:36.000Z"},{"url":"/2026/08/29/My-way-of-handling-knowledge-Emacs-Carnival-The-Search-for-Knowledge/","series":null,"date":"2026-08-29T12:00:00.000Z"},{"url":"/2026/11/29/Meet-Rary/","series":null,"date":"2026-11-29T18:12:01.000Z"}]</script>
+<main class="folio">
+  <article class="sheet m-board" id="top">
+    
+    <script id="read-setup" data-mq="(min-width: 1024px) and (min-height: 640px)" data-url="/2025/08/17/Weird-Yet-Amazing-Modes-In-Emacs/" data-material="board" data-blog="/blog/" data-shelf="/categories/Emacs/" data-cats="/categories/">
+      (function () {
+        var d = document.documentElement, s = document.currentScript.dataset, v = null, t = null, c = '';
+        try { v = localStorage.getItem('dr-read'); } catch (e) {}
+        if (v !== 'scroll' && matchMedia(s.mq).matches) d.classList.add('book');
+        try { t = JSON.parse(sessionStorage.getItem('dr-tint')); } catch (e) {}
+        var ref = '';
+        try { var r = new URL(document.referrer); if (r.origin === location.origin) ref = r.pathname; } catch (e) {}
+        if (t && t.u === s.url && t.c && (ref === s.blog || ref === s.shelf)) c = t.c;
+        else {
+          var list = JSON.parse(document.getElementById('shelf-books').textContent), pal = palOf(s.material);
+          var bay = Object.values(bays(list, true)).find(function (x) { return x.some(function (p) { return p.url === s.url; }); });
+          var g = bay && tintGroups(bay, pal).find(function (x) { return x.g.some(function (p) { return p.url === s.url; }); });
+          if (g) c = pal[g.ci];
+        }
+        var sheet = document.currentScript.parentNode;
+        if (c) sheet.style.setProperty('--c', c);
+        // Le livre s'ouvre depuis l'étagère (base.css) : arrivée de l'étagère ou d'un rayon en vue Book, le livre ouvert porte le nom « book ».
+        // Vue Scroll : navigation normale. Ailleurs : fondu court. Inscrit ici pour précéder le premier rendu.
+        addEventListener('pagereveal', function (e) {
+          sheet.style.viewTransitionName = '';
+          var from = e.viewTransition && window.navigation && navigation.activation && navigation.activation.from, p = '';
+          try { p = from && new URL(from.url).pathname; } catch (x) {}
+          if (!p || !(p === s.blog || p.indexOf(s.cats) === 0 && /^[^/]+\/$/.test(p.slice(s.cats.length)))) return;
+          if (!(d.classList.contains('book') && matchMedia(s.mq).matches)) { e.viewTransition.ready.catch(function () {}); e.viewTransition.skipTransition(); return; }
+          sheet.style.viewTransitionName = 'book';
+          d.classList.add('vt-open');
+          var done = function () { sheet.style.viewTransitionName = ''; d.classList.remove('vt-open'); };
+          e.viewTransition.finished.then(done, done);
+        });
+      })();
+    </script>
+    
+    <a class="mark" id="mark" href="/categories/Emacs/" aria-label="Back to Emacs" data-back="Back to %s" data-blog="Blog"><span class="silk" aria-hidden="true"></span><span class="mtag"><span aria-hidden="true">‹</span><span class="mname">Emacs</span></span></a>
+    <div class="views" role="group" aria-label="View"><button type="button" data-v="book" aria-pressed="false">Book</button><button type="button" data-v="scroll" aria-pressed="false">Scroll</button></div>
+    
+    <div class="bookwork" aria-hidden="true">
+      <span class="edge l"></span><span class="edge r"></span>
+      <span class="rh l">My Emacs journey (4) - Weird Yet Amazing Modes</span><span class="rh r"></span>
+      <span class="fo l"></span><span class="fo r"></span><span class="fo n"></span>
+      <span class="turn p"></span><span class="turn n"></span>
+    </div>
+    
+    <div class="pin"><div>
+      <a class="pin-back" href="/categories/Emacs/" aria-label="Back to Emacs"><span class="mtag"><span aria-hidden="true">‹</span><span class="mname">Emacs</span></span></a>
+      <span class="pin-t" aria-hidden="true">My Emacs journey (4) - Weird Yet Amazing Modes</span><span class="pin-m" aria-hidden="true">Emacs · My Emacs Journey, vol. IV</span>
+      <div class="views pin-views" role="group" aria-label="View"><button type="button" data-v="book" aria-pressed="false">Book</button><button type="button" data-v="scroll" aria-pressed="false">Scroll</button></div>
+      <span class="pin-s" aria-hidden="true"></span>
+    </div></div>
+    <div class="leaf">
+      <header class="opening">
+        <p class="kicker"><a href="/categories/Emacs/">Emacs</a><span class="dot" aria-hidden="true">·</span><span>My Emacs Journey, vol. IV</span></p>
+        <h1>My Emacs journey (4) - Weird Yet Amazing Modes</h1>
+        <p class="dateline"><time datetime="2025-08-17T10:34:04.000Z">17 Aug 2025</time><span class="dot" aria-hidden="true">·</span>2 min read</p>
+      </header>
+      
+      <details class="contents fold"><summary>Contents</summary><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#svg-clock"><span class="toc-text">svg-clock</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#artist-mode"><span class="toc-text">artist-mode</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#follow-mode"><span class="toc-text">follow-mode</span></a></li></ol></details>
+      
+      <div class="prose"><span class="plate"><img src="/2025/08/17/Weird-Yet-Amazing-Modes-In-Emacs/m-x-your-wish.png" class="" width="200" title="Magic Lamp" alt="My Emacs Journey"><span class="caption">Magic Lamp</span></span>
+<p>I try to keep my Emacs setup as minimal as possible so I don’t repeat the mistakes I made when I first started.<br>That means avoiding unnecessary packages and complex workflows that are easy to forget.<br>Still, from time to time, I enjoy experimenting with new features just for the adventure, even if I don’t necessarily want to integrate them into my workflow.<br>The discovery of lesser-known, weird-yet-amazing features in Emacs is always refreshing.<br>Most people have heard about <em>M-x tetris</em>, <em>M-x zone</em> or <em>M-x butterfly</em>. But there are other fascinating modes that don’t get as much attention.<br>Here are some of my favorites:</p>
+<h2 id="svg-clock"><a href="#svg-clock" class="headerlink" title="svg-clock"></a>svg-clock</h2><p>A month ago, I considered buying an analog clock.<br>I’ve realized that working with shapes like circle, half-circle or quarter-circle feels less mentally taxing to me than reading precise numbers on a digital clock.<br>Out of curiosity, I searched for an analog clock in Emacs and sure enough, I found one: a minimal and beautifully designed <em>SVG clock</em>.<br>It’s perfect for my use case: a vertically splitted window with my task tracker on the left and the SVG-clock on the right.<br>Here is how it looks:</p>
+<span class="plate"><img src="/2025/08/17/Weird-Yet-Amazing-Modes-In-Emacs/emacs-svg-clock.png" class="" width="800" title="Weird Modes" alt="My Emacs Journey"><span class="caption">Weird Modes</span></span>
+<p>Sometimes I do think Emacs is like a modern “Magic Lamp”: just scratch the surface and it fulfills your wishes!</p>
+<h2 id="artist-mode"><a href="#artist-mode" class="headerlink" title="artist-mode"></a>artist-mode</h2><p>I stumbled upon <em>artist-mode</em> a few weeks ago while reading Emacs blogs and I was stunned by what it could do.<br>It never occured to me that Emacs can be used as a canvas for <strong>ASCII Art</strong>. And yet it does, surprisingly well.<br>I can draw diagrams, use any character to paint. I can even use a spray-can tool for graffiti!<br>Had I discovered it earlier,I would’ve used it for many of my diagrams that are actually in <em>Excalidraw</em>.<br>SVGs are nice, but plain text is far more Git-friendly.</p>
+<h2 id="follow-mode"><a href="#follow-mode" class="headerlink" title="follow-mode"></a>follow-mode</h2><p>I first learned about <em>follow-mode</em> years ago from a Reddit post, and it quickly became an incredibly handy tool when working with codes.<br>Normal split windows are useful, but sometimes it’s more convenient to have a book-like view when reading long files.<br>Follow-mode does exactly that: when you scroll in one split, the other updates accordingly.<br>It’s especially convenient for working with large code sections or documents that can’t fit on a single screen.</p>
+<span id="more"></span>
+
+</div>
+      <footer class="colophon">
+        
+        <ul class="labels" aria-label="Tags">
+          <li><a class="label" href="/tags/Emacs/">Emacs</a></li><li><a class="label" href="/tags/Journey/">Journey</a></li><li><a class="label" href="/tags/Workflow/">Workflow</a></li><li><a class="label" href="/tags/artist-mode/">artist-mode</a></li><li><a class="label" href="/tags/ascii-art/">ascii-art</a></li><li><a class="label" href="/tags/follow-mode/">follow-mode</a></li><li><a class="label" href="/tags/svg-mode/">svg-mode</a></li>
+        </ul>
+        
+        
+        <nav class="volumes" aria-label="My Emacs Journey">
+          <div class="prev"><span class="hint">Previous</span>
+    <a class="spn m-board" href="/2025/07/13/My-Emacs-Journey-Agenda/" rel="prev" aria-label="My Emacs Journey, vol. III: My Emacs journey (3) - Agenda for everyone">
+      <span class="spine"><span class="vol"><b>III</b></span><span class="t">Agenda</span></span>
+    </a>
+</div>
+          <div class="next"><span class="hint">Next</span>
+    <a class="spn m-board" href="/2025/12/15/My-Emacs-Journey-Gnus/" rel="next" aria-label="My Emacs Journey, vol. V: My Emacs Journey (5) - Gnus">
+      <span class="spine"><span class="vol"><b>V</b></span><span class="t">Gnus</span></span>
+    </a>
+</div>
+        </nav>
+        
+        <p class="exits"><a href="/blog/">Back to the shelf</a><a href="#top">Top</a></p>
+      </footer>
+    </div>
+    <span class="sweep" aria-hidden="true"><i></i></span>
+    <nav class="tabs" aria-label="Contents"></nav>
+    <span class="tabtip" aria-hidden="true"></span>
+    <p class="sr" id="where" aria-live="polite" data-text="Pages %s of %s"></p>
+  </article>
+  
+  <nav class="contents side" aria-label="Contents"><p>Contents</p><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#svg-clock"><span class="toc-text">svg-clock</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#artist-mode"><span class="toc-text">artist-mode</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#follow-mode"><span class="toc-text">follow-mode</span></a></li></ol></nav>
+  
+</main>
+
+<dialog class="viewer" id="viewer" aria-label="Image viewer" data-enlarge="Enlarge image: %s">
+  <figure class="vw-mat antemoro"><img class="vw-img" alt="" /><figcaption class="vw-cap"></figcaption><span class="vw-n" aria-live="polite"></span></figure>
+  <button type="button" class="vw-btn vw-x" aria-label="Close">×</button>
+  <button type="button" class="vw-btn vw-prev" aria-label="Previous image">‹</button>
+  <button type="button" class="vw-btn vw-next" aria-label="Next image">›</button>
+</dialog>
+<script src="/js/post.js" defer></script>
+
+  <footer class="foot">
+  <nav aria-label="Elsewhere">
+    
+    <a href="/atom.xml">Atom</a>
+    <span class="dot" aria-hidden="true">·</span>
+    <a target="_blank" rel="noopener" href="https://github.com/donovan-ratefison">GitHub</a>
+    <span class="dot" aria-hidden="true">·</span>
+    <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/donovan-ratefison/">LinkedIn</a>
+    <span class="dot" aria-hidden="true">·</span>
+    <a href="mailto:contact@donovan-ratefison.mg">E-Mail</a>
+    
+  </nav>
+  <span class="copy">&copy; 2026 Donovan Ratefison</span>
+</footer>
+
+  
+<dialog class="finder" id="finder" aria-label="Search" data-index="/search.xml" data-books="/books.json" data-tint="/js/tint.js" data-vol="vol." data-one="1 book" data-other="2 books" data-none="No book matches.">
+  <div class="fd-sheet antemoro">
+    <label class="fd-field">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <input type="search" id="fd-q" role="combobox" aria-expanded="false" aria-controls="fd-list" aria-autocomplete="list" placeholder="Search the shelves" aria-label="Search the shelves" autocomplete="off" spellcheck="false" enterkeyhint="go" />
+    </label>
+    <p class="fd-n" id="fd-n" role="status"></p>
+    <ul class="fd-list" id="fd-list" role="listbox" aria-label="Results" hidden></ul>
+  </div>
+</dialog>
+
+  <script src="/js/theme.js" defer></script>
+  <script src="/js/search.js" defer></script>
+</body>
+</html>

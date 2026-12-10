@@ -1,0 +1,45 @@
+/* Thème etagere : page Quotes. Chaque citation est une feuille de papier Antemoro (classe .antemoro de base.css),
+   tenue par une épingle à tête de bois. Écran large : feuilles réparties sur une natte tressée (tsihy) pendue au mur.
+   Mobile : une colonne de feuilles sur le mur. Largeur, inclinaison et décalages viennent de layout/quotes.ejs. */
+
+.quotes { padding: 2.4rem var(--gut) 4.8rem; }
+.quotes h1 { font-size: 3.2rem; font-weight: 600; line-height: 1.2; text-align: center; }
+.board { display: flex; flex-direction: column; align-items: center; gap: 4rem; margin-top: 3.2rem; }
+
+.quotes .antemoro { width: min(var(--w), 100%); padding: 4.8rem 4.2rem 4.2rem; text-align: center; rotate: calc(var(--tilt) * .4); }
+.quotes blockquote { font-size: 2.1rem; line-height: 1.55; }
+.quotes blockquote > * + * { margin-top: 1em; }
+.quotes figcaption { margin-top: 1.6rem; font: 1.4rem/1.4 'Courier Prime', 'Courier New', monospace; letter-spacing: .04em; color: #5a4a38; }
+.quotes figcaption::before { content: ''; display: block; width: 4rem; height: 1px; margin: 0 auto 1rem; background: rgba(90, 60, 30, .35); }
+
+/* Épingle : tête de bois ronde, ombre portée vers le bas à droite (sur blockquote : ::before et ::after de la feuille sont pris par .antemoro). */
+.quotes blockquote::before { content: ''; position: absolute; top: 1.6rem; left: calc(var(--pin) - .6rem); width: 1.2rem; height: 1.2rem; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #f1d6a2 0, #b07b40 45%, #5e3c1c 85%);
+  box-shadow: .2rem .3rem .25rem rgba(40, 24, 8, .4), 0 0 0 1px rgba(60, 36, 14, .25); }
+
+/* Écran large : natte tressée (lanières de pandanus en sergé, deux bandes teintes), feuilles réparties sur toute la largeur. */
+@media (min-width: 720px) {
+  .quotes { display: flex; flex-direction: column; min-height: 100%; padding: 2.4rem var(--gut) 3.2rem; }
+  .board { flex: 1 0 auto; flex-flow: row wrap; justify-content: space-evenly; align-items: center; align-content: space-evenly; gap: 5.6rem 4rem; margin-top: 2.4rem; padding: 5.6rem 4.8rem 6.4rem; border-radius: .4rem;
+    background:
+      linear-gradient(rgba(226, 202, 150, .42) 0 0),
+      var(--twill) 0 0 / 3.2rem 3.2rem,
+      linear-gradient(180deg, transparent 2.4rem, rgba(120, 44, 36, .75) 2.4rem 4rem, transparent 4rem) 0 0 / 100% 6.4rem no-repeat,
+      linear-gradient(180deg, transparent 2.4rem, rgba(120, 44, 36, .75) 2.4rem 4rem, transparent 4rem) 0 100% / 100% 6.4rem no-repeat,
+      var(--fine), #c8a668;
+    box-shadow: inset 0 0 0 .5rem rgba(92, 62, 28, .4), inset 0 0 1.6rem rgba(70, 46, 20, .35), 1.2rem 1.4rem 2.6rem -.8rem rgba(50, 32, 14, .45); }
+  .quotes .antemoro { width: min(calc(var(--w) * 1.12), 100%); rotate: var(--tilt); translate: var(--dx) var(--dy); }
+  .quotes blockquote { font-size: 2.3rem; }
+  html.dark .board { background: linear-gradient(rgba(24, 14, 6, .45) 0 0), var(--twill) 0 0 / 3.2rem 3.2rem,
+      linear-gradient(180deg, transparent 2.4rem, rgba(120, 44, 36, .75) 2.4rem 4rem, transparent 4rem) 0 0 / 100% 6.4rem no-repeat,
+      linear-gradient(180deg, transparent 2.4rem, rgba(120, 44, 36, .75) 2.4rem 4rem, transparent 4rem) 0 100% / 100% 6.4rem no-repeat,
+      var(--fine), #b0915a;
+    box-shadow: inset 0 0 0 .5rem rgba(40, 26, 12, .5), inset 0 0 1.6rem rgba(20, 12, 4, .5), 1.2rem 1.4rem 2.6rem -.8rem rgba(0, 0, 0, .6); }
+}
+
+@media not all and (min-width: 720px) {
+  .quotes { padding: 2.4rem 1.6rem 4.8rem; }
+  .quotes h1 { font-size: 2.6rem; }
+  .quotes .antemoro { padding: 4.4rem 2.6rem 3.6rem; }
+  .quotes blockquote { font-size: 1.9rem; }
+}

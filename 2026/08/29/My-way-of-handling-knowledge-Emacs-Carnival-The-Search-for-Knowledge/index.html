@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My way of handling knowledge (Emacs Carnival - The Search for Knowledge) | Donovan R.</title>
+  <meta name="description" content="This post is my participation in this month’s Emacs Carnival, on the theme of The Search for Knowledge. About my current workflowMy way of handling notes and knowledge has evolved a lot over time. I">
+<meta property="og:type" content="article">
+<meta property="og:title" content="My way of handling knowledge (Emacs Carnival - The Search for Knowledge) | Donovan R.">
+<meta property="og:url" content="https://donovan-ratefison.mg/2026/08/29/My-way-of-handling-knowledge-Emacs-Carnival-The-Search-for-Knowledge/index.html">
+<meta property="og:site_name" content="Donovan R.">
+<meta property="og:description" content="This post is my participation in this month’s Emacs Carnival, on the theme of The Search for Knowledge. About my current workflowMy way of handling notes and knowledge has evolved a lot over time. I">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://donovan-ratefison.mg/2026/08/29/My-way-of-handling-knowledge-Emacs-Carnival-The-Search-for-Knowledge/search-for-knowledge.png">
+<meta property="article:published_time" content="2026-08-29T12:00:00.000Z">
+<meta property="article:modified_time" content="2026-08-29T12:00:00.000Z">
+<meta property="article:author" content="Donovan Ratefison">
+<meta property="article:tag" content="Workflow">
+<meta property="article:tag" content="Emacs">
+<meta property="article:tag" content="Note-taking">
+<meta property="article:tag" content="Vakana">
+<meta property="article:tag" content="Memory Palace">
+<meta property="article:tag" content="PKM">
+<meta property="article:tag" content="Denote">
+<meta property="article:tag" content="LocalSend">
+<meta property="article:tag" content="EmacsCarnival">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://donovan-ratefison.mg/2026/08/29/My-way-of-handling-knowledge-Emacs-Carnival-The-Search-for-Knowledge/search-for-knowledge.png">
+  <link rel="canonical" href="https://donovan-ratefison.mg/2026/08/29/My-way-of-handling-knowledge-Emacs-Carnival-The-Search-for-Knowledge/" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-donovan.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-donovan.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-donovan.png" />
+  <link rel="alternate" type="application/atom+xml" title="Donovan R." href="/atom.xml" />
+  <script>
+    (function () {
+      var root = document.documentElement, theme = null;
+      root.classList.add('js');
+      try { theme = localStorage.getItem('dr-theme'); } catch (e) {}
+      if (!theme) theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      if (theme === 'dark') root.classList.add('dark');
+    })();
+  </script>
+  
+  <script src="/js/tint.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Source+Serif+4:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/shelf.css" />
+  <link rel="stylesheet" href="/css/post.css" />
+  <script defer src="https://umami.donovan-ratefison.mg/script.js" data-website-id="17a77bde-6678-4651-8712-69a6cd4e56b9"></script>
+  
+<meta name="generator" content="Hexo 7.3.0"></head>
+
+<body>
+  <header class="bar" id="head">
+  <a class="who" href="/blog/">Donovan R.<i>Serenity is my compass</i></a>
+  <nav aria-label="Main menu">
+    
+    <a href="/blog/">Blog</a>
+    <span class="dot" aria-hidden="true">·</span>
+    
+    <a href="/archives/">Archives</a>
+    <span class="dot" aria-hidden="true">·</span>
+    
+    <a href="/quotes/">Quotes</a>
+    <span class="dot" aria-hidden="true">·</span>
+    
+    <a href="/about/">About</a>
+    <span class="dot" aria-hidden="true">·</span>
+    
+    <button class="find" id="find" type="button" aria-label="Search" aria-keyshortcuts="Control+K Meta+K" aria-haspopup="dialog" aria-controls="finder">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+    </button>
+    <button class="theme" id="theme" type="button" aria-label="Toggle theme">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.3 11.3 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </nav>
+</header>
+
+  
+
+
+<script type="application/json" id="shelf-books">[{"url":"/2024/07/20/My-note-taking-journey/","series":"Note-taking workflow","date":"2024-07-20T16:04:35.000Z"},{"url":"/2025/06/14/My-Emacs-journey-Dired/","series":"My Emacs Journey","date":"2025-06-14T16:21:56.000Z"},{"url":"/2025/06/22/My-Emacs-journey-Vanilla/","series":"My Emacs Journey","date":"2025-06-22T12:54:36.000Z"},{"url":"/2025/06/29/My-2025-Note-taking-workflow/","series":"Note-taking workflow","date":"2025-06-29T19:40:48.000Z"},{"url":"/2025/07/13/My-Emacs-Journey-Agenda/","series":"My Emacs Journey","date":"2025-07-13T08:07:44.000Z"},{"url":"/2025/08/17/Weird-Yet-Amazing-Modes-In-Emacs/","series":"My Emacs Journey","date":"2025-08-17T10:34:04.000Z"},{"url":"/2025/12/15/My-Emacs-Journey-Gnus/","series":"My Emacs Journey","date":"2025-12-15T19:53:22.000Z"},{"url":"/2026/03/01/My-2026-Note-Taking-Workflow/","series":"Note-taking workflow","date":"2026-03-01T16:31:26.000Z"},{"url":"/2026/03/15/The-curse-of-LISP-Again/","series":null,"date":"2026-03-15T17:34:21.000Z"},{"url":"/2026/08/20/I-smell-Emacs-and-Smalltalk-on-DeepSeek-Harness/","series":null,"date":"2026-08-20T17:37:36.000Z"},{"url":"/2026/08/29/My-way-of-handling-knowledge-Emacs-Carnival-The-Search-for-Knowledge/","series":null,"date":"2026-08-29T12:00:00.000Z"},{"url":"/2026/11/29/Meet-Rary/","series":null,"date":"2026-11-29T18:12:01.000Z"}]</script>
+<main class="folio">
+  <article class="sheet m-board" id="top">
+    
+    <script id="read-setup" data-mq="(min-width: 1024px) and (min-height: 640px)" data-url="/2026/08/29/My-way-of-handling-knowledge-Emacs-Carnival-The-Search-for-Knowledge/" data-material="board" data-blog="/blog/" data-shelf="/categories/Emacs/" data-cats="/categories/">
+      (function () {
+        var d = document.documentElement, s = document.currentScript.dataset, v = null, t = null, c = '';
+        try { v = localStorage.getItem('dr-read'); } catch (e) {}
+        if (v !== 'scroll' && matchMedia(s.mq).matches) d.classList.add('book');
+        try { t = JSON.parse(sessionStorage.getItem('dr-tint')); } catch (e) {}
+        var ref = '';
+        try { var r = new URL(document.referrer); if (r.origin === location.origin) ref = r.pathname; } catch (e) {}
+        if (t && t.u === s.url && t.c && (ref === s.blog || ref === s.shelf)) c = t.c;
+        else {
+          var list = JSON.parse(document.getElementById('shelf-books').textContent), pal = palOf(s.material);
+          var bay = Object.values(bays(list, true)).find(function (x) { return x.some(function (p) { return p.url === s.url; }); });
+          var g = bay && tintGroups(bay, pal).find(function (x) { return x.g.some(function (p) { return p.url === s.url; }); });
+          if (g) c = pal[g.ci];
+        }
+        var sheet = document.currentScript.parentNode;
+        if (c) sheet.style.setProperty('--c', c);
+        // Le livre s'ouvre depuis l'étagère (base.css) : arrivée de l'étagère ou d'un rayon en vue Book, le livre ouvert porte le nom « book ».
+        // Vue Scroll : navigation normale. Ailleurs : fondu court. Inscrit ici pour précéder le premier rendu.
+        addEventListener('pagereveal', function (e) {
+          sheet.style.viewTransitionName = '';
+          var from = e.viewTransition && window.navigation && navigation.activation && navigation.activation.from, p = '';
+          try { p = from && new URL(from.url).pathname; } catch (x) {}
+          if (!p || !(p === s.blog || p.indexOf(s.cats) === 0 && /^[^/]+\/$/.test(p.slice(s.cats.length)))) return;
+          if (!(d.classList.contains('book') && matchMedia(s.mq).matches)) { e.viewTransition.ready.catch(function () {}); e.viewTransition.skipTransition(); return; }
+          sheet.style.viewTransitionName = 'book';
+          d.classList.add('vt-open');
+          var done = function () { sheet.style.viewTransitionName = ''; d.classList.remove('vt-open'); };
+          e.viewTransition.finished.then(done, done);
+        });
+      })();
+    </script>
+    
+    <a class="mark" id="mark" href="/categories/Emacs/" aria-label="Back to Emacs" data-back="Back to %s" data-blog="Blog"><span class="silk" aria-hidden="true"></span><span class="mtag"><span aria-hidden="true">‹</span><span class="mname">Emacs</span></span></a>
+    <div class="views" role="group" aria-label="View"><button type="button" data-v="book" aria-pressed="false">Book</button><button type="button" data-v="scroll" aria-pressed="false">Scroll</button></div>
+    
+    <div class="bookwork" aria-hidden="true">
+      <span class="edge l"></span><span class="edge r"></span>
+      <span class="rh l">My way of handling knowledge (Emacs Carnival - The Search for Knowledge)</span><span class="rh r"></span>
+      <span class="fo l"></span><span class="fo r"></span><span class="fo n"></span>
+      <span class="turn p"></span><span class="turn n"></span>
+    </div>
+    
+    <div class="pin"><div>
+      <a class="pin-back" href="/categories/Emacs/" aria-label="Back to Emacs"><span class="mtag"><span aria-hidden="true">‹</span><span class="mname">Emacs</span></span></a>
+      <span class="pin-t" aria-hidden="true">My way of handling knowledge (Emacs Carnival - The Search for Knowledge)</span><span class="pin-m" aria-hidden="true">Emacs</span>
+      <div class="views pin-views" role="group" aria-label="View"><button type="button" data-v="book" aria-pressed="false">Book</button><button type="button" data-v="scroll" aria-pressed="false">Scroll</button></div>
+      <span class="pin-s" aria-hidden="true"></span>
+    </div></div>
+    <div class="leaf">
+      <header class="opening">
+        <p class="kicker"><a href="/categories/Emacs/">Emacs</a></p>
+        <h1>My way of handling knowledge (Emacs Carnival - The Search for Knowledge)</h1>
+        <p class="dateline"><time datetime="2026-08-29T12:00:00.000Z">29 Aug 2026</time><span class="dot" aria-hidden="true">·</span>3 min read</p>
+      </header>
+      
+      <details class="contents fold"><summary>Contents</summary><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#About-my-current-workflow"><span class="toc-text">About my current workflow</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Indoor"><span class="toc-text">Indoor</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Outdoor"><span class="toc-text">Outdoor</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#The-Search-for-Knowledge"><span class="toc-text">The Search for Knowledge</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Retrieving"><span class="toc-text">Retrieving</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#On-knowledge-graphs"><span class="toc-text">On knowledge graphs</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Emacs-Packages-for-Knowledge-Management"><span class="toc-text">Emacs Packages for Knowledge Management</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Where-do-all-my-notes-come-from"><span class="toc-text">Where do all my notes come from?</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#What%E2%80%99s-next-What-I-wish-to-have"><span class="toc-text">What’s next? What I wish to have</span></a></li></ol></li></ol></details>
+      
+      <div class="prose"><span class="plate"><img src="/2026/08/29/My-way-of-handling-knowledge-Emacs-Carnival-The-Search-for-Knowledge/search-for-knowledge.png" class="asset-image" width="600" title="Search for knowledge" alt="The Search for Knowledge"><span class="caption">Search for knowledge</span></span>
+
+<p><em>This post is my participation in this month’s <a target="_blank" rel="noopener" href="https://www.chiply.dev/post-august-emacs-carnival">Emacs Carnival</a>, on the theme of The Search for Knowledge.</em></p>
+<h2 id="About-my-current-workflow"><a href="#About-my-current-workflow" class="headerlink" title="About my current workflow"></a>About my current workflow</h2><p>My way of handling notes and knowledge has evolved a lot over time. I’ve written about my note-taking journey in <a href="https://donovan-ratefison.mg/2024/07/20/My-note-taking-journey/">this blog post</a>.<br>As of today, my knowledge management sauce is composed of Emacs and <a target="_blank" rel="noopener" href="https://vakana.mg/">Vakana.mg</a>. I’ve been using Logseq less and less over the past few months.</p>
+<h3 id="Indoor"><a href="#Indoor" class="headerlink" title="Indoor"></a>Indoor</h3><p>In my day-to-day computer usage, I have the Emacs client open all day long with a scratch buffer ready for anything. I dump everything into the scratch buffer, remove or add paragraphs as needed and use <a target="_blank" rel="noopener" href="https://elpa.gnu.org/packages/vundo.html">vundo</a> for time traveling. I use no structure except some dashes as separation between topics.<br>Whether it’s to capture fleeting insights or mold prompts for LLMs, the scratch buffer acts as a buffer between my mind and the computer (notes, prompts, etc.).<br>If something interesting is worth saving, then I save it. I use <a target="_blank" rel="noopener" href="https://protesilaos.com/emacs/denote">Denote</a> for that.<br>If I’m not using my computer, I use pen and paper to capture thoughts and ideas, which I extract later on using a VLM if it’s worth saving. I talk about the process in <a href="https://donovan-ratefison.mg/2026/03/01/My-2026-Note-Taking-Workflow/">this post</a>.</p>
+<h3 id="Outdoor"><a href="#Outdoor" class="headerlink" title="Outdoor"></a>Outdoor</h3><p>For external capture I use <a target="_blank" rel="noopener" href="https://vakana.mg/">Vakana.mg</a>, my own offline mobile app. It solves the problem of taking photos, writing notes and commenting on them at the same time.<br>Very practical when I’m in the wild documenting plants. When I’m back home, I can export to an Org file from my phone and send it to my computer using <a target="_blank" rel="noopener" href="https://localsend.org/">LocalSend</a>.</p>
+<h2 id="The-Search-for-Knowledge"><a href="#The-Search-for-Knowledge" class="headerlink" title="The Search for Knowledge"></a>The Search for Knowledge</h2><h3 id="Retrieving"><a href="#Retrieving" class="headerlink" title="Retrieving"></a>Retrieving</h3><p>I don’t bother too much about retrieving. In Emacs, I either just open <a target="_blank" rel="noopener" href="https://protesilaos.com/emacs/denote">Denote</a> or use <code>project-find-regexp</code> to reach whatever I want. Vakana.mg’s search also does fuzzy finding inside note contents.</p>
+<h3 id="On-knowledge-graphs"><a href="#On-knowledge-graphs" class="headerlink" title="On knowledge graphs"></a>On knowledge graphs</h3><p>From what I’ve learned and in my own experience, retention of knowledge works better when the owner defines the visual representation of the information to retain, so it matches the way their mind works, and not the other way around (by letting the patterns emerge).<br>Putting direct intent into the graph’s shape makes the retention of the knowledge stronger. It’s the same mechanism as “charging an image” for better retention in the <a target="_blank" rel="noopener" href="https://artofmemory.com/blog/mind-palace/">Memory Palace</a> technique.<br>Vakana.mg’s visual design works better for me because it’s easier to traverse nodes in a linear way. And custom threads representing specific topics make for clean reading and understanding.</p>
+<h3 id="Emacs-Packages-for-Knowledge-Management"><a href="#Emacs-Packages-for-Knowledge-Management" class="headerlink" title="Emacs Packages for Knowledge Management"></a>Emacs Packages for Knowledge Management</h3><p>I like <a target="_blank" rel="noopener" href="https://www.gnu.org/software/hyperbole/">Hyperbole</a> and <a target="_blank" rel="noopener" href="https://www.orgroam.com/">org-roam</a> but I don’t use them at all. I use <a target="_blank" rel="noopener" href="https://protesilaos.com/emacs/denote">Denote</a> and plain org files. The simpler, the better for me. Even the information structure is very simple: one file &#x3D; one topic. The length may vary.</p>
+<h3 id="Where-do-all-my-notes-come-from"><a href="#Where-do-all-my-notes-come-from" class="headerlink" title="Where do all my notes come from?"></a>Where do all my notes come from?</h3><p>I don’t copy-paste much from other sources. Most of what I write comes from my brain. Either by digesting some books or through insights and observations.<br>The exceptions are pictures I take with my phone.</p>
+<h3 id="What’s-next-What-I-wish-to-have"><a href="#What’s-next-What-I-wish-to-have" class="headerlink" title="What’s next? What I wish to have"></a>What’s next? What I wish to have</h3><ul>
+<li><p>Resurfacing random notes.<br>I write more notes than I can review. A lot of notes are buried forever. In my spare time, I want to be able to go through my old collected notes. I added the feature in Vakana.mg. I don’t have the system in place yet in Emacs.</p>
+</li>
+<li><p>Whiteboard inside Emacs.<br><a target="_blank" rel="noopener" href="https://www.emacswiki.org/emacs/ArtistMode">Artist mode</a> is really good but it’s not that great for sharing because not everyone is a fan of ASCII art. Especially in a professional context. For that, I rely heavily on <a target="_blank" rel="noopener" href="https://excalidraw.com/">Excalidraw</a> for diagrams. Now that we have the <a target="_blank" rel="noopener" href="https://github.com/minad/emacs-canvas-patch">Emacs canvas</a>, I really hope someone will soon build something similar to Excalidraw within Emacs.</p>
+<span id="more"></span></li>
+</ul>
+</div>
+      <footer class="colophon">
+        
+        <ul class="labels" aria-label="Tags">
+          <li><a class="label" href="/tags/Denote/">Denote</a></li><li><a class="label" href="/tags/Emacs/">Emacs</a></li><li><a class="label" href="/tags/EmacsCarnival/">EmacsCarnival</a></li><li><a class="label" href="/tags/LocalSend/">LocalSend</a></li><li><a class="label" href="/tags/Memory-Palace/">Memory Palace</a></li><li><a class="label" href="/tags/Note-taking/">Note-taking</a></li><li><a class="label" href="/tags/PKM/">PKM</a></li><li><a class="label" href="/tags/Vakana/">Vakana</a></li><li><a class="label" href="/tags/Workflow/">Workflow</a></li>
+        </ul>
+        
+        
+        <nav class="neighbours" aria-label="More posts">
+          <a class="prev" href="/2026/08/27/My-thought-on-Omarchy/" rel="prev"><span class="hint">Older</span>My thought on Omarchy</a>
+          <a class="next" href="/2026/10/11/Vakana-mg-is-now-open-source/" rel="next"><span class="hint">Newer</span>Vakana.mg is now open source</a>
+        </nav>
+        
+        <p class="exits"><a href="/blog/">Back to the shelf</a><a href="#top">Top</a></p>
+      </footer>
+    </div>
+    <span class="sweep" aria-hidden="true"><i></i></span>
+    <nav class="tabs" aria-label="Contents"></nav>
+    <span class="tabtip" aria-hidden="true"></span>
+    <p class="sr" id="where" aria-live="polite" data-text="Pages %s of %s"></p>
+  </article>
+  
+  <nav class="contents side" aria-label="Contents"><p>Contents</p><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#About-my-current-workflow"><span class="toc-text">About my current workflow</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Indoor"><span class="toc-text">Indoor</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Outdoor"><span class="toc-text">Outdoor</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#The-Search-for-Knowledge"><span class="toc-text">The Search for Knowledge</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Retrieving"><span class="toc-text">Retrieving</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#On-knowledge-graphs"><span class="toc-text">On knowledge graphs</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Emacs-Packages-for-Knowledge-Management"><span class="toc-text">Emacs Packages for Knowledge Management</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Where-do-all-my-notes-come-from"><span class="toc-text">Where do all my notes come from?</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#What%E2%80%99s-next-What-I-wish-to-have"><span class="toc-text">What’s next? What I wish to have</span></a></li></ol></li></ol></nav>
+  
+</main>
+
+<dialog class="viewer" id="viewer" aria-label="Image viewer" data-enlarge="Enlarge image: %s">
+  <figure class="vw-mat antemoro"><img class="vw-img" alt="" /><figcaption class="vw-cap"></figcaption><span class="vw-n" aria-live="polite"></span></figure>
+  <button type="button" class="vw-btn vw-x" aria-label="Close">×</button>
+  <button type="button" class="vw-btn vw-prev" aria-label="Previous image">‹</button>
+  <button type="button" class="vw-btn vw-next" aria-label="Next image">›</button>
+</dialog>
+<script src="/js/post.js" defer></script>
+
+  <footer class="foot">
+  <nav aria-label="Elsewhere">
+    
+    <a href="/atom.xml">Atom</a>
+    <span class="dot" aria-hidden="true">·</span>
+    <a target="_blank" rel="noopener" href="https://github.com/donovan-ratefison">GitHub</a>
+    <span class="dot" aria-hidden="true">·</span>
+    <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/donovan-ratefison/">LinkedIn</a>
+    <span class="dot" aria-hidden="true">·</span>
+    <a href="mailto:contact@donovan-ratefison.mg">E-Mail</a>
+    
+  </nav>
+  <span class="copy">&copy; 2026 Donovan Ratefison</span>
+</footer>
+
+  
+<dialog class="finder" id="finder" aria-label="Search" data-index="/search.xml" data-books="/books.json" data-tint="/js/tint.js" data-vol="vol." data-one="1 book" data-other="2 books" data-none="No book matches.">
+  <div class="fd-sheet antemoro">
+    <label class="fd-field">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <input type="search" id="fd-q" role="combobox" aria-expanded="false" aria-controls="fd-list" aria-autocomplete="list" placeholder="Search the shelves" aria-label="Search the shelves" autocomplete="off" spellcheck="false" enterkeyhint="go" />
+    </label>
+    <p class="fd-n" id="fd-n" role="status"></p>
+    <ul class="fd-list" id="fd-list" role="listbox" aria-label="Results" hidden></ul>
+  </div>
+</dialog>
+
+  <script src="/js/theme.js" defer></script>
+  <script src="/js/search.js" defer></script>
+</body>
+</html>
