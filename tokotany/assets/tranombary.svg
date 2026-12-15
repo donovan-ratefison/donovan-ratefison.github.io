@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 170" width="130" height="170" class="asset" data-asset="tranombary" role="img" aria-hidden="true">
+  <style>
+    .tranombary-shadow { fill: var(--shade, #2a1a10); opacity: .22; }
+    .tranombary-wood { fill: var(--wood, #6b4a2f); }
+    .tranombary-wood-dk { fill: var(--wood-dk, #46301d); }
+    .tranombary-wood-lt { fill: var(--wood-lt, #93704c); }
+    .tranombary-brick { fill: var(--brick, #a54a2c); }
+    .tranombary-brick-dk { fill: var(--brick-dk, #76321e); }
+    .tranombary-brick-lt { fill: var(--brick-lt, #c56a45); }
+    .tranombary-stone { fill: var(--stone, #8d8579); }
+    .tranombary-stone-dk { fill: var(--stone-dk, #5f594f); }
+    .tranombary-stone-lt { fill: var(--stone-lt, #b9b1a3); }
+    .tranombary-raffia { fill: var(--raffia, #d9c08a); }
+    .tranombary-raffia-dk { fill: var(--raffia-dk, #a98a52); }
+    .tranombary-raffia-lt { fill: var(--raffia-lt, #ecdcae); }
+    .tranombary-ink { fill: var(--ink, #2a2119); }
+    .tranombary-rice { fill: var(--ochre-lt, #e2b55a); }
+    .tranombary-rice-dk { fill: var(--ochre, #c8902e); }
+    .tranombary-thatch { fill: none; stroke: var(--raffia-dk, #a98a52); stroke-width: .8; stroke-linecap: round; }
+    .tranombary-joint { fill: none; stroke: var(--brick-dk, #76321e); stroke-width: .7; stroke-linecap: round; }
+    .tranombary-grain { fill: none; stroke: var(--wood-dk, #46301d); stroke-width: .6; stroke-linecap: round; }
+
+    /* Door leaf swings out to the left, then the rice heap grows. */
+    .tranombary-leaf { transform-box: fill-box; transform-origin: 0 50%; }
+    .tranombary-heap { transform-box: fill-box; transform-origin: 50% 100%; transform: scale(0); opacity: 0; }
+    .asset.is-on .tranombary-leaf { transform: scaleX(-.5); }
+    .asset.is-on .tranombary-heap { transform: scale(1); opacity: 1; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .tranombary-leaf { transition: transform .5s ease-in-out .15s; }
+      .tranombary-heap { transition: transform .35s ease-in, opacity .3s ease-in; }
+      .asset.is-on .tranombary-leaf { transition: transform .7s cubic-bezier(.45, 0, .3, 1.15); }
+      .asset.is-on .tranombary-heap { transition: transform .7s cubic-bezier(.3, 1.45, .55, 1) .65s, opacity .2s ease-out .65s; }
+    }
+  </style>
+
+  <!-- Cast shadow of the raised granary, to the right -->
+  <path class="tranombary-shadow" d="M30 160.6c20 3.6 62 4.4 92.6 1.2 4.4-1 5-4.4 1.2-6.6-6.6-3.6-24-6.4-44-6.8-20.2-.4-40 1.6-50.4 5.4-4.6 1.8-4.8 5.4.6 6.8z"/>
+
+  <!-- Back stilts, in shadow -->
+  <g class="tranombary-back">
+    <path class="tranombary-wood-dk" d="M41.4 98l4.6-.2.4 54.4-5.4.2z"/>
+    <path class="tranombary-wood-dk" d="M84.2 98l4.8.2-.6 54.2-5 .2z"/>
+  </g>
+
+  <!-- Side wall, in shadow -->
+  <path class="tranombary-brick-dk" d="M95.6 57.4l14.8-3.2.4 37.4-15 3.8z"/>
+  <path class="tranombary-joint" d="M96.6 66.2l13.2-2.8M96.4 75.6l13.6-3M96.6 85l13.6-3.2"/>
+
+  <!-- Front wall of sun-dried brick -->
+  <g class="tranombary-wall">
+    <path class="tranombary-brick" d="M23.6 57.8c24.4-.8 48.2-.8 72-.4l.4 37.8c-24.2.6-48.4.6-72.6.2z"/>
+    <path class="tranombary-brick-lt" d="M23.6 57.8l5-.1.3 37.6-5.5-.1z"/>
+    <path class="tranombary-joint" d="M24.4 66.6c10 .2 18.6-.1 26.4-.2M70 66.4c8.6-.2 17.4 0 25.6.2M24.2 75.8c9 .3 18.6 0 26.6-.2M70 75.6c9.4 0 17.4.2 25.8.1M24.2 85.2c9.2 0 18.6.1 26.8-.2M70 85c9 .1 17.6-.1 26 .2"/>
+    <path class="tranombary-joint" d="M37 57.8v8.8M86 57.6v8.8M31.2 66.6v9.2M44 66.4v9.4M78.6 66.4v9.2M90.4 66.4v9.2M38 75.8v9.4M84.6 75.6v9.4M31 85.2v9.8M45 85.1v9.9M78 85v10.2M91.4 85.1v10.1"/>
+  </g>
+
+  <!-- Doorway: dark inside with stored rice -->
+  <g class="tranombary-doorway">
+    <path class="tranombary-ink" d="M51.2 67.4c5.6-.4 11.4-.4 17.2 0l.2 25.6c-5.8.2-11.6.2-17.6 0z"/>
+    <path class="tranombary-rice-dk" d="M51.2 93c1.6-5.6 5.4-9 9-9s7.6 3.2 8.4 9z"/>
+    <path class="tranombary-rice" d="M51.4 93c1.6-5.2 4.8-8.2 8.2-8.4-1.4 2.4-2.2 5.4-2.2 8.6z"/>
+  </g>
+
+  <!-- Door leaf: three planks, hinged on the left edge -->
+  <g class="tranombary-leaf">
+    <path class="tranombary-wood" d="M51.2 67.4c5.6-.4 11.4-.4 17.2 0l.2 25.6c-5.8.2-11.6.2-17.6 0z"/>
+    <path class="tranombary-wood-dk" d="M64 67.2c1.6 0 3 .1 4.4.2l.2 25.6c-1.4.1-2.8.1-4.4.1z"/>
+    <path class="tranombary-wood-lt" d="M51.2 67.4l2.2-.1.2 25.6-2.6.1z"/>
+    <path class="tranombary-grain" d="M57 67.4l.2 25.6M62.6 67.3l.1 25.7"/>
+    <path class="tranombary-wood-dk" d="M51.6 72.4c5.6-.4 11.2-.4 16.8 0l.1 1.6c-5.6-.2-11.2-.2-16.9 0zM51.4 86c5.6-.3 11.4-.3 17.1 0v1.6c-5.6-.2-11.4-.2-17.1 0z"/>
+  </g>
+
+  <!-- Thatched roof: lit front, darker side, two layers of thatch, ragged eave -->
+  <g class="tranombary-roof">
+    <path class="tranombary-brick-dk" d="M24 61.6c24.2-.6 48-.6 71.6-.2v5.2c-24-.6-47.8-.4-71.6.2z"/>
+    <path class="tranombary-raffia-dk" d="M59.6 3.6c18 11 36 28 50 44 3.4 3.8 6.4 6.4 9.8 8.6-.8 1.4-2.4 1.4-3.4 2.4-1.8-.2-3 1.2-4.8 1.2-1.6.2-3 1.4-4.6 1.4-1.8.2-3 .8-4.4 0C89 42 75 20 59.6 3.6z"/>
+    <path class="tranombary-raffia" d="M59.6 3.6C42.6 16.8 26.4 38.6 15.6 55.6c-1.4 2.4-2.8 4.6-4.2 6.8 1.6 1.2 3.2.2 4.8 1.4 1.6-.8 3.4.4 5 0 1.6-.8 3.2.6 5 0 1.8-.8 3.4.6 5.2 0 1.6-.6 3.4.6 5 0 1.8-.8 3.6.6 5.2 0 1.8-.6 3.4.6 5.2-.2 1.6-.6 3.4.6 5.2 0 1.6-.8 3.4.4 5.2-.2 1.6-.4 3.4.6 5.2 0 1.6-.6 3.4.4 5.2-.2 1.6 0 3.2.4 4.8-.4 1.6.4 3.4.2 5-.6 1.4.6 3 .4 4.4-.2L102.2 63.6C89 42 75 20 59.6 3.6z"/>
+    <path class="tranombary-raffia-lt" d="M59.6 3.6C42.6 16.8 26.4 38.6 15.6 55.6c-1.4 2.4-2.8 4.6-4.2 6.8 1.6 1.2 3.2.2 4.8 1.4 1.6-.8 3.4.4 5 0C29.4 43.6 43 21.4 59.6 3.6z"/>
+    <!-- Lower edge of the upper thatch layer -->
+    <path class="tranombary-raffia-dk" d="M31.2 33.4c1.4.8 2.8.2 4.2 1 1.4-.6 2.8.4 4.4 0 1.4-.6 3 .4 4.4 0 1.4-.6 3 .4 4.6-.2 1.4-.4 3 .6 4.6 0 1.4-.6 3 .4 4.6-.2 1.4-.2 3 .4 4.4-.2 1.6-.2 3 .4 4.4-.2 1.4.2 2.8.2 4.2-.4 1.4.4 2.8.2 4-.4l1.2 1.8c-1.4.6-2.8.4-4.2.2-1.4.6-3 .4-4.4.2-1.4.6-3 0-4.4.4-1.6.4-3-.2-4.6.2-1.6.4-3-.4-4.6.2-1.6.4-3-.4-4.6 0-1.6.4-3.2-.4-4.6 0-1.6.4-3-.4-4.4 0-1.6.2-3-.6-4.4-.2-1.4-.2-2.6-.6-3.8-.4z"/>
+    <path class="tranombary-thatch" d="M53.2 12.6c-3.4 5-6.4 10.4-9 16M57.8 9.4c-1.6 6-2.8 12.6-3.4 19.6M62.4 9.8c1.2 6.2 2.2 12.6 2.4 19.4M66.6 13c2.6 5.4 4.8 11 6.4 17M78.8 21.8c3.6 5 7 10.8 9.8 17.4"/>
+    <path class="tranombary-thatch" d="M30.4 41.6c-2.6 5.2-5 10.6-7 16.2M40.6 39.2c-1.8 6-3.2 12.2-4 18.6M51.8 38.6c-.8 6.4-1 12.8-.8 19.4M64.6 38.4c.8 6.4 1.4 12.8 1.4 19.4M76.4 39c1.8 6 3.2 12.4 4 18.8M86.4 40c2.6 5.6 4.8 11.4 6.4 17.4M98.2 44.6c3.6 4.4 7.2 8.6 11 12.6"/>
+    <!-- Ridge tuft bound with a cord -->
+    <path class="tranombary-raffia-dk" d="M56.4 7.2c.4-2.6 1.4-5 3.2-6.8 1.6 1.8 2.8 4 3.4 6.6-2.2.8-4.4.8-6.6.2z"/>
+    <path class="tranombary-wood-dk" d="M56.2 6.6c2.2.6 4.6.6 6.8 0l.2 1.6c-2.4.6-4.8.6-7.2 0z"/>
+  </g>
+
+  <!-- Floor beam resting on the stone discs -->
+  <g class="tranombary-floor">
+    <path class="tranombary-wood" d="M18.4 94.4c25-.8 52.6-1 77.8-.4l15.2-3 .6 5.6-15.4 3.6c-26 .4-52.4.4-78.2-.2z"/>
+    <path class="tranombary-wood-dk" d="M96.2 94l15.2-3 .6 5.6-15.4 3.6z"/>
+    <path class="tranombary-wood-lt" d="M18.4 94.4c25-.8 52.6-1 77.8-.4v1.4c-25.6-.4-52-.2-77.8.4z"/>
+  </g>
+
+  <!-- Front stilts with flat stone discs against rats -->
+  <g class="tranombary-stilts">
+    <path class="tranombary-wood" d="M25.4 103.4l7.2-.2.6 57.4-8.2.2z"/>
+    <path class="tranombary-wood-dk" d="M30.4 103.3l2.2-.1.6 57.4-2.4.1z"/>
+    <path class="tranombary-wood" d="M91.6 103.2l7.4.2-.4 57.2-8 .2z"/>
+    <path class="tranombary-wood-dk" d="M96.6 103.3l2.4.1-.4 57.2-2.4.1z"/>
+    <path class="tranombary-grain" d="M27.6 118.6c.6 3 .4 6-.2 9M93.6 131c.6 2.6.4 5.6-.2 8"/>
+    <path class="tranombary-stone-dk" d="M18.8 101.4c0 2.6 4.6 4.6 10.4 4.6s10.6-2 10.6-4.6v-2c-3 1.6-6.6 2.4-10.6 2.4s-7.6-.8-10.4-2.4z"/>
+    <path class="tranombary-stone" d="M18.8 99.4c.2-2.2 4.8-3.6 10.4-3.6 5.8 0 10.6 1.4 10.6 3.6 0 2.2-4.8 3.4-10.6 3.4s-10.4-1.2-10.4-3.4z"/>
+    <path class="tranombary-stone-lt" d="M20.4 99c1.6-1.4 5-2.2 9-2.2-2.2.8-3.6 2-4 3.6-2.2-.2-4-.6-5-1.4z"/>
+    <path class="tranombary-stone-dk" d="M84.8 101.6c0 2.6 4.8 4.4 10.6 4.4 5.6 0 10.2-1.8 10.4-4.4v-2.2c-2.8 1.6-6.4 2.4-10.4 2.4-4.2 0-7.8-.8-10.6-2.4z"/>
+    <path class="tranombary-stone" d="M84.8 99.4c.2-2.2 4.8-3.6 10.6-3.6 5.6 0 10.4 1.4 10.4 3.6 0 2.2-4.6 3.6-10.4 3.6-6 0-10.6-1.4-10.6-3.6z"/>
+    <path class="tranombary-stone-lt" d="M86.4 99c1.6-1.4 5-2.2 9-2.2-2.2.8-3.6 2-4 3.6-2.2-.2-4-.6-5-1.4z"/>
+  </g>
+
+  <!-- Notched log ladder leaning on the floor beam -->
+  <g class="tranombary-ladder">
+    <path class="tranombary-wood" d="M57.4 96.2l6.6-.4 10.6 66.4-7.6.6z"/>
+    <path class="tranombary-wood-dk" d="M61.8 96l2.2-.2 10.6 66.4-2.6.2z"/>
+    <path class="tranombary-wood-lt" d="M57.4 96.2l1.6-.1 9.8 66.6-1.8.1z"/>
+    <path class="tranombary-wood-dk" d="M59.6 106.6l5.6-.8.2 2.4-5.2.8zM61.6 119.4l5.6-.8.2 2.4-5.2.8zM63.6 132.2l5.6-.8.2 2.4-5.2.8zM65.6 145l5.6-.8.2 2.4-5.2.8z"/>
+    <path class="tranombary-wood-lt" d="M59.8 105.6l5.4-.8.1 1-5.4.8zM61.8 118.4l5.4-.8.1 1-5.4.8zM63.8 131.2l5.4-.8.1 1-5.4.8zM65.8 144l5.4-.8.1 1-5.4.8z"/>
+  </g>
+
+  <!-- Rice heap at the foot of the ladder, shown with is-on -->
+  <g class="tranombary-heap">
+    <path class="tranombary-shadow" d="M47 165.4c6 1.6 14 1.6 18.6-.2-2.4-1.6-7.2-2.6-12-2.4z"/>
+    <path class="tranombary-rice-dk" d="M38.6 164.6c2.8-7.4 7.4-11.6 12-11.6 4.8 0 9 4.2 11.6 11.6-7.6 1-15.8 1-23.6 0z"/>
+    <path class="tranombary-rice" d="M38.6 164.6c2.8-7.4 7.4-11.6 12-11.6-2.4 2.4-4 6.6-4.4 12-2.6 0-5.2-.2-7.6-.4z"/>
+    <ellipse class="tranombary-rice" cx="35.4" cy="165.6" rx="1" ry=".5"/>
+    <ellipse class="tranombary-rice" cx="64.6" cy="166" rx="1" ry=".5"/>
+    <ellipse class="tranombary-rice-dk" cx="61" cy="167.2" rx=".9" ry=".5"/>
+    <ellipse class="tranombary-rice" cx="42" cy="167" rx=".9" ry=".45"/>
+  </g>
+</svg>

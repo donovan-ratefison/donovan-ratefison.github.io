@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" width="300" height="80" class="asset" data-asset="nuage-3" role="img" aria-hidden="true">
+  <style>
+    .nuage-3-body { fill: var(--cloud, #f4eee2); }
+    .nuage-3-under { fill: var(--cloud-dk, #ddd3c1); }
+  </style>
+  <!-- Long flat cloud: a low left part, a higher mass on the right -->
+  <path class="nuage-3-body" d="M28 72C22 70.6 23 66 30 64.8C40 61.4 54 60.4 64 61.6C72 56 86 53.6 98 55C108 50 122 49 132 51.6C140 44.6 152 41.6 164 42.6C172 33 188 26 206 25.6C224 25.2 238 31.4 245 40.4C256 39 270 42.4 278 49C288 50.4 296 56 296 62C297 67 294 71 287 72C200 73.4 110 73.6 28 72Z"/>
+  <!-- Underside band with an uneven top edge, it rises on the shaded right end -->
+  <path class="nuage-3-under" d="M28 72C23 70.6 23.4 67.4 28 66C50 66.4 68 63.4 90 64.2C112 65 130 61.6 154 62.4C178 63.2 196 59.6 220 60.6C244 61.6 258 58.6 270 55C278 52.6 284 51.4 288 52C293 54.6 296 58 296 62C297 67 294 71 287 72C200 73.4 110 73.6 28 72Z"/>
+  <!-- Small detached strip at the left end -->
+  <path class="nuage-3-body" d="M4 74C3 71.6 6 69.6 12 69.4C20 66.4 32 66 40 67.6C48 67 56 68.4 58 71C59 73.6 55 75 48 75.2C34 75.8 16 75.8 4 74Z"/>
+  <path class="nuage-3-under" d="M4.6 72.6C18 72.2 34 73.4 50 72.2C54.4 71.9 57.6 72 58.4 72.4C58 74.4 54.6 75 48 75.2C34 75.8 16 75.8 4 74C4 73.4 4.2 73 4.6 72.6Z"/>
+</svg>

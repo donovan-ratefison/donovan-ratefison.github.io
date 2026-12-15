@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 34" width="80" height="34" class="asset" data-asset="herbes" role="img" aria-hidden="true">
+  <style>
+    .herbes-shadow { fill: var(--shade, #2a1a10); opacity: .22; }
+    .herbes-back { fill: var(--leaf-dk, #3f4a26); }
+    .herbes-front { fill: var(--leaf, #5f6b3a); }
+    .herbes-back, .herbes-front { transform-box: fill-box; transform-origin: 50% 100%; }
+
+    /* Idle: the tuft sways from its base, front and back out of step. */
+    @media (prefers-reduced-motion: no-preference) {
+      .herbes-back { animation: herbes-sway 6s ease-in-out infinite; }
+      .herbes-front { animation: herbes-sway 6s ease-in-out -2s infinite; }
+    }
+    @keyframes herbes-sway {
+      0%, 100% { transform: rotate(-2deg); }
+      50% { transform: rotate(3deg); }
+    }
+  </style>
+  <!-- Flat shadow at the foot of the tuft -->
+  <g class="herbes-ground">
+    <path class="herbes-shadow" d="M34 32.5Q50 29.5 62 30.5Q58 33.5 34 33.5Z"/>
+  </g>
+  <!-- Grass blades, back tone and front tone -->
+  <g class="herbes-tuft">
+    <path class="herbes-back" d="M32.6 32Q31.5 13.3 22 13Q33 14.3 35.4 32ZM36.5 32Q36.5 8.2 33 5.2Q38.1 9.2 39.5 32ZM41.5 32Q43.3 9.1 50 6.8Q44.9 10.1 44.5 32ZM45.7 32Q48.5 15 61 15.5Q49.9 16 48.3 32ZM29.8 32Q28.1 19.2 16 20.8Q29.5 20.2 32.2 32ZM39.9 32Q40.6 16.7 42 14.2Q41.8 17.7 42.1 32Z"/>
+    <path class="herbes-front" d="M34.4 32Q33.7 16.7 26 16.5Q35.5 17.7 37.6 32ZM38.4 32Q39.7 10.8 43 7.8Q41.4 11.8 41.6 32ZM40.5 32Q40.4 5.7 36 2.5Q42 6.7 43.5 32ZM43.4 32Q45.9 13.3 56 12.8Q47.6 14.3 46.6 32ZM36.7 32Q35.1 21.8 23 23.8Q36.5 22.8 39.3 32ZM47.7 32Q50.6 20.1 64 21.8Q52 21.1 50.3 32ZM42.8 32Q43.1 19.2 42 17.5Q44.4 20.2 45.2 32Z"/>
+  </g>
+</svg>

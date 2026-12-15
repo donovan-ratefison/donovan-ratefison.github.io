@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 120" width="240" height="120" class="asset" data-asset="ravintsara" role="img" aria-hidden="true">
+  <style>
+    .ravintsara-shadow { fill: var(--shade, #2a1a10); opacity: .22; }
+    .ravintsara-brick { fill: var(--brick, #a54a2c); }
+    .ravintsara-brick-dk { fill: var(--brick-dk, #76321e); }
+    .ravintsara-brick-lt { fill: var(--brick-lt, #c56a45); }
+    .ravintsara-soil { fill: var(--laterite-dk, #8a3b1d); }
+    .ravintsara-soil-lt { fill: var(--laterite, #b4532a); }
+    .ravintsara-soil-hi { fill: var(--laterite-lt, #cf7a4c); }
+    .ravintsara-stem { fill: var(--wood, #6b4a2f); }
+    .ravintsara-leaf { fill: var(--leaf, #5f6b3a); }
+    .ravintsara-leaf-dk { fill: var(--leaf-dk, #3f4a26); }
+    .ravintsara-leaf-lt { fill: var(--leaf-lt, #8a9255); }
+    .ravintsara-bamboo { fill: var(--raffia, #d9c08a); }
+    .ravintsara-bamboo-dk { fill: var(--raffia-dk, #a98a52); }
+    .ravintsara-joint { fill: none; stroke: var(--brick-dk, #76321e); stroke-width: .8; stroke-linecap: round; }
+    .ravintsara-tie { fill: none; stroke: var(--raffia-lt, #ecdcae); stroke-width: .9; stroke-linecap: round; }
+    .ravintsara-node { fill: none; stroke: var(--raffia-dk, #a98a52); stroke-width: .7; stroke-linecap: round; }
+
+    /* On: new leaves unfold at the twig tips, one after the other. */
+    .ravintsara-new { transform-box: fill-box; transform-origin: 50% 100%; transform: scale(0); }
+    .asset.is-on .ravintsara-new { transform: scale(.85); }
+    .ravintsara-shrub { transform-box: fill-box; transform-origin: 50% 100%; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .ravintsara-new { transition: transform .4s ease-in; }
+      .asset.is-on .ravintsara-new { transition: transform .7s cubic-bezier(.3, 1.5, .55, 1); }
+      .asset.is-on .ravintsara-n2 { transition-delay: .25s; }
+      .asset.is-on .ravintsara-n3 { transition-delay: .5s; }
+      .asset.is-on .ravintsara-n4 { transition-delay: .75s; }
+      /* Idle: each shrub moves a little in the breeze */
+      .ravintsara-shrub { animation: ravintsara-breeze 8s ease-in-out infinite; }
+      .ravintsara-s2 { animation-delay: -2.6s; }
+      .ravintsara-s3 { animation-delay: -5.2s; }
+      @keyframes ravintsara-breeze {
+        0%, 100% { transform: rotate(0); }
+        35% { transform: rotate(1.6deg); }
+        70% { transform: rotate(-1deg); }
+      }
+    }
+  </style>
+
+  <defs>
+    <!-- Leaf halves split on the midrib: the lit half is lighter -->
+    <g id="ravintsara-la"><path class="ravintsara-leaf-lt" d="M0 0C-2.6-1-4.4-5-3.6-8.2-2.8-10.4-1-11.6 0-12.8z"/><path class="ravintsara-leaf" d="M0 0C2.6-1 4.4-5 3.6-8.2 2.8-10.4 1-11.6 0-12.8z"/></g>
+    <g id="ravintsara-lb"><path class="ravintsara-leaf" d="M0 0C-2.6-1-4.4-5-3.6-8.2-2.8-10.4-1-11.6 0-12.8z"/><path class="ravintsara-leaf-dk" d="M0 0C2.6-1 4.4-5 3.6-8.2 2.8-10.4 1-11.6 0-12.8z"/></g>
+    <g id="ravintsara-ly"><path class="ravintsara-leaf-lt" d="M0 0C-2.6-1-4.4-5-3.6-8.2-2.8-10.4-1-11.6 0-12.8z"/><path class="ravintsara-leaf-lt" d="M0 0C2.6-1 4.4-5 3.6-8.2 2.8-10.4 1-11.6 0-12.8z"/><path class="ravintsara-leaf" d="M0-.4C1.6-1.4 2.6-4.4 2.2-7.6 1.6-10 .6-11.4 0-12.6z"/></g>
+  </defs>
+
+  <!-- Flat shadow of the bed, to the right -->
+  <path class="ravintsara-shadow" d="M12 107.6c72 1 146 1 219.4-.2l7-3.8-1.6-16.4-6.4.4.4 20c-73 1.6-146 1.6-218.8.6z"/>
+
+  <!-- Raised bed: back border, soil, side borders -->
+  <g class="ravintsara-bed">
+    <path class="ravintsara-brick-lt" d="M15.4 54.8c69.6-1.2 139.4-1.2 209.4-.2l.6 4.2c-70-.8-140-.8-210.6.2z"/>
+    <path class="ravintsara-brick-dk" d="M15 59c70.6-1 140.6-1 210.4-.2l.4 3.6c-70.4-.6-140.4-.6-211 .2z"/>
+    <path class="ravintsara-soil" d="M14.6 61.6c70.8-.8 141-.8 211.4 0l4.4 28c-74.4.8-148.8.8-220.6 0z"/>
+    <path class="ravintsara-soil-lt" d="M14.4 62.6c18-.6 36-.4 52 .2-6 4-24 6.4-50.8 8z"/>
+    <path class="ravintsara-soil-lt" d="M40 80.6c22-3.6 46-4.4 68-2.6-14 3.6-40 5.4-68 2.6zM132 71.8c16-2 34-2.6 50-1.4-10 2.6-30 3.4-50 1.4zM160 86c18-2 36-2.4 54-1.2-12 2.4-34 3-54 1.2z"/>
+    <ellipse class="ravintsara-soil-hi" cx="96" cy="84.6" rx="2.2" ry=".9"/>
+    <ellipse class="ravintsara-soil-hi" cx="152" cy="80" rx="1.8" ry=".7"/>
+    <ellipse class="ravintsara-soil-hi" cx="206" cy="70.4" rx="2" ry=".8"/>
+    <ellipse class="ravintsara-soil-lt" cx="74" cy="68.2" rx="2.4" ry="1"/>
+    <path class="ravintsara-shadow" d="M14.6 61.6l5.6.1-3.8 28-6.6-.1z"/>
+    <path class="ravintsara-brick-lt" d="M15.4 54.8l4.6-.1-3.6 32.8-6.8.4z"/>
+    <path class="ravintsara-brick" d="M224.8 54.6l-4.6.1 3.2 33 7.4.2z"/>
+  </g>
+
+  <!-- Shrub 1 -->
+  <g class="ravintsara-shrub ravintsara-s1">
+    <path class="ravintsara-stem" d="M59.3 76.9L58.1 62.9L56.8 50.8L52.6 38.8L49.3 26.9L48.7 27.1L51.4 39.2L55.2 51.2L55.9 63.1L56.7 77.1z"/>
+    <path class="ravintsara-stem" d="M57.6 61.5L66.5 51.3L72.3 39.2L71.7 38.8L65.5 50.7L56.4 60.5z"/>
+    <path class="ravintsara-stem" d="M56.3 50.4L46.3 44.6L38.2 38.7L37.8 39.3L45.7 45.4L55.7 51.6z"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(57.5 70.1) rotate(53.2) scale(0.8)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(56.8 60.3) rotate(-50.3) scale(0.9)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(56.4 56.1) rotate(48.5) scale(0.8)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(56 51.3) rotate(50) scale(0.9)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(55.2 48.7) rotate(-80.7) scale(0.8)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(54.3 45.8) rotate(47.3) scale(0.8)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(52.5 40.4) rotate(-79.3) scale(0.9)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(52.1 39.4) rotate(33.8) scale(0.9)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(51.4 36.6) rotate(-56.4) scale(0.7)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(50.5 33) rotate(44) scale(0.8)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(49.6 29.5) rotate(-63.3) scale(0.8)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(49 27.2) rotate(45.8) scale(0.9)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(60.1 57.5) rotate(-17.5) scale(0.7)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(62.3 55.1) rotate(108.9) scale(0.8)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(63.9 53.3) rotate(-22.6) scale(0.8)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(69.6 43.8) rotate(67.4) scale(0.9)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(70.5 41.9) rotate(-20.8) scale(0.9)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(71 40.9) rotate(84.2) scale(0.7)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(53.6 49.6) rotate(-125.2) scale(0.9)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(50 47.4) rotate(-11.1) scale(0.7)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(48.6 46.6) rotate(-103.4) scale(0.8)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(47.4 45.9) rotate(-19.7) scale(0.9)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(43.3 42.9) rotate(-119.8) scale(0.8)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(41.9 41.9) rotate(5.5) scale(0.8)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(39.3 40) rotate(-121.2) scale(0.8)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(38.4 39.3) rotate(-7.5) scale(0.8)"/>
+    <g transform="translate(49 27) rotate(-36)"><use class="ravintsara-new ravintsara-n1" xlink:href="#ravintsara-ly" /></g>
+    <g transform="translate(49 27) rotate(4)"><use class="ravintsara-new ravintsara-n2" xlink:href="#ravintsara-ly" /></g>
+    <g transform="translate(72 39) rotate(4.6)"><use class="ravintsara-new ravintsara-n3" xlink:href="#ravintsara-ly" /></g>
+    <g transform="translate(72 39) rotate(44.6)"><use class="ravintsara-new ravintsara-n4" xlink:href="#ravintsara-ly" /></g>
+    <g transform="translate(38 39) rotate(-75.1)"><use class="ravintsara-new ravintsara-n1" xlink:href="#ravintsara-ly" /></g>
+    <g transform="translate(38 39) rotate(-35.1)"><use class="ravintsara-new ravintsara-n2" xlink:href="#ravintsara-ly" /></g>
+  </g>
+  <!-- Shrub 2 -->
+  <g class="ravintsara-shrub ravintsara-s2">
+    <path class="ravintsara-stem" d="M123.5 72.1L124.2 56L122.9 40L124.6 27L123.3 15L122.7 15L123.4 27L121.1 40L121.8 56L120.5 71.9z"/>
+    <path class="ravintsara-stem" d="M123.6 53.3L112.5 43.6L104.3 29.8L103.7 30.2L111.5 44.4L122.4 54.7z"/>
+    <path class="ravintsara-stem" d="M122.4 42.7L134.4 34.4L142.3 22.2L141.7 21.8L133.6 33.6L121.6 41.3z"/>
+    <path class="ravintsara-stem" d="M123.3 25.6L114.2 17.7L113.8 18.3L122.7 26.4z"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(122.5 64.8) rotate(64.1) scale(0.7)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(122.9 58.2) rotate(62.1) scale(0.8)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(122.7 51.8) rotate(-47.7) scale(0.9)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(123.2 32.4) rotate(58.9) scale(0.7)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(123.7 29.1) rotate(66.6) scale(0.8)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(123.8 24.1) rotate(-64.9) scale(0.8)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(123.4 20) rotate(51.8) scale(0.7)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(123.1 16) rotate(39.4) scale(0.9)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(119.7 51) rotate(-113.9) scale(0.7)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(116.6 48.2) rotate(-5.4) scale(0.9)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(112.6 44.5) rotate(20.7) scale(0.9)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(110.3 41) rotate(-72.5) scale(0.8)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(108.5 37.8) rotate(37.2) scale(0.8)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(105.9 33.3) rotate(-75.5) scale(0.7)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(105 31.7) rotate(21.8) scale(0.8)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(126 39.3) rotate(12.7) scale(0.8)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(132.7 34.8) rotate(11.9) scale(0.9)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(132 35.3) rotate(118.8) scale(0.8)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(137.8 28.4) rotate(84.8) scale(0.8)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(140.6 24) rotate(-13.5) scale(0.7)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(118.6 22.1) rotate(15.5) scale(0.8)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(114.9 18.8) rotate(-88.4) scale(0.7)"/>
+    <g transform="translate(123 15) rotate(-26.8)"><use class="ravintsara-new ravintsara-n1" xlink:href="#ravintsara-ly" /></g>
+    <g transform="translate(123 15) rotate(13.2)"><use class="ravintsara-new ravintsara-n2" xlink:href="#ravintsara-ly" /></g>
+    <g transform="translate(104 30) rotate(-51.7)"><use class="ravintsara-new ravintsara-n3" xlink:href="#ravintsara-ly" /></g>
+    <g transform="translate(104 30) rotate(-11.7)"><use class="ravintsara-new ravintsara-n4" xlink:href="#ravintsara-ly" /></g>
+    <g transform="translate(142 22) rotate(11.7)"><use class="ravintsara-new ravintsara-n1" xlink:href="#ravintsara-ly" /></g>
+    <g transform="translate(142 22) rotate(51.7)"><use class="ravintsara-new ravintsara-n2" xlink:href="#ravintsara-ly" /></g>
+    <g transform="translate(114 18) rotate(-70.4)"><use class="ravintsara-new ravintsara-n3" xlink:href="#ravintsara-ly" /></g>
+    <g transform="translate(114 18) rotate(-30.4)"><use class="ravintsara-new ravintsara-n4" xlink:href="#ravintsara-ly" /></g>
+  </g>
+  <!-- Shrub 3 -->
+  <g class="ravintsara-shrub ravintsara-s3">
+    <path class="ravintsara-stem" d="M185.2 79.1L186 67.2L188.8 55.1L190.6 41L189.3 31L188.7 31L189.4 41L187.2 54.9L184 66.8L182.8 78.9z"/>
+    <path class="ravintsara-stem" d="M186.5 64.5L176.4 54.7L170.3 46.8L169.7 47.2L175.6 55.3L185.5 65.5z"/>
+    <path class="ravintsara-stem" d="M188.3 53.6L198.3 47.4L204.3 39.2L203.7 38.8L197.7 46.6L187.7 52.4z"/>
+    <use xlink:href="#ravintsara-la" transform="translate(184.3 75.3) rotate(-58.7) scale(0.9)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(184.6 72) rotate(43.7) scale(0.8)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(184.8 68.9) rotate(-62.1) scale(0.7)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(184.9 68.5) rotate(60.2) scale(0.8)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(187.9 55.5) rotate(57.1) scale(0.9)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(188.9 48.7) rotate(46.2) scale(0.9)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(189.7 37.7) rotate(-53) scale(0.9)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(189.5 35.5) rotate(38.8) scale(0.9)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(189.1 32.1) rotate(-72.3) scale(0.8)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(189.1 32.4) rotate(37) scale(0.7)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(183.2 62.2) rotate(-83.1) scale(0.8)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(181.2 60.2) rotate(19.2) scale(0.8)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(177.9 56.9) rotate(-105.5) scale(0.7)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(177.7 56.7) rotate(17) scale(0.9)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(173 51.1) rotate(19.6) scale(0.7)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(190.1 51.7) rotate(-3.1) scale(0.9)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(192.9 50.1) rotate(108.4) scale(0.8)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(195.5 48.5) rotate(-2.9) scale(0.9)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(196.4 48) rotate(127.3) scale(0.7)"/>
+    <use xlink:href="#ravintsara-la" transform="translate(199.7 44.7) rotate(-30.5) scale(0.8)"/>
+    <use xlink:href="#ravintsara-lb" transform="translate(201.1 42.8) rotate(84.9) scale(0.8)"/>
+    <g transform="translate(189 31) rotate(-27.7)"><use class="ravintsara-new ravintsara-n1" xlink:href="#ravintsara-ly" /></g>
+    <g transform="translate(189 31) rotate(12.3)"><use class="ravintsara-new ravintsara-n2" xlink:href="#ravintsara-ly" /></g>
+    <g transform="translate(170 47) rotate(-58.9)"><use class="ravintsara-new ravintsara-n3" xlink:href="#ravintsara-ly" /></g>
+    <g transform="translate(170 47) rotate(-18.9)"><use class="ravintsara-new ravintsara-n4" xlink:href="#ravintsara-ly" /></g>
+    <g transform="translate(204 39) rotate(14.9)"><use class="ravintsara-new ravintsara-n1" xlink:href="#ravintsara-ly" /></g>
+    <g transform="translate(204 39) rotate(54.9)"><use class="ravintsara-new ravintsara-n2" xlink:href="#ravintsara-ly" /></g>
+  </g>
+
+  <!-- Small bamboo tag pushed into the soil, tied with raffia -->
+  <g class="ravintsara-tag">
+    <path class="ravintsara-bamboo" d="M26.4 86l-.4-19.6 4.2-2.4.2 22.2z"/>
+    <path class="ravintsara-bamboo-dk" d="M28.6 86.1l-.2-20.8 1.8-1.3.2 22.2z"/>
+    <path class="ravintsara-node" d="M26.1 76.2c1.2.4 2.8.4 4.2-.1"/>
+    <path class="ravintsara-tie" d="M26.2 70.2c1.4.6 3 .5 4.2-.2M28.4 70.4l1.6 3.6"/>
+  </g>
+
+  <!-- Front border: top edge and two courses of bricks -->
+  <g class="ravintsara-front">
+    <path class="ravintsara-brick-lt" d="M9.8 87.4c73.6-.8 147.4-.8 220.8 0l.4 4.6c-74 .6-147.8.6-221.6 0z"/>
+    <path class="ravintsara-brick" d="M9.4 92c73.8.6 147.6.6 221.6 0l.2 16.2c-74 .8-148 .8-222 0z"/>
+    <path class="ravintsara-brick-dk" d="M9.4 92c1.4.1 2.8.1 4.4 0l-.4 16.2-4-.1zM222 92.1c3 0 6-.1 9-.1l.2 16.2c-3 .1-6 .1-9.2.1z"/>
+    <path class="ravintsara-joint" d="M10 100.2c40 .5 80 .6 120 .4M136 100.6c32 0 62-.2 94.6-.6"/>
+    <path class="ravintsara-joint" d="M30.6 92.2l.2 8M56 92.3v8.1M79.4 92.4l.3 8.2M105 92.4l-.2 8.2M128.6 92.4v8.2M151.8 92.4l.3 8.1M178 92.3v8.2M201.4 92.2l.2 8.1M19 100.4v7.8M44.4 100.5l-.2 8M67.6 100.6v8M93 100.6l.2 8M116.2 100.6v8M141.8 100.6l-.2 8M164.8 100.6v8M190.6 100.4l.2 8M213.6 100.3v8"/>
+    <path class="ravintsara-brick-lt" d="M56.2 92.6l6-.1-.2 1.6-5.8.2zM129.4 101l7.6-.1-.2 1.4-7.4.2zM178.4 92.6l5.4-.1-.2 1.4-5.2.2z"/>
+    <path class="ravintsara-brick-dk" d="M98.4 92.4c1.6.8 3.4 1 5.4.6l-.2 2c-2.2.2-4.2-.6-5.2-2.6z"/>
+  </g>
+</svg>

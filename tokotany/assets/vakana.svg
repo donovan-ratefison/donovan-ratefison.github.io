@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 170" width="70" height="170" class="asset" data-asset="vakana" role="img" aria-hidden="true">
+  <style>
+    .vakana-cord { fill: none; stroke: var(--raffia-dk, #a98a52); stroke-width: 1.1; stroke-linecap: round; }
+    .vakana-tie { fill: none; stroke: var(--raffia-dk, #a98a52); stroke-width: 2.2; stroke-linecap: round; }
+    .vakana-fibre { fill: none; stroke: var(--raffia-dk, #a98a52); stroke-width: .8; stroke-linecap: round; }
+    .vakana-fibre-lt { fill: none; stroke: var(--raffia, #d9c08a); stroke-width: .7; stroke-linecap: round; }
+    .vakana-knot { fill: var(--raffia-dk, #a98a52); }
+    .vakana-ochre { fill: var(--ochre, #c8902e); }
+    .vakana-ochre-lt { fill: var(--ochre-lt, #e2b55a); }
+    .vakana-indigo { fill: var(--indigo, #33415c); }
+    .vakana-indigo-lt { fill: var(--indigo-lt, #56688a); }
+    .vakana-brick { fill: var(--brick, #a54a2c); }
+    .vakana-brick-lt { fill: var(--brick-lt, #c56a45); }
+    .vakana-lime { fill: var(--lime, #ece3d0); }
+    .vakana-lime-dk { fill: var(--lime-dk, #cfc3aa); }
+    .vakana-leaf { fill: var(--leaf-lt, #8a9255); }
+    .vakana-dim { fill: var(--shade, #2a1a10); opacity: .26; }
+
+    /* New beads wait at the top, hidden, until is-on */
+    .vakana-new { opacity: 0; transform-box: fill-box; transform-origin: 50% 50%; }
+      .vakana-n1 { transform: translateY(-44px); }
+      .vakana-n2 { transform: translateY(-36px); }
+      .vakana-n3 { transform: translateY(-27px); }
+      .vakana-n4 { transform: translateY(-17px); }
+      .vakana-n5 { transform: translateY(-9px); }
+    .asset.is-on .vakana-new { opacity: 1; transform: none; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .vakana-new { transition: transform .4s ease-in, opacity .3s ease-in; }
+      .asset.is-on .vakana-new { transition: transform .55s cubic-bezier(.55, .05, .6, 1.25), opacity .12s linear; }
+        .asset.is-on .vakana-n1 { transition-delay: 0.0s; }
+        .asset.is-on .vakana-n2 { transition-delay: 0.3s; }
+        .asset.is-on .vakana-n3 { transition-delay: 0.6s; }
+        .asset.is-on .vakana-n4 { transition-delay: 0.9s; }
+        .asset.is-on .vakana-n5 { transition-delay: 1.2s; }
+      .vakana-swing { transform-box: fill-box; transform-origin: 50% 0; animation: vakana-swing 5s ease-in-out infinite; }
+      @keyframes vakana-swing {
+        0%, 100% { transform: rotate(-2deg); }
+        50% { transform: rotate(2deg); }
+      }
+    }
+  </style>
+  <!-- Whole string: swings from the tie at the top -->
+  <g class="vakana-swing">
+    <!-- Tie around the branch, with a loose end -->
+    <g class="vakana-top">
+      <path class="vakana-tie" d="M30.6,1.6C33,.6 37.2,.6 39.4,1.8"/>
+      <path class="vakana-tie" d="M30.8,4.4C33.2,3.4 37,3.6 39.2,4.6"/>
+      <path class="vakana-fibre" d="M36.4,6.8C37.6,9 37.4,11 38.4,13.2"/>
+      <ellipse class="vakana-knot" cx="35" cy="7" rx="2.2" ry="1.8"/>
+    </g>
+    <!-- Cord -->
+    <path class="vakana-cord" d="M35,7.6C35.4,40 34.6,92 35,149"/>
+    <!-- Bottom knot and tassel -->
+    <g class="vakana-tassel">
+      <path class="vakana-fibre" d="M34.6,150.4C33.4,155 31.6,160 29.6,165.6"/>
+      <path class="vakana-fibre-lt" d="M34.8,150.6C34.2,156 33.4,161 33.2,167.2"/>
+      <path class="vakana-fibre" d="M35.2,150.6C35.6,156 35.4,162 36,168"/>
+      <path class="vakana-fibre-lt" d="M35.4,150.4C36.6,155.6 37.6,160.6 38.4,166.4"/>
+      <path class="vakana-fibre" d="M35.6,150.2C37.6,154.6 39.2,159 40.6,164.4"/>
+      <ellipse class="vakana-knot" cx="35" cy="149.6" rx="2.4" ry="2"/>
+    </g>
+    <!-- Beads already on the string, bottom to top -->
+    <g class="vakana-beads">
+      <path class="vakana-brick" d="M41.0,143.2C41.0,145.6 38.5,147.6 35.4,147.6C32.3,147.6 29.9,145.6 29.9,143.2C29.9,140.7 32.3,138.6 35.4,138.6C38.5,138.6 41.0,140.7 41.0,143.2Z"/>
+      <path class="vakana-dim" d="M35.4,138.8C41.0,138.8 41.0,141.0 41.0,143.2C41.0,145.8 38.8,147.6 35.4,147.6C37.9,145.4 38.2,141.0 35.4,138.8Z"/>
+      <path class="vakana-brick-lt" d="M34.6,139.1C32.1,139.4 30.3,141.2 30.4,143.4C31.5,141.8 32.6,140.4 34.6,139.1Z"/>
+      <path class="vakana-ochre" d="M40.9,135.7C40.9,137.1 38.5,138.2 35.3,138.2C32.1,138.2 29.3,137.1 29.3,135.7C29.3,134.3 32.1,133.3 35.3,133.3C38.5,133.3 40.9,134.3 40.9,135.7Z"/>
+      <path class="vakana-dim" d="M35.3,133.1C41.1,133.1 41.1,134.4 41.1,135.7C41.1,137.2 38.8,138.3 35.3,138.3C37.9,137.0 38.2,134.4 35.3,133.1Z"/>
+      <path class="vakana-ochre-lt" d="M34.4,133.4C31.8,133.5 30.0,134.6 30.1,135.8C31.2,134.9 32.4,134.1 34.4,133.4Z"/>
+      <path class="vakana-indigo" d="M41.4,128.4C41.4,130.8 38.6,132.7 35.5,132.7C32.3,132.7 29.8,130.8 29.8,128.4C29.8,126.1 32.3,124.1 35.5,124.1C38.6,124.1 41.4,126.1 41.4,128.4Z"/>
+      <path class="vakana-dim" d="M35.5,124.2C41.2,124.2 41.2,126.3 41.2,128.4C41.2,131.0 38.9,132.6 35.5,132.6C38.1,130.5 38.3,126.3 35.5,124.2Z"/>
+      <path class="vakana-indigo-lt" d="M34.6,124.6C32.1,124.8 30.2,126.5 30.3,128.6C31.5,127.2 32.6,125.8 34.6,124.6Z"/>
+      <path class="vakana-lime" d="M37.9,120.7C37.9,122.4 36.5,123.6 34.6,123.6C32.6,123.6 30.8,122.4 30.8,120.7C30.8,119.0 32.6,117.7 34.6,117.7C36.5,117.7 37.9,119.0 37.9,120.7Z"/>
+      <path class="vakana-lime-dk" d="M33.7,117.7C38.0,117.7 38.1,119.2 38.1,120.7C38.1,122.5 36.3,123.7 33.7,123.7C35.7,122.2 35.9,119.2 33.7,117.7Z"/>
+      <path class="vakana-ochre" d="M33.7,106.9L36.4,107.1Q38.6,106.9 38.6,109.1L38.4,115.0Q38.6,117.2 36.4,117.2L33.7,117.0Q31.5,117.2 31.5,115.0L31.7,109.1Q31.5,106.9 33.7,106.9Z"/>
+      <path class="vakana-dim" d="M35.0,106.9C38.6,106.9 38.6,109.5 38.6,112.1C38.6,115.1 37.2,117.2 35.0,117.2C36.6,114.6 36.8,109.5 35.0,106.9Z"/>
+      <path class="vakana-ochre-lt" d="M34.5,107.3C32.9,107.7 31.7,109.7 31.8,112.3C32.5,110.5 33.2,108.9 34.5,107.3Z"/>
+      <path class="vakana-leaf" d="M40.8,102.0C40.8,104.4 38.3,106.3 35.2,106.3C32.0,106.3 29.7,104.4 29.7,102.0C29.7,99.6 32.0,97.8 35.2,97.8C38.3,97.8 40.8,99.6 40.8,102.0Z"/>
+      <path class="vakana-dim" d="M35.2,97.6C40.8,97.6 40.8,99.8 40.8,102.0C40.8,104.7 38.6,106.4 35.2,106.4C37.7,104.2 38.0,99.8 35.2,97.6Z"/>
+      <path class="vakana-indigo" d="M40.7,94.5C40.7,96.0 38.1,97.0 34.8,97.0C31.5,97.0 28.6,96.0 28.6,94.5C28.6,93.1 31.5,92.1 34.8,92.1C38.1,92.1 40.7,93.1 40.7,94.5Z"/>
+      <path class="vakana-dim" d="M34.8,92.0C40.8,92.0 40.8,93.2 40.8,94.5C40.8,96.1 38.4,97.1 34.8,97.1C37.5,95.8 37.8,93.2 34.8,92.0Z"/>
+      <path class="vakana-indigo-lt" d="M33.9,92.2C31.2,92.3 29.3,93.4 29.4,94.7C30.6,93.8 31.8,92.9 33.9,92.2Z"/>
+      <path class="vakana-brick" d="M38.9,88.3C38.9,90.0 37.0,91.6 34.9,91.6C32.8,91.6 30.9,90.0 30.9,88.3C30.9,86.6 32.8,85.1 34.9,85.1C37.0,85.1 38.9,86.6 38.9,88.3Z"/>
+      <path class="vakana-dim" d="M34.9,85.2C38.6,85.2 38.6,86.7 38.6,88.3C38.6,90.2 37.1,91.5 34.9,91.5C36.6,89.9 36.8,86.7 34.9,85.2Z"/>
+      <path class="vakana-brick-lt" d="M34.3,85.4C32.6,85.6 31.4,86.9 31.5,88.5C32.3,87.4 33.0,86.4 34.3,85.4Z"/>
+      <path class="vakana-lime" d="M41.3,80.3C41.3,82.7 38.7,84.5 35.5,84.5C32.3,84.5 29.7,82.7 29.7,80.3C29.7,77.9 32.3,76.0 35.5,76.0C38.7,76.0 41.3,77.9 41.3,80.3Z"/>
+      <path class="vakana-lime-dk" d="M34.0,75.9C41.3,75.9 41.3,78.1 41.3,80.3C41.3,82.9 38.4,84.7 34.0,84.7C37.3,82.5 37.7,78.1 34.0,75.9Z"/>
+      <path class="vakana-ochre" d="M40.5,71.2C40.5,73.5 37.8,75.5 34.8,75.5C31.8,75.5 29.2,73.5 29.2,71.2C29.2,68.8 31.8,66.8 34.8,66.8C37.8,66.8 40.5,68.8 40.5,71.2Z"/>
+      <path class="vakana-dim" d="M34.8,66.9C40.3,66.9 40.3,69.0 40.3,71.2C40.3,73.7 38.1,75.4 34.8,75.4C37.3,73.3 37.6,69.0 34.8,66.9Z"/>
+      <path class="vakana-ochre-lt" d="M34.0,67.3C31.6,67.6 29.8,69.3 29.9,71.4C31.0,69.9 32.1,68.5 34.0,67.3Z"/>
+      <path class="vakana-indigo" d="M34.1,56.8L36.5,57.0Q38.7,56.8 38.7,59.0L38.5,64.2Q38.7,66.4 36.5,66.4L34.1,66.2Q31.9,66.4 31.9,64.2L32.1,59.0Q31.9,56.8 34.1,56.8Z"/>
+      <path class="vakana-dim" d="M35.3,56.8C38.6,56.8 38.7,59.2 38.7,61.6C38.7,64.5 37.3,66.4 35.3,66.4C36.8,64.0 37.0,59.2 35.3,56.8Z"/>
+      <path class="vakana-indigo-lt" d="M34.8,57.2C33.3,57.5 32.2,59.4 32.3,61.8C32.9,60.2 33.6,58.6 34.8,57.2Z"/>
+    </g>
+    <!-- Five more beads: they drop along the cord on is-on and settle on the stack -->
+    <g class="vakana-drop">
+      <g class="vakana-new vakana-n1">
+        <path class="vakana-leaf" d="M40.4,53.8C40.4,55.2 38.0,56.4 34.9,56.4C31.9,56.4 29.2,55.2 29.2,53.8C29.2,52.4 31.9,51.3 34.9,51.3C38.0,51.3 40.4,52.4 40.4,53.8Z"/>
+        <path class="vakana-dim" d="M34.9,51.2C40.5,51.2 40.6,52.5 40.6,53.8C40.6,55.3 38.3,56.3 34.9,56.3C37.5,55.0 37.8,52.5 34.9,51.2Z"/>
+      </g>
+      <g class="vakana-new vakana-n2">
+        <path class="vakana-ochre" d="M40.0,46.4C40.0,48.8 37.7,50.9 34.7,50.9C31.7,50.9 29.5,48.8 29.5,46.4C29.5,44.0 31.7,41.9 34.7,41.9C37.7,41.9 40.0,44.0 40.0,46.4Z"/>
+        <path class="vakana-dim" d="M34.7,42.0C40.0,42.0 40.1,44.2 40.1,46.4C40.1,49.0 37.9,50.7 34.7,50.7C37.1,48.5 37.4,44.2 34.7,42.0Z"/>
+        <path class="vakana-ochre-lt" d="M33.9,42.3C31.5,42.7 29.8,44.4 29.9,46.6C31.0,45.1 32.0,43.7 33.9,42.3Z"/>
+      </g>
+      <g class="vakana-new vakana-n3">
+        <path class="vakana-brick" d="M33.3,31.7L36.5,31.9Q38.7,31.7 38.7,33.9L38.5,39.3Q38.7,41.5 36.5,41.5L33.3,41.3Q31.1,41.5 31.1,39.3L31.3,33.9Q31.1,31.7 33.3,31.7Z"/>
+        <path class="vakana-dim" d="M34.9,31.7C38.7,31.7 38.7,34.2 38.7,36.6C38.7,39.5 37.2,41.5 34.9,41.5C36.6,39.1 36.8,34.2 34.9,31.7Z"/>
+        <path class="vakana-brick-lt" d="M34.3,32.1C32.6,32.5 31.4,34.4 31.4,36.9C32.2,35.1 33.0,33.6 34.3,32.1Z"/>
+      </g>
+      <g class="vakana-new vakana-n4">
+        <path class="vakana-lime" d="M40.7,26.8C40.7,29.2 37.8,31.1 34.6,31.1C31.4,31.1 28.7,29.2 28.7,26.8C28.7,24.3 31.4,22.4 34.6,22.4C37.8,22.4 40.7,24.3 40.7,26.8Z"/>
+        <path class="vakana-lime-dk" d="M33.1,22.3C40.4,22.3 40.4,24.5 40.4,26.8C40.4,29.4 37.5,31.2 33.1,31.2C36.4,29.0 36.8,24.5 33.1,22.3Z"/>
+      </g>
+      <g class="vakana-new vakana-n5">
+        <path class="vakana-indigo" d="M38.1,18.9C38.1,20.5 36.6,21.8 34.6,21.8C32.5,21.8 30.7,20.5 30.7,18.9C30.7,17.3 32.5,16.0 34.6,16.0C36.6,16.0 38.1,17.3 38.1,18.9Z"/>
+        <path class="vakana-dim" d="M34.6,16.0C38.2,16.0 38.3,17.4 38.3,18.9C38.3,20.6 36.8,21.8 34.6,21.8C36.2,20.4 36.4,17.4 34.6,16.0Z"/>
+        <path class="vakana-indigo-lt" d="M34.0,16.2C32.4,16.4 31.2,17.6 31.2,19.0C32.0,18.0 32.7,17.1 34.0,16.2Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

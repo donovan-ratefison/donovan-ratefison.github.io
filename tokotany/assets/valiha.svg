@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 110" width="60" height="110" class="asset" data-asset="valiha" role="img" aria-hidden="true">
+  <style>
+    .valiha-shadow { fill: var(--shade, #2a1a10); opacity: .22; }
+    .valiha-tube { fill: var(--raffia-dk, #a98a52); }
+    .valiha-tube-dk { fill: var(--wood-lt, #93704c); }
+    .valiha-tube-lt { fill: var(--raffia, #d9c08a); }
+    .valiha-cut { fill: var(--raffia-lt, #ecdcae); }
+    .valiha-node { fill: var(--wood, #6b4a2f); }
+    .valiha-bridge { fill: var(--wood-dk, #46301d); }
+    .valiha-tie { fill: none; stroke: var(--wood-dk, #46301d); stroke-width: .6; stroke-linecap: round; }
+    .valiha-string { fill: none; stroke: var(--raffia-lt, #ecdcae); stroke-width: .3; stroke-linecap: round; }
+    .valiha-string-dk { opacity: .55; }
+
+    /* The tube rocks around its foot. The strings vibrate across the tube. */
+    .valiha-rock { transform-box: view-box; transform-origin: 18px 104px; }
+    .valiha-strings { transform-box: fill-box; transform-origin: 50% 50%; }
+    @media (prefers-reduced-motion: no-preference) {
+      .asset.is-on .valiha-rock { animation: valiha-rock 2.4s ease-in-out infinite; }
+      .asset.is-on .valiha-strings { animation: valiha-buzz 2.4s linear infinite; }
+      @keyframes valiha-rock {
+        0%, 40%, 100% { transform: none; }
+        10% { transform: rotate(-1deg); }
+        24% { transform: rotate(.4deg); }
+      }
+      /* One pluck: a quick damped shake in 0.8 s, then rest. */
+      @keyframes valiha-buzz {
+        0%, 34%, 100% { transform: none; }
+        4% { transform: scaleX(1.08); }
+        9% { transform: scaleX(.93); }
+        14% { transform: scaleX(1.05); }
+        20% { transform: scaleX(.97); }
+        27% { transform: scaleX(1.02); }
+      }
+    }
+  </style>
+  <!-- Short soft shadow on the ground, to the right of the foot -->
+  <path class="valiha-shadow" d="M15 105C19 103.8 26 103.4 32 103.6C35 103.8 36 104.6 34.6 105.2C30 106.2 23 106.6 18 106.2C15 106 13.6 105.4 15 105Z"/>
+  <g class="valiha-rock">
+    <!-- Bamboo tube. Local units: foot at 0 0, top at 0 -84, lit on the left. -->
+    <g transform="translate(18 104) rotate(20)">
+      <path class="valiha-tube" d="M-4.2 0C-4.3 -17.1 -3.9 -37.7 -4 -51.4C-4 -64.3 -3.7 -75.4 -3.6 -83.7Q0 -84.7 3.6 -83.5C3.8 -68.6 4.1 -44.6 4 -27.4C4.1 -13.7 4.3 -5.1 4.2 0Q0 .9 -4.2 0Z"/>
+      <path class="valiha-tube-dk" d="M1.8 -83.9C2.2 -60 2.4 -34.3 2.3 .8Q3.4 .5 4.2 0C4.3 -5.1 4.1 -13.7 4 -27.4C4.1 -44.6 3.8 -68.6 3.6 -83.5Z"/>
+      <path class="valiha-tube-lt" d="M-4 -83.1C-3.8 -75.4 -4 -64.3 -4 -51.4C-3.9 -37.7 -4.3 -17.1 -4.2 -.2L-3.1 .3C-3.1 -20.6 -2.8 -42.9 -2.8 -60C-2.8 -70.3 -2.9 -77.1 -2.8 -83.3Z"/>
+      <!-- Nodes: top end, middle, foot end. Rings bend down in front (seen from above). -->
+      <path class="valiha-node" d="M-3.9 -81.8Q0 -80.7 3.9 -81.6L3.9 -80.7Q0 -79.7 -3.9 -80.8ZM-4.3 -43.7Q0 -42.7 4.3 -43.5L4.3 -42.5Q0 -41.5 -4.3 -42.7ZM-4.4 -3.9Q0 -2.9 4.4 -3.8L4.4 -2.8Q0 -1.8 -4.4 -2.9Z"/>
+      <path class="valiha-cut" d="M-3.7 -81.9Q0 -80.9 3.7 -81.8L3.7 -81.4Q0 -80.6 -3.7 -81.5ZM-4.1 -43.9Q0 -42.9 1.4 -43.2L1.4 -42.9Q0 -42.5 -4.1 -43.5ZM-4.2 -4.1Q0 -3.1 1.4 -3.4L1.4 -3.1Q0 -2.7 -4.2 -3.7Z"/>
+      <!-- Closed top end: the cut face of the node -->
+      <ellipse class="valiha-cut" cx="0" cy="-83.9" rx="3.6" ry=".9"/>
+      <ellipse class="valiha-tube-lt" cx=".3" cy="-83.8" rx="2.4" ry=".5"/>
+      <!-- Wire ties that hold the strings at both ends -->
+      <path class="valiha-tie" d="M-3.9 -78.5Q0 -77.5 3.9 -78.3M-4.2 -7.7Q0 -6.7 4.2 -7.5"/>
+      <!-- Small wedge bridges under each string, not in one line (each string has its own tuning) -->
+      <path class="valiha-bridge" d="M-3.7 -74.2h.6l-.1 -1.2h-.4zM-3.2 -72.7h.9l-.2 -1.2h-.5zM-2.2 -74.7h1l-.2 -1.2h-.6zM-.8 -73.2h1l-.2 -1.2h-.6zM.7 -74.4h1l-.2 -1.2h-.6zM2 -72.5h.9l-.2 -1.2h-.5zM3 -73.9h.7l-.1 -1.2h-.5zM3.5 -72.3h.5l-.1 -1.2h-.3z"/>
+      <path class="valiha-bridge" d="M-3.8 -12.2h.6l-.1 -1.2h-.4zM-3.3 -14.1h.9l-.2 -1.2h-.5zM-2.3 -11.7h1l-.2 -1.2h-.6zM-.8 -13.5h1l-.2 -1.2h-.6zM.7 -12h1l-.2 -1.2h-.6zM2.1 -13.9h.9l-.2 -1.2h-.5zM3.1 -12.3h.7l-.1 -1.2h-.5zM3.6 -14.2h.5l-.1 -1.2h-.3z"/>
+      <!-- 16 strings around the tube; the 8 on the visible half show, closer together near the edges -->
+      <g class="valiha-strings">
+        <path class="valiha-string" d="M-3.1 -78.2L-3.5 -7.4M-2 -78.1L-2.3 -7.3M-.7 -78L-.8 -7.2M.6 -78L.7 -7.2M1.9 -78.1L2.1 -7.3"/>
+        <path class="valiha-string valiha-string-dk" d="M2.9 -78.2L3.3 -7.4M3.4 -78.3L3.8 -7.5M-3.5 -78.3L-3.9 -7.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

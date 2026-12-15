@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 420" width="150" height="420" class="asset" data-asset="vavahady" role="img" aria-hidden="true">
+  <style>
+    .vavahady-earth { fill: var(--laterite-dk, #8a3b1d); }
+    .vavahady-earth-cap { fill: var(--laterite, #b4532a); }
+    .vavahady-earth-dk { fill: var(--shade, #2a1a10); opacity: .25; }
+    .vavahady-streak, .vavahady-lift { fill: none; stroke: var(--shade, #2a1a10); stroke-width: 1.4; stroke-linecap: round; opacity: .25; }
+    .vavahady-crack { fill: none; stroke: var(--shade, #2a1a10); stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; opacity: .6; }
+    .vavahady-shadow { fill: var(--shade, #2a1a10); opacity: .22; }
+    .vavahady-wood { fill: var(--wood, #6b4a2f); }
+    .vavahady-wood-dk { fill: var(--wood-dk, #46301d); }
+    .vavahady-wood-lt { fill: var(--wood-lt, #93704c); }
+    .vavahady-grain, .vavahady-split { fill: none; stroke: var(--wood-dk, #46301d); stroke-width: 1.1; stroke-linecap: round; }
+    .vavahady-split { stroke: var(--ink, #2a2119); stroke-width: 1.4; }
+    .vavahady-knot { fill: var(--wood-dk, #46301d); }
+    .vavahady-iron, .vavahady-nail { fill: var(--ink, #2a2119); }
+    .vavahady-iron-lt { fill: var(--stone-dk, #5f594f); }
+    .vavahady-rust { fill: none; stroke: var(--laterite-dk, #8a3b1d); stroke-width: 1.2; stroke-linecap: round; opacity: .7; }
+    .vavahady-shade { fill: var(--shade, #2a1a10); opacity: .3; }
+    .vavahady-box { fill: var(--wood-lt, #93704c); }
+    .vavahady-box-dk { fill: var(--wood, #6b4a2f); }
+    .vavahady-box-lt { fill: var(--raffia-dk, #a98a52); }
+    .vavahady-plank { fill: none; stroke: var(--wood, #6b4a2f); stroke-width: 1.2; }
+    .vavahady-paper { fill: var(--lime, #ece3d0); }
+    .vavahady-paper-dk { fill: var(--lime-dk, #cfc3aa); }
+    .vavahady-ink { fill: none; stroke: var(--indigo-lt, #56688a); stroke-width: .8; stroke-linecap: round; opacity: .7; }
+
+    /* On: the lid lifts and the letter slides up. */
+    .vavahady-lid, .vavahady-letter { transform-box: fill-box; }
+    .vavahady-lid { transform-origin: 0 100%; }
+    .vavahady-letter { transform-origin: 50% 100%; }
+    .asset.is-on .vavahady-lid { transform: translateY(-3px) rotate(-14deg); }
+    .asset.is-on .vavahady-letter { transform: translate(-3px, -16px) rotate(-5deg); }
+    @media (prefers-reduced-motion: no-preference) {
+      .vavahady-lid { transition: transform .5s cubic-bezier(.3, .7, .2, 1); }
+      .vavahady-letter { transition: transform .6s cubic-bezier(.3, .7, .2, 1) .12s; }
+    }
+  </style>
+  <!-- Part of the earth wall, left of the post -->
+  <g class="vavahady-wall">
+  <path class="vavahady-earth" d="M-4 156Q10 150 17 149Q24 148 31 149.5Q38 151 44 150Q50 149 62 152L62 422L-4 422Z"/>
+  <path class="vavahady-earth-cap" d="M-4 155.5Q10 149.5 17 148.5Q24 147.5 31 149Q38 150.5 44 149.5Q50 148.5 62 151.5L62 160.2L50 156.8L38 159.7L24 156L10 157.7L-4 164.7Z"/>
+  <path class="vavahady-earth-dk" d="M-4 165Q10 159 17 158Q24 157 31 158.5Q38 160 44 159Q50 158 62 161L62 167.3L50 163.9L38 165.8L24 161.2L10 164.1L-4 169.3Z"/>
+  <path class="vavahady-earth-dk" d="M-4 366Q-4 360 2 358Q8 355 14 354Q20 352 26 354Q32 355 38 357Q44 358 48 357Q53 356 57 355Q62 354 62 360Q62 365 62 371Q62 377 62 382Q63 388 63 394Q63 399 62 405Q61 411 61 416Q62 422 56 422Q51 423 46 423Q40 423 34 422Q29 421 24 421Q18 422 12 422Q7 421 2 421Q-4 422 -4 416Q-4 410 -4 403Q-4 397 -4 391Q-5 385 -4 379Q-4 372 -4 366Z" opacity=".6"/>
+  <path class="vavahady-streak" d="M6 163.5q-0.8 20.0 -1.1 40M15 165.8q0.7 11.0 1.2 22M27 165.4q-0.6 30.0 -0.8 60M36 164.9q0.5 9.0 1.4 18M47 165.6q-0.8 22.0 0.4 44M55 165q0 15.0 -1.3 30"/>
+  <path class="vavahady-crack" d="M18 230l3 9-2 8 4 10-1 7M21 247l6 4"/>
+  <path class="vavahady-lift" d="M-4 262Q13 261 22 261Q30 260 38 261Q46 262 62 263M-4 318Q11 319 18 320Q26 320 35 320Q44 319 62 317"/>
+  </g>
+  <!-- Thick weathered wooden post -->
+  <g class="vavahady-post">
+  <path class="vavahady-shadow" d="M112 420 121.4 414.8 130.8 409.6 140.6 405.2 150 400 150 414 142.2 417.2 134 419.3 126 422Z"/>
+  <path class="vavahady-wood" d="M58 36 74 32 90 35 104 31 118 34 119 52 117 71 119 89 118 108 119 126 119 145 118 163 119 182 119 200 118 219 119 237 118 256 118 274 118 293 117 311 117 330 118 348 118 367 119 385 119 404 119 422 98 422 78 421 57 422 57 405 57 387 57 370 59 352 58 335 59 317 59 300 59 283 59 265 58 248 58 230 58 213 58 195 58 177 57 160 57 142 57 125 57 107 58 89 58 71 57 54Z"/>
+  <path class="vavahady-wood-dk" d="M96 33 104 31 118 34 118 52 118 71 119 89 118 108 119 126 119 145 118 163 120 182 119 200 119 219 118 237 119 256 118 274 117 293 117 311 117 330 117 348 118 367 119 385 119 404 119 422 99 422 99 405 99 387 99 370 99 352 98 335 99 317 98 300 97 283 97 265 98 247 98 230 97 213 97 195 97 178 97 160 96 142 96 124 97 106 96 87 97 69 97 51Z"/>
+  <path class="vavahady-wood-lt" d="M58 36 64 35 64 56 64 77 64 98 65 118 65 139 65 160 64 183 64 207 64 230 64 253 64 277 63 300 63 320 63 341 63 361 64 381 63 402 64 422 57 422 57 402 58 381 58 361 59 341 59 320 59 300 59 277 58 253 58 230 58 207 58 183 57 160 58 139 57 119 57 98 57 77 57 57Z"/>
+  <path class="vavahady-wood-lt" d="M58 36 66 34 74 32 82 33.6 90 35 104 31 118 34 112 40 101 40.1 90 41 78 40.5 66 40Z"/>
+  <path class="vavahady-grain" d="M70 44Q70 69 70 82Q71 95 71 107Q72 120 71 133Q70 147 70 160Q69 173 69 187Q69 200 69 212Q70 225 70 237Q70 250 70 263Q70 275 70 288Q71 300 71 312Q70 325 70 337Q70 350 71 363Q71 375 70 400M82 60Q82 87 81 100Q80 113 80 127Q80 140 83 168M84 260Q82 287 83 300Q83 313 83 327Q82 340 83 353Q84 366 83 379Q83 392 85 418M92 44Q92 72 93 86Q94 100 93 111Q92 122 92 133Q92 144 92 166M108 50Q108 72 108 83Q108 94 109 105Q110 116 109 127Q109 138 109 149Q110 160 110 173Q110 185 109 198Q109 210 109 223Q109 235 109 248Q108 260 108 272Q108 283 109 295Q109 307 109 318Q109 330 109 342Q109 353 109 365Q109 377 110 400"/>
+  <path class="vavahady-split" d="M88 36l2 14-1 12 2 10"/>
+  <path class="vavahady-knot" d="M78 290c-4 1-5 8 0 10 5 1 6-8 0-10Z"/>
+  <path class="vavahady-grain" d="M75 280q-6 15 0 32M83 279q5 14 0 33"/>
+  </g>
+  <!-- Iron hinges -->
+  <g class="vavahady-hinge">
+  <path class="vavahady-iron" d="M84 116.5q4-4.5 10-4.5H119v9H94q-6 0-10-4.5Z"/>
+  <path class="vavahady-iron" d="M118 108h8v17h-8Z"/>
+  <path class="vavahady-iron-lt" d="M94 112h25v1.6H92ZM118 108h8v1.5h-8ZM122 110h1.2v13H122Z"/>
+  <ellipse class="vavahady-nail" cx="98" cy="116.5" rx="1.3" ry="1.3"/><ellipse class="vavahady-nail" cx="110" cy="116.5" rx="1.3" ry="1.3"/>
+  <path class="vavahady-rust" d="M100 121q1 6-1 12M112 121q0 4 1 7"/>
+  <path class="vavahady-iron" d="M84 340.5q4-4.5 10-4.5H119v9H94q-6 0-10-4.5Z"/>
+  <path class="vavahady-iron" d="M118 332h8v17h-8Z"/>
+  <path class="vavahady-iron-lt" d="M94 336h25v1.6H92ZM118 332h8v1.5h-8ZM122 334h1.2v13H122Z"/>
+  <ellipse class="vavahady-nail" cx="98" cy="340.5" rx="1.3" ry="1.3"/><ellipse class="vavahady-nail" cx="110" cy="340.5" rx="1.3" ry="1.3"/>
+  <path class="vavahady-rust" d="M100 345q1 6-1 12M112 345q0 4 1 7"/>
+  </g>
+  <!-- Wooden letterbox with a lid and a letter -->
+  <g class="vavahady-box">
+  <path class="vavahady-shade" d="M52 250h76l-6 8H58Z"/>
+  <path class="vavahady-shade" d="M128 186v64l6 4v-62Z"/>
+  <path class="vavahady-box" d="M50 184 70 184 89 184 108 184 128 184 128 206 128 228 128 250 108 250 89 250 70 250 50 250 50 228 50 206Z"/>
+  <path class="vavahady-box-dk" d="M116 184 128 184 128.3 217 128 250 116 250 115.8 217Z"/>
+  <path class="vavahady-box-lt" d="M50 184h3v66h-3Z"/>
+  <path class="vavahady-plank" d="M50 206h78M50 228h78"/>
+  <path class="vavahady-grain" d="M60 194q20 2 40-1M64 216q24 1 48 0M58 238q18 2 36 0"/>
+  <path class="vavahady-nail" d="M56 189h2v2h-2ZM120 189h2v2h-2ZM56 243h2v2h-2ZM120 243h2v2h-2Z"/>
+  <g class="vavahady-letter">
+  <path class="vavahady-paper" d="M72 180l26-22 14 10-10 12Z"/>
+  <path class="vavahady-paper-dk" d="M98 158l14 10-3 3-12-9Z"/>
+  <path class="vavahady-ink" d="M84 172l10-8M88 175l9-7"/>
+  </g>
+  <g class="vavahady-lid">
+  <path class="vavahady-box" d="M46 186 74.7 185.7 103.3 185.8 132 186 128 174 102 174.2 76 173.7 50 174Z"/>
+  <path class="vavahady-box-lt" d="M50 174h78l1 3H49Z"/>
+  <path class="vavahady-box-dk" d="M46 186h86l-1 3H47Z"/>
+  <path class="vavahady-box-dk" d="M118 174h10l4 12h-12Z" opacity=".7"/>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 56" width="180" height="56" class="asset" data-asset="nuage-2" role="img" aria-hidden="true">
+  <style>
+    .nuage-2-body { fill: var(--cloud, #f4eee2); }
+    .nuage-2-under { fill: var(--cloud-dk, #ddd3c1); }
+  </style>
+  <!-- Short cloud body: flat bottom, the high part right of the middle -->
+  <path class="nuage-2-body" d="M5 50C1.6 48.6 2.6 45 8 44C14 40.6 24 39.6 32 40.8C38 36 48 34 58 35.4C64 30.8 74 29.6 82 31.6C88 26 100 22 114 22C126 22 136 26.6 141 32.4C150 31.6 162 35 168 40.6C174 42.6 176.6 47 172 50C120 51.6 60 51.8 5 50Z"/>
+  <!-- Underside band with an uneven top edge, it rises on the shaded right end -->
+  <path class="nuage-2-under" d="M5 50C1.8 48.8 2 46.2 6 45C22 45.4 36 43 52 43.8C70 44.6 84 41.8 102 42.6C120 43.4 136 41 152 41.8C156 43.6 160 40 164 38C166 38.6 167.4 39.6 168 40.6C174 42.6 176.6 47 172 50C120 51.6 60 51.8 5 50Z"/>
+</svg>
